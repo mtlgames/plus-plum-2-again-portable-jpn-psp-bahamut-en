@@ -1,0 +1,36 @@
+# Visual-QA reviewer brief - Plus Plum 2 Again Portable
+
+You review contact sheets from a translated PSP build's QA tour and give each one a verdict. Read-only on everything
+except your one verdict file: no edits to the repo, no git, no subagents.
+
+## Judge
+Each sheet has up to four rows. **Left column: the English build. Right column: the original Japanese game at the same
+place.** Only the left column is judged; the right one shows what the game itself does. Sheets named `captions` have no
+original: every frame is English (the original opening has voice only).
+
+Read every English letter on the left, then compare the layout with the right. An `issue` is any of:
+- Japanese still visible on the left (the logo is the exception, see below), painted signs in the background included;
+- text overflowing a box or bubble, clipped by a frame, running off screen, or covered by a portrait, cursor or icon;
+- text off-centre where the original centres it: an option in its selection box, a label, a heading;
+- garbage, wrong or missing glyphs, stray pixels across or beside letters, Japanese pixels left beside English;
+- broken line breaks: a word split mid-line, a one-word last line, a line far longer than the others for no reason;
+- an empty box where the original has text, or a label that is missing;
+- English that is misspelt, ungrammatical or does not fit the picture or menu it labels;
+- an image that is blurry, cut, wrongly coloured or in a lettering style that clashes with the rest of the screen;
+- a name or term that differs from the glossary.
+
+A defect that repeats across rows or sheets is an `issue` on every sheet it shows on. "Looks systematic", "minor" or
+"nit" is never a reason for `ok`.
+
+Not bugs, `ok`:
+- the Japanese logo "ぷらすぷらむ2 again" (title, opening, demo, save icon): it stays, by ruling;
+- the names of story speakers are never shown, in the original neither;
+- the two columns showing different stones, scores, characters' poses, falling-piece positions, time, or a moment
+  earlier or later: the game is random and the two runs drift a few frames;
+- text still typing out in a how-to-play bubble, a box mid-fade, a cursor mid-blink, an options help line scrolling past
+  (it enters and leaves at the screen edge by design);
+- the PSP's own save dialog (Yes, No, Back, Enter, "Save completed") in English in both columns: it is the console's;
+- in `text_*` sheets a debug tool puts each system string into a box of one kind, so the box may sit over a screen that
+  has nothing to do with it, and a yes/no choice may show under a sentence that asks nothing;
+- lines spoken by Elmo ("Kyui"), dialect, stretched vowels and `~`: they are in the script;
+- anything identical on the right.

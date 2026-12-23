@@ -56,6 +56,9 @@ def words(text, n, width=18, height=18, room=2, size=14, widest=1.15, light=Fals
 
         scale = min(scale, widest)
         gap = (space - f.getlength(part) * scale) / len(part)  # what is left over goes between the letters
+        if n > 1 and i in (0, n - 1) and gap > SS:  # in an end cell, to the end of the plate: "On", not "O n"
+            x += (gap - SS) * len(part) if i == 0 else 0
+            gap = SS
         for c in part:
             glyph = Image.new("L", (int(f.getlength(c)) + 2 * SS, height * SS))
             ImageDraw.Draw(glyph).text((SS, base), c, font=f, fill=255, anchor="ls")
