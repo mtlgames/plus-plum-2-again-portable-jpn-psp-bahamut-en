@@ -1,0 +1,62 @@
+files	kind	screen	jp	note
+title_logo00 title_logo01	text	title, opening	ぷらすぷらむ2 again	logo, split across the two files; D5: stays unless an official English version turns up (none found)
+demologo	text	attract demo	ぷらすぷらむ2 again	small logo; same ruling as title_logo
+title_btn	cells	title menu	大会モード / 勝ち抜きバトル / 2人で対戦 / フリーで練習 / おぷしょん / STARTボタンで始まるよ	18x18 cells, normal rows 0-3, dimmed rows 4-7; also (C) 2004-2006 TAKUYO CO., LTD.
+demoword	cells	attract demo	只今デモプレイ中 / ボタンを押してね	18x18 cells, 4x4
+LoadingStr	cells	loading	ろーでぃんぐ中	18x18 cells, one row
+warning00b	cells	every warning box	運営委員連絡	banner over the message box; 20x20 cells that also fly in one by one
+warning01 warning02	text	warning boxes	= はい / = いいえ	after the circle and cross icons
+charaselectbg00 charaselectbg01	text	character select (free, versus)	きゃらくた〜せれくと	heading split across both halves
+charaselectstory00 charaselectstory01	text	character select (tournament)	きゃらくた〜せれくと	heading split across both halves
+charaselectparts	text	character select	攻撃型 / 防御型 / 変化型 / 攻防型 / 特殊型	48x15 type tags in one row
+charaselect01	text	character select, special move text	相手フィールドに横一列分の「おもり」を落とす / 相手フィールドの下一列に「色石」を追加 / 相手フィールドに一番多い「色石」を対の色に変化 / 相手フィールドに十字型に「色石」を落とす	2 lines x 26 px per move, 4 moves (tournament characters)
+charaselect02	text	character select, special move text	相手フィールドに一番少ない色石を「おもり」に変化 / 自分フィールドに一番多い「色石」を消去 / 自分ターゲットを軽くする / 自分と相手のターゲットを交換する / 自分フィールドの上一列を相手フィールドに落とす / 相手ターゲットを重くする / ①相手特殊技使用不能 ②相手フィールドに超攻撃 / 相手フィールドにある氷石以外を全て「氷石」にする / 相手フィールドの縦一列に「おにくだま」を落とす	9 moves, same layout as charaselect01
+charaname01	text	character select	テオ / カナン / マナ / フローラ / アート / アリア	one name per 20 px row
+charaname02	text	character select	エルモ / ピクル / キャノン坊主 / 町長 / トンコッツ / フェブラリー	one name per 20 px row
+charaname03	text	character select	おにくちゃん	-
+net_chara1 net_chara2	text	wireless versus character list	テオ / カナン / マナ / フローラ / アート / アリア / エルモ / ピクル / トンコッツ / フェブラリー / キャノン坊主 / 町長 / おにくちゃん	13 rows x 18 px, blue (1P) and red (2P)
+net_select	text	wireless versus settings	対戦数 / 勝敗重量差 / キャラクターセレクト / ゲーム設定変更	-
+net_word	cells	wireless versus settings	はい / いいえ / 1本先取 2本先取 3本先取 / 小さい 普通 大きい	18x18 cells, normal then dimmed
+netcontinue	cells	wireless versus, after a match	続けて対戦する / キャラクターを選び直す / ゲームをやめる	18x18 cells, normal then dimmed
+pauseword	cells	pause menu, continue menu	このまま続ける / キャラクターを選び直す / ゲームをやめる	18x18 cells, normal then dimmed
+sel_pause	text	pause	ぽ〜ず	-
+sel_continue	text	continue	こんてぃにゅ〜？	-
+handi00	text	handicap select	初めて / 覚えたて / の〜まる / ややうま / 爆うま	5 small rows then 5 large rows
+handi01 handi02	text	handicap select	はんでぃせれくと	heading split across both halves; 1p / 2p stay
+gamestart	text	round start	準備はいいか!? / れでぃ〜 / ふぁいと!!	unsplit copy; gamestart1-3 hold the same art
+gamestart1	text	round start	準備はいいか!?	-
+gamestart2	text	round start	れでぃ〜	-
+gamestart3	text	round start	ふぁいと!!	-
+gameover	text	game over	げ〜むお〜ば〜	-
+Win WinLose WinLose00 WinLose01	text	round result	勝ち / 負け	four files, several copies of the same art
+bonus	text	stage clear	くりあぼ〜なす / タイムボーナス / 連鎖ボーナス / いしボーナス	-
+combo	text	in battle	+1アタック ... +9アタック	9 rows, tiny slanted lettering
+ScoreBg00 ScoreBg01	text	high scores	はいすこあ	heading split across both halves
+ScoreParts00	text	high scores	順位 / 得点 / 名前 / 連鎖	column heads
+ScoreParts01	text	high scores	順位 / 得点 / 名前 / 勝抜	column heads
+ScoreParts02	text	high scores	大会モード	-
+ScoreParts03	text	high scores	勝ち抜きバトル	-
+ScoreBtn00 ScoreBtn01	cells	high score name entry and table	あ-ぽ ぁ-ょ 0-9 A-Z + - # ♪ ♂ ♀ ※ . OK 位	18x18 cells, 14 per row; Latin letters are already there; 位 = rank suffix; default names in the table are drawn with these
+OptionBg00 OptionBg01	text	options	おぷしょん / 小 大	heading split across both halves; 小/大 at the ends of the two volume bars
+Option00	cells	options	難度設定 / BGM設定 / SE設定 / ストーリー / セーブ/ロード / ボタン設定 / ゲーム説明 / やさしい 普通 難しい / あり なし / セーブ / ロード / 自動セーブ / 色変化 / 特殊技	18x18 cells, normal then dimmed
+Option02	text	options	STARTボタンで戻ります	-
+operate_00	text	how to play	石の操作方法 / 石の色変化 / 石の消し方 / 連鎖について / 氷石について / 特殊技について / ターゲット石について / 勝敗決定について / 説明終了は○ボタン	numbered chapter headings; last row is a patch for operatebg
+operatebg_00 operatebg_01	text	how to play	ステップ / 次のステップへは ○ ボタン	footer; Welcome banner is already English
+staff00	text	credits	ぷらすぷらむ2 again / キャスト + 6 cast lines	480x448 screens scrolled in order 00-05; rows cut at a page edge continue on the next page
+staff01	text	credits	cast lines, スタッフ, 企画, キャラクターデザイン	-
+staff02	text	credits	シナリオ, プログラム, デザイン, サウンド, 営業・広報	-
+staff03	text	credits	スペシャルサンクス, デバッグ, オリジナル・スタッフ	the only TIM2 image: needs its own writer
+staff04	text	credits	プログラム, スペシャルサンクス, デバッグ	-
+staff05	text	credits	プロデューサー, エグゼクティブプロデューサー, 製作・著作 (株)拓洋興業	-
+edcg_d1	art	Flora ending	観客席	sign half hidden by chairs
+opcg_01_00	art	opening	夏祭 / みやげもの / 店長	lanterns, shop sign, hat
+MatchingBg00	art	wireless versus lobby	夏祭 / みやげもの / 店長	sepia copy of opcg_01_00
+bgcg_1?	art	stage background 2	おみやげ (stall awning), a sign in 11	mirrored lettering on the awning in bgcg_16-17; HOMERUN sign is English
+bgcg_3? bgcg_4?	art	stage backgrounds 4 and 5	危 (small tag, 32 and 42)	-
+opcg_00 opcg_01_01 opcg_02_?? opcg_03_?? opcg_04 opcg_05 opcg_06 opcg_07 opcg_08_?? opcg_09	none	opening	-	signs are English
+MatchingBg01 edcg_a1 edcg_aa edcg_b1 edcg_bb edcg_c1 edcg_cc edcg_dd	none	endings, lobby	-	-
+bgcg_0? bgcg_2?	none	stage backgrounds 1 and 3	-	GRAVY FIGHT banners: the official spelling of グラヴィファイト
+charsele_???? face_???? m_???? spcg??	none	character art	-	-
+messwin0?	none	story speech bubbles	-	00/04 3 lines, 01/05 3 lines jagged, 02/06 4 lines, 03/07 4 lines jagged
+1p2p 1p2p2 arrow bar base block block3 blockeffect bonusnum button charaselectarrow0? cheer cheer00 cheer01 count effect effect? frame gauge hand hole Matching00 Matching01 Matching02 oniku OnOff	none	parts	-	-
+Operate00 Operate01 Operate02 operate_01 operate_02 operate_03 OperateBg operatestage_00 operatestage_01 Option01 Option03 Option04 pillar point referee ScoreParts04 sp10 spnum spot stage01 stage02 stage03 StageBack takuyo time vsOniku warning00a	none	parts	-	-
