@@ -196,6 +196,7 @@ def test_no_japanese_left(old, new, program):
     base = prog.file(0, 0)
     for m in re.finditer(kana, program):
         assert any(m.start() - base in slot for slot in slots), (hex(m.start()), m[0])
+    assert sfo.read(new[script.XMB])["TITLE"][-1] == script.load(script.XMB)[0]["en"]
     for name, value in sfo.read(new[script.XMB]).items():
         assert not WIDE.search(str(value[-1])), name
 

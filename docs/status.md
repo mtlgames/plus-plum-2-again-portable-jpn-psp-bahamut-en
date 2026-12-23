@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check: next (phases 0-6 done). Last build: all text and all graphics in English (2026-12-24).
+- **Phase:** 8. QA in the emulator: next (phases 0-7 done). Last build: all text and all graphics in English (2026-12-24).
 - **Done:**
   - Phase 0: repo wired (build, check, smoke, hooks), emulator self-check passes on the original disc.
   - Phase 1: file format, text, renderer and all 452 images documented in `docs/re/` (start at its README). Small game: 413
@@ -25,8 +25,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
     (D5). How: `docs/re/graphics.md`, "English graphics"; test: `tests/test_gfx.py`. All 101 scenes boot on the English disc
     (`work/qa/en`); six new scenes show the last pictures (`work/qa/en2`): all character cards, handicap select, chapter
     headings, Game Over, round calls, wireless rematch.
-- **Next (phase 7):** work through the 14 Minor items of `docs/polish.md`, then lint, control codes and `romdiff.py`; put the
-  one-command check in `docs/status.json`. Rules for text changes:
+  - Phase 7: `docs/polish.md` is done (23 texts changed) and all six chapters are `ok` again on the new text. `tools/check.py`
+    runs every test, the text lint and the width gate in parallel, about 30 s. `tests/test_build.py` builds the disc and
+    proves: only the meant files and program bytes change (`romdiff.py`), all 494 texts read back from it, and no string
+    the program points at is Japanese. It can't see pictures (`tests/test_gfx.py` does that) or how a text looks in its box.
+- **Next (phase 8):** first boot the phase 7 build with `--smoke`: it has not been booted yet, other projects held all 8 emulator
+  slots ("waiting for a free emulator slot"; leave `EMU_SLOTS` alone). Since the last booted disc only texts changed. Then tour the scenes with `warp.py` on the English disc, contact sheets, `qa_gate.py` verdicts through
+  `vqa.py`, `inkbox.py`, stress saves, `textcover.py`. After any text change: `batches.py chapters`, review the changed
+  chapters (`tools/review.py`), then `qa_gate.py init` and `verdict` again. Rules for text changes:
   - Write `,` `"` `'` `...` as normal ASCII; a line break is backslash and n; the build centres warnings, so no padding.
   - Story: 254 px a line (about 36 letters), 4 lines at most, the last line (3rd or 4th) 234 px. `python tools/lint.py` checks.
   - Warnings: 254 px, 2 lines (3-4 only where the Japanese has them). Captions: 2 lines, read in 2.0-6.6 s.

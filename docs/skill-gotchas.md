@@ -8,3 +8,5 @@ One line each: reference file it belongs in, then the fact.
 - `platform-psp.md` (EBOOT.BIN): `pyeboot.decrypt` takes (infile, outfile) paths, not bytes.
 - `pipeline.md` (text): a script reader can split on `,` and ignore quotes: test English punctuation in one real scene during recon, not in the marker build.
 - `pipeline.md` (Extract): a string scan that tries Shift-JIS first hides UTF-8 text (save titles, "no data"): many UTF-8 strings also decode as Shift-JIS. Try UTF-8 first.
+- `pipeline.md` (Leftover Japanese): with a relocated ELF, check the string at every relocation target, and run the same scan on the original as a control: it must find every extracted string. Floats decode as one kanji or half-width kana, so ask for 2+ full-width characters.
+- `translation.md` (review): `qa_gate.py verdict` files "None worth a change." under Minor as an open polish item; only a bare "None" is skipped.
