@@ -35,6 +35,12 @@ Not bugs, `ok`:
 - menu words lie on a row of square tiles that bob, spin or fly in one by one, as in the original: no letter may cross a tile
   edge, so letter gaps are a little uneven and a word may sit up to 3 px off centre in its plate; a tile caught in mid-spin;
 - the menu label "Tournament Mode" and the wireless "Small / Normal / Large" in smaller letters: they have few tiles;
+- the button setup's "Special Move / Color Change" in small letters on two lines: three tiles each;
+- the high-score table's "Rank" column: 1-5 and "Last" share their left edge (the original has a second character there);
+- a `%d` in a warning, and that line a little left of the middle: the game fills in a number of up to 4 digits;
+- the sign "SEATS" in Flora's ending behind the cup and the yellow cursor: just as hidden in the original;
+- a dark pixel at x = 286, y = 48 of a frame (upper bubble, first line): a hole in the original's bubble picture;
+- "BEAR!!!" alone on its line: it is the punch line;
 - the "JR" and "CITY TIMES" signs in the opening's town street, and English on signs that is the same in the original;
 - lines spoken by Elmo ("Kyui"), dialect, stretched vowels and `~`: they are in the script;
 - anything identical on the right.

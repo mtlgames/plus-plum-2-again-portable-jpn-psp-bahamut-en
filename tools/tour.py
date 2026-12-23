@@ -58,6 +58,20 @@ def pictures_missed(logs):
             if not any(fnmatch.fnmatchcase(name, g) for name in loads)]
 
 
+def coverage(en, scripts, strings):
+    """What textcover.py reads: every text of script/ with a number as its address, and a TEXT line for each that has a shot.
+    The three save-dialog texts need a look at `save_load` itself: docs/text_unshown.tsv."""
+    ids = [e["id"] for f in sorted((ROOT / "script").rglob("*.json")) for e in json.loads(f.read_text("utf8"))]
+    shot = {f"{n}:{p.stem[-2:]}" for n in scripts for p in (en / "view").glob(f"{n}_*.png")}
+    shot |= {i for i in strings if (en / f"view/{i}.png").exists()}
+    voices = [e["id"] for e in json.loads((ROOT / "script/captions.json").read_text("utf8"))]
+    shot |= {v for n, v in enumerate(voices, 1) if (en / f"captions/_run/opening/{n:02d}.png").exists()}
+    (ROOT / "build/strings.tsv").write_text("".join(f"{i}\t{n:x}\n" for n, i in enumerate(ids, 1)), "utf8")
+    log = ROOT / "work/qa/cover/log.txt"
+    log.parent.mkdir(parents=True, exist_ok=True)
+    log.write_text("".join(f"TEXT {n:x}\n" for n, i in enumerate(ids, 1) if i in shot), "utf8")
+
+
 def sheets():
     SHEETS.mkdir(parents=True, exist_ok=True)
     for old in SHEETS.glob("*.png"):
@@ -85,6 +99,7 @@ def sheets():
         jobs.append([*cmd, "--out", str(SHEETS / f"{name}.png")])
     with ThreadPoolExecutor(8) as pool:
         list(pool.map(lambda cmd: subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL), jobs))
+    coverage(en, scripts, strings)
     said = {n: len(json.loads((ROOT / f"script/story/{n}.json").read_text("utf8"))) for n in scripts}
     bad += [f"story_{n}: {len(groups[f'story_{n}'])} shots of {said[n]} messages" for n in scripts
             if len(groups[f"story_{n}"]) != said[n]]

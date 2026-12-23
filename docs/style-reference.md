@@ -8,7 +8,7 @@ The story is a gag comedy: short lines, loud reactions, a punchline at the end o
 | Kanan | 僕, ～だよね, stutters when moved | polite, plain, a bit nerdy; "Umm," | 言葉は通じてる…っと -> It does understand words... noted. |
 | Hidemaro (in Kanan's lines) | 俺, ～ぜぃ, 改めやがれぃ | "ya", "ain't", old-timer slang | 改めやがれぃ！ -> Take that back, ya hear! |
 | Mana | あたし, ～わ, ～のよ, mock-grand | cheeky; stage English when she acts | ぎゃふん -> Uncle. |
-| Flora | 私, ～のよ, ～ね | calm, kind, "Oh,"; sudden force about fighting | し・あ・い！ -> A M-A-T-C-H! |
+| Flora | 私, ～のよ, ～ね | calm, kind, "Oh,"; sudden force about fighting | し・あ・い！ -> M-A-T-C-H, match! |
 | Art | お前, 俺, short; dialect when upset (～だに, なして, でけん) | cold and formal; "Ah", "ain't", "ya" when upset | ペットが喋くっただに！ -> Wha!? Yer pet done talked! |
 | Aria | です, ます, ～の | soft, full sentences, rambling | |
 | Elmo | きゅい | Kyui, Kyukya, kyuaaai~! | |

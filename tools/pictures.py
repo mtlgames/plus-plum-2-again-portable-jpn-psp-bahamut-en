@@ -61,7 +61,7 @@ def option_bg(im):
     paper_heading("Options", (154, 0, 322, 48), (170, 3, 312, 47))(im)
     for y in (80, 104):  # small and large at the ends of the volume bars
         for x, plus in ((202, False), (412, True)):
-            clear(im, (x + 3, y + 3, x + 15, y + 15), (253, 246, 226, 255))
+            clear(im, (x + 4, y + 4, x + 14, y + 14), (253, 246, 226, 255))
             d = ImageDraw.Draw(im)
             d.rectangle((x + 4, y + 8, x + 13, y + 9), fill=(211, 84, 17, 255))
             if plus:
@@ -146,18 +146,18 @@ def combo(im):
 
 # --- character select --------------------------------------------------------------------------------------------------
 
-def names(*texts):
+def names(*texts, width=74):  # up to the right edge of the plate under them; Oniku-chan's name starts further right
     def draw(im):
         im = Image.new("RGBA", im.size)
         for i, text in enumerate(texts):
-            line(im, text, (0, 20 * i, 80, 20 * i + 19), 16, "cafb79", LILITA, "l", rim=(2, "72a045"), lean=0.12)
+            line(im, text, (0, 20 * i, width, 20 * i + 19), 16, "cafb79", LILITA, "l", rim=(2, "72a045"), lean=0.12)
         return im
     return draw
 
 
 picture("charaname01")(names("Teo", "Kanan", "Mana", "Flora", "Art", "Aria"))
 picture("charaname02")(names("Elmo", "Pickle", "Cannon Monk", "Mayor", "Tonkotsu", "February"))
-picture("charaname03")(names("Oniku-chan"))
+picture("charaname03")(names("Oniku-chan", width=66))
 
 
 def moves(*texts):
@@ -242,9 +242,10 @@ def net_select(im):
 
 @picture("warning01", "warning02")
 def yes_no(im):
-    for x0, x1, text in ((40, 82, "= Yes"), (124, 178, "= No")):
+    for x0, x1, at, text in ((40, 82, 56, "Yes"), (124, 178, 146, "No")):  # at: No further right, or the row looks off centre
         im.paste(im.crop((x0, 70, x1, 82)), (x0, 84))
-        line(im, text, (x0 + 1, 84, x1, 96), 12, "926034", BOLD, "l")
+        line(im, "=", (at - 14, 84, at, 96), 13, "926034", BOLD, "l")
+        line(im, text, (at, 84, x1, 96), 13, "926034", BOLD, "l")
     return im
 
 
@@ -279,7 +280,7 @@ def chapters(im):
         line(im, text, (0, 20 * (i + 1), 176, 20 * (i + 1) + 19), 17, "804815", EXTRA, "l", rim=(1.6, "f3ecc7"))
     mirror(im, (34, 181, 151, 193), 2, 32)
     im.paste(icon, (98, 180))
-    line(im, "To finish:", (2, 181, 91, 193), 12,"9a5a30", BOLD, "r")
+    line(im, "To finish:", (2, 181, 97, 193), 12,"9a5a30", BOLD, "r")
     line(im, "button", (110, 181, 150, 193), 12, "9a5a30", BOLD, "l")
     return im
 

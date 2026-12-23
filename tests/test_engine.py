@@ -96,6 +96,7 @@ def test_fonts(disc, path):
         assert new.stored(char) == pgf.record(letter, old.advance_y) != old.stored(char), char
         if letter.height:  # inside its line: 17 px (12 in a warning) from the top, the baseline 0 is the row below
             assert letter.top <= style.kana and letter.top - letter.height + 1 >= 1 - (style is pgf.WARNING), char
+    assert not any(new.data[-256:])  # a last record that ends with the file is not drawn: ~ was missing from 48 lines
     assert new.advance_y == {17: 1088, 12: 768}[style.kana]
     for char in map(chr, [*range(0x3041, 0x3094), *range(0x4E00, 0x4E40), 0xFF01, 0xFF5E]):
         assert new.stored(char) == old.stored(char)

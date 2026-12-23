@@ -1,0 +1,4 @@
+805e8	save title in the save's PARAM.SFO: the PSP's own menu shows it, the emulator's save dialog does not; read back from the disc by tests/test_build.py
+80610	shown by the scene save_load (sheet save_load, "Plus Plum 2 Again save data"): the console's dialog draws it, not a box the string viewer reaches
+806b8	name of an empty slot, handed to the PSP's save dialog; the emulator writes its own "There is no data" there (sheet save_load); read back from the disc by tests/test_build.py
+title	game title in the disc's PARAM.SFO, for the PSP's menu: never on screen in the game; read back from the disc by tests/test_build.py

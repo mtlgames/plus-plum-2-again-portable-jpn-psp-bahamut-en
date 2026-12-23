@@ -30,7 +30,8 @@ Menu words are rows of 18 x 18 cells; each cell bobs on its own. Per label the E
 `python -X utf8 tools/gfx.py [NAME ..]` writes `work/gfx/NAME.png` and `NAME.cmp.png` (original | English).
 `tests/test_gfx.py` checks that every Japanese row of `graphics.tsv` is redrawn; only the logo stays (D5).
 
-- `cells.py`: menu words. The number of cells per label stays; each English word is cut between letters at the cell edges, and
+- `cells.py`: menu words. The number of cells per label stays, except in the options' difficulty row, where Easy gave Normal
+  one (`Options.LEVELS`, `LEVEL_X`). The title menu can't do that: its cell counts sit in about 20 loops. Each English word is cut between letters at the cell edges, and
   `engine.py` writes the new cell tables (`cells.tables`) and constants (`cells.code_changes`).
 - `pictures.py` + `lettering.py`: headings, round calls, names, special moves. `credits.py`: staff roll (one strip over six pages).
 - `signs.py`: signs inside the background art.

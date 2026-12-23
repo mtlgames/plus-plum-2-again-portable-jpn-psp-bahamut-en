@@ -61,6 +61,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 色変化 | Color Change | | the button; the effect: "change color" | |
 | 連鎖 | chain | | | combo |
 | 自動セーブ | autosave | | | |
+| 運営委員連絡 | NOTICE | 6 | banner of the warning boxes, "message from the committee": six tiles that fly in one by one, so one letter each | Committee Notice |
 | フィールド | field | | | |
 | 土台 | base | | what the stones pile up on | |
 | おもり | Weight | | grey block a Special Move drops | |

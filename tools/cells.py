@@ -2,6 +2,7 @@
 
 Each label below is one plate with an English word on it, cut into as many cells as the Japanese label has (the code draws
 that many); a cell a short word leaves over is transparent. Tables and code: docs/re/graphics.md, "Cell labels"."""
+import struct
 from collections import Counter
 from functools import lru_cache
 from pathlib import Path
@@ -60,7 +61,7 @@ def words(text, n, width=18, height=18, room=2, size=14, widest=1.15, light=Fals
 
         scale = min(scale, widest)
         gap = (space - f.getlength(part) * scale) / len(part)  # what is left over goes between the letters
-        if gap > SS and (i == n - 1 > 0 or i == 0 and n in (2, 3)):  # to the end of a short plate: "On", not "O n"
+        if gap > SS and n in (2, 3) and i in (0, n - 1):  # to the end of a short plate: "On", not "O n"
             x += (gap - SS) * len(part) if i == 0 else 0
             gap = SS
         for c in part:
@@ -373,3 +374,5 @@ def tables():
     for sheet in (title, pause, again, options):
         yield from sheet.tables()
     yield 0, 0x82740, [79, 0] * 13  # character select: px of each name that show (13 x u16); all 80 bleed at the edge
+    # options help line: top and bottom of the text on screen, 2 px lower (234, 252), for letters stand higher than kana
+    yield 0, 0x86738, struct.pack("<2f", 236, 254)
