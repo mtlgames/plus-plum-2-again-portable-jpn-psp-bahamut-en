@@ -13,6 +13,7 @@ from pathlib import Path
 import captions
 import check_rom
 import engine
+import gfx
 import iso9660
 import lsd
 import script
@@ -22,6 +23,7 @@ ROM = ROOT / "rom/Plus_Plum_2_Again_Portable_JPN_PSP-BAHAMUT.iso"
 OUT = ROOT / "build/plusplum2_en.iso"
 BOOT = "/PSP_GAME/SYSDIR/BOOT.BIN"  # the plain program: edit this one
 EBOOT = "/PSP_GAME/SYSDIR/EBOOT.BIN"  # the same program encrypted: the PSP runs this one
+PICTURES = "/PSP_GAME/USRDIR/data/pp2/"
 
 
 def read_disc(iso=ROM):
@@ -80,6 +82,9 @@ def build(out=OUT, load=script.load):
         if p == BOOT:
             plain = captions.insert(plain, load(script.CAPTIONS), disc)
         files[p] = pack(p, engine.patch_program(plain) if p == BOOT else plain, disc[p])
+    art = {n: f"{PICTURES}{n}.LSD" for n in gfx.names()}
+    for n, plain in gfx.redraw({n: unpack(p, disc[p]) for n, p in art.items()}).items():
+        files[art[n]] = pack(art[n], plain, disc[art[n]])
     files[engine.JIS2UCS] = engine.patch_table(disc[engine.JIS2UCS])
     files.update((p, engine.patch_font(p, disc[p])) for p in engine.FONTS)
     repack(out, files, disc)

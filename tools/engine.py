@@ -3,6 +3,7 @@
 Every patch names the bytes it replaces, so a wrong address or dump fails the build."""
 import struct
 
+import cells
 import elf
 import pgf
 
@@ -51,7 +52,7 @@ def asm(code, at):
 
 def patch_program(plain):
     prog, out = elf.Elf(plain), bytearray(plain)
-    for at, old, code in CODE:
+    for at, old, code in CODE + cells.code_changes(lambda a: prog.word(0, a)):
         pos, new = prog.file(0, at), asm(code, at)
         want = b"".join(int(w, 16).to_bytes(4, "little") for w in old.split())
         if out[pos:pos + len(want)] != want or len(new) != len(want):
@@ -63,6 +64,9 @@ def patch_program(plain):
             if word >> 21 != 0x120 or (word & 0xFFFF ^ 0x8000) - 0x8000 not in legal:
                 raise ValueError(f"{at:x}: not the original code")
             struct.pack_into("<H", out, pos, value)
+    for seg, at, values in cells.tables():
+        pos = prog.file(seg, at)
+        out[pos:pos + len(values)] = bytes(values)
     return bytes(out)
 
 

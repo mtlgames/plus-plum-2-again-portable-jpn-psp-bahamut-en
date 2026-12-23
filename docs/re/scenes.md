@@ -49,6 +49,9 @@ Opponents in script order 00-10: the other three heroes, Elmo, Pickle, Tonkotsu,
    directly also works, but leaves the title's sprites on screen.
 3. A log breakpoint on `LoadFileLSD` (`0x1BE4`, a0 = name) lists every image, script and sound the scene loads: `work/states/<scene>.log`.
 
+The "+n Attack" counter has no scene (too slow for `regen`): warp to `battle_tournament` with both players on computer level 8
+(`G+c54=08 G+c88=08`); "+1" shows about 2,200 frames in, "+4" about 3,100 (seen in English 2026-12-24).
+
 Traps: enter the battle at step 0 (`G+f1f=00`): step 1 skips `0x17DCC`, which allocates its sprites, and the game reads a null
 pointer until the emulator stops answering. Enter the staff roll at `0x45F50`, which loads its pictures. A story scene
 entered by a warp has no battle allocated behind it: stop there, do not play on. The wireless versus settings need a

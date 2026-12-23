@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate: next (phases 0-5 done). Last build: engine changes and English letters in, no English text yet (2026-12-24).
+- **Phase:** 7. Insert, fit, check: next (phases 0-6 done). Last build: all text and all graphics in English (2026-12-24).
 - **Done:**
   - Phase 0: repo wired (build, check, smoke, hooks), emulator self-check passes on the original disc.
   - Phase 1: file format, text, renderer and all 452 images documented in `docs/re/` (start at its README). Small game: 413
@@ -20,13 +20,18 @@ Updated at the end of every session. Keep it to what the next session needs; his
     (proportional English letters), `tools/captions.py` (captions for the 13 voiced opening lines, texts in
     `script/captions.json`). `tools/debug/marker.py` builds `build/marker.iso`; every one of its 400 story, 77 in-game program
     and 13 caption texts was seen in its box. Box sizes: `docs/boxes.tsv`; gate: `tools/lint.py`.
-- **Next (phase 6):** translate all `en` fields, `captions.json` too, and redraw the graphics text. `tools/batches.py` does not
-  exist yet. For the translators:
+  - Phase 6: all 494 texts translated (`tools/batches.py check`: 0 problems) and all six chapters `ok` in the story review
+    (`work/qa/story`). Every Japanese picture redrawn by the build, painted signs and staff roll included; only the logo stays
+    (D5). How: `docs/re/graphics.md`, "English graphics"; test: `tests/test_gfx.py`. All 101 scenes boot on the English disc
+    (`work/qa/en`); six new scenes show the last pictures (`work/qa/en2`): all character cards, handicap select, chapter
+    headings, Game Over, round calls, wireless rematch.
+- **Next (phase 7):** work through the 14 Minor items of `docs/polish.md`, then lint, control codes and `romdiff.py`; put the
+  one-command check in `docs/status.json`. Rules for text changes:
   - Write `,` `"` `'` `...` as normal ASCII; a line break is backslash and n; the build centres warnings, so no padding.
   - Story: 254 px a line (about 36 letters), 4 lines at most, the last line (3rd or 4th) 234 px. `python tools/lint.py` checks.
   - Warnings: 254 px, 2 lines (3-4 only where the Japanese has them). Captions: 2 lines, read in 2.0-6.6 s.
   - Moved program strings share 3,288 bytes plus their old slots; the build stops if that runs out.
-- **For phase 8:** `warp.py view` on a story script can shoot a message still being typed when the game misses the first press
+- **For phase 8:** the graphics were looked at by the agent that drew them, not yet by an independent reviewer. `warp.py view` on a story script can shoot a message still being typed when the game misses the first press
   (seen once, `aa06` message 6; the original disc misses presses too). Shoot again before calling such a line cut off.
 - **Smoke test on a busy machine:** takes 11 s on a quiet one, but timed out (exit 124) three times on patched discs while another
   project ran emulators; the original disc took 60 s then. All discs passed right after. Load is the likely cause, not proven:
@@ -37,3 +42,6 @@ Updated at the end of every session. Keep it to what the next session needs; his
     proven.
   - The Japanese of the 13 opening captions was transcribed by a speech model. If you know Japanese, listen once and compare
     with `script/captions.json`.
+  - Staff roll: only Tatsuya Ohashi and Satoshi Kuramochi were found in Latin letters in a source (MobyGames; the first as
+    "Oohashi"). The other staff names, and the voice actors Tajitsu, Sasajima, Nagasako, Senoo and Sakuma, use the usual reading
+    of their kanji and may be wrong. Correct them in `tools/credits.py`.

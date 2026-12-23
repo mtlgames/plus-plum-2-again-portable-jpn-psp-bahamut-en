@@ -100,3 +100,9 @@ howto_7_target	4e948	-	?fn=4fa84;100 -;@52ac8;400 -	loads=operate_00	how to play
 howto_8_platform	4e948	-	?fn=4fa84;100 -;@5349c;400 -	loads=operate_00	how to play, step 8
 wireless_search	3e5e4	G+f20=04	200 -	fn=3eed8	wireless lobby, no opponent
 wireless_settings	cc98	G+f20=04 G+f1f=00 C+b3f8=05000010	60 -;!battle;@4082c;200 -	fn=414cc loads=net_select	wireless versus settings; the code poke ends the wait for the other PSP's data
+howto_headings	4e948	-	?fn=4fa84;60 -;6 circle;60 -;6 circle;?fn=4fc10;200 -;!h1;@50030;200 -;!h2;@50a58;200 -;!h3;@51230;200 -;!h4;@51ac0;200 -;!h5;@52148;200 -;!h6;@528bc;200 -;!h7;@53360;200 -;!h8;@53fdc;200 -	loads=operate_00	how to play: the heading of every chapter, then the last page
+gameover_board	cc98	G+f1f=00 G+f20=01 G+f21=00 G+c54=00 G+c88=01 G+c62=00 G+c96=01	?fn=cc98;700 -;=G+f1e=02;@3a4b0;400 -;6 down;30 -;6 down;30 -;6 circle;60 -;!a;60 -;!b;60 -;!c;160 -	G+f20=01	quit at the continue menu: the Game Over board
+battle_calls	cc98	G+f1f=00 G+f20=00 G+f21=00 G+c54=08 G+c88=08 G+c62=00 G+c96=01	?fn=cc98;60 -;!a;40 -;!b;40 -;!c;40 -;!d;40 -;!e;40 -;!f;40 -;!g;40 -;!h;40 -;!i;40 -;!j;40 -;!k	fn=cc98	round start: All Set, Ready, Fight
+select_walk	12294	G+f20=02 G+f2b=01	?fn=13a68;200 -;6 right;50 -;!c01;6 right;50 -;!c02;6 right;50 -;!c03;6 right;50 -;!c04;6 right;50 -;!c05;6 right;50 -;!c06;6 right;50 -;!c07;6 right;50 -;!c08;6 right;50 -;!c09;6 right;50 -;!c10;6 right;50 -;!c11;6 right;50 -;!c12;6 right;50 -	fn=13a68 G+f2b=01	every character: name, type tag and Special Move text
+handicap	cc98	G+f1f=00 G+f20=02 G+f21=00 G+c54=00 G+c88=01 G+c62=00 G+c96=01	?fn=cc98;700 -;@46b04;60 -;!a;60 -;!b;60 -	fn=46f30	handicap select
+wireless_rematch	cc98	G+f1f=00 G+f20=02 G+f21=00 G+c54=00 G+c88=01 G+c62=00 G+c96=01 C+3cfb8=98f3200e	?fn=cc98;700 -;=G+f1e=03;@3a4b0;200 -;!a;200 -;!b;200 -	G+f24=08	wireless: menu after a match; the code poke makes practice open it (0x38E60 for 0x38DF0)
