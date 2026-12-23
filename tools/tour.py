@@ -12,6 +12,7 @@ import fnmatch
 import json
 import subprocess
 import sys
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -72,7 +73,7 @@ def sheets():
         host = next(b[2] for b in warp.BOXES if b[0] <= int(i, 16) < b[1])
         groups.setdefault(f"text_{host}", []).extend(shots or [en / f"view/{i}.png"])
     groups["captions"] = sorted((en / "captions/_run/opening").glob("*.png"))
-    bad = []
+    bad, jobs = [], []
     for name, shots in groups.items():
         twins = [jp / s.relative_to(en) for s in shots]
         lost = [p for p in (shots if name == "captions" else shots + twins) if not p.exists()]
@@ -81,7 +82,9 @@ def sheets():
             continue
         cmd = [sys.executable, "-X", "utf8", f"{SCRIPTS}/sheet.py", *map(str, shots), "--div", "1", "--max", "4"]
         cmd += ["--cols", "2"] if name == "captions" else ["--cols", "1", "--compare", str(twins[0].parent)]
-        subprocess.run([*cmd, "--out", str(SHEETS / f"{name}.png")], check=True, stdout=subprocess.DEVNULL)
+        jobs.append([*cmd, "--out", str(SHEETS / f"{name}.png")])
+    with ThreadPoolExecutor(8) as pool:
+        list(pool.map(lambda cmd: subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL), jobs))
     said = {n: len(json.loads((ROOT / f"script/story/{n}.json").read_text("utf8"))) for n in scripts}
     bad += [f"story_{n}: {len(groups[f'story_{n}'])} shots of {said[n]} messages" for n in scripts
             if len(groups[f"story_{n}"]) != said[n]]

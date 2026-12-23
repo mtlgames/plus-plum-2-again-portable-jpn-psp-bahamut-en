@@ -22,8 +22,10 @@ def font(name, size):
 def split(text, n, width, room, name=EXTRA, size=14):
     """Cut `text` into n parts whose letters fill cells of `width` px most evenly -> [(part, x scale)]."""
     f = font(name, size * SS)
-    adv = [f.getlength(c) / SS for c in text]
     spare = [room if i in (0, n - 1) else 0 for i in range(n)]  # the plate's round ends
+    if not isinstance(text, str):
+        return [(part, (width - s) * SS / f.getlength(part)) for part, s in zip(text, spare, strict=True)]
+    adv = [f.getlength(c) / SS for c in text]
     if n == 1:
         spare = [2 * room]
     even = (n * width - sum(spare)) / sum(adv)
@@ -42,21 +44,23 @@ def split(text, n, width, room, name=EXTRA, size=14):
     return best[n, len(text)][1]
 
 
-def words(text, n, width=18, height=18, room=2, size=14, widest=1.15, light=False):
-    """The letters of a label as an alpha mask, n cells wide; no letter crosses a cell edge."""
-    tight = font(EXTRA, size * SS).getlength(text) / SS > 1.25 * (n * width - 2 * room)
-    name = BOLD if tight or light else EXTRA  # the heavy strokes run together when squeezed
+def words(text, n, width=18, height=18, room=2, size=14, widest=1.15, light=False, parts=None):
+    """The letters of a label as an alpha mask, n cells wide; no letter crosses a cell edge. parts: the letters per cell."""
+    squeeze = (n * width - 2 * room) * SS / font(EXTRA, size * SS).getlength(text)
+    name = BOLD if squeeze < 0.8 or light else EXTRA  # the heavy strokes run together when squeezed
+    if squeeze < 0.8:
+        size = max(11, round(size * squeeze / 0.85))  # smaller letters read better than narrower ones
     f = font(name, size * SS)
     mask = Image.new("L", (n * width * SS, height * SS))
     box = f.getbbox("H", anchor="ls")
     base = round((height * SS - box[1]) / 2) - SS  # room for descenders
-    for i, (part, scale) in enumerate(split(text, n, width, room, name, size)):
+    for i, (part, scale) in enumerate(split(parts or text, n, width, room, name, size)):
         x = (i * width + (room if i == 0 else 0)) * SS
         space = (width - (room if i == 0 else 0) - (room if i == n - 1 else 0)) * SS
 
         scale = min(scale, widest)
         gap = (space - f.getlength(part) * scale) / len(part)  # what is left over goes between the letters
-        if n > 1 and i in (0, n - 1) and gap > SS:  # in an end cell, to the end of the plate: "On", not "O n"
+        if gap > SS and (i == n - 1 > 0 or i == 0 and n in (2, 3)):  # to the end of a short plate: "On", not "O n"
             x += (gap - SS) * len(part) if i == 0 else 0
             gap = SS
         for c in part:
@@ -102,6 +106,7 @@ class Sheet:
     """Cells of `size` px every `pitch` px from `first`; labels: (text, cells the code draws, cells the word fills)."""
     size, pitch, first, columns, width = 18, 18, 0, 7, None
     dim = None  # rows from the normal cells to their dimmed copies
+    looks = {}  # {label: what words() is told about it}
 
     def box(self, col, row):
         x, y = self.first + col * self.pitch, self.first + row * self.pitch
@@ -112,7 +117,7 @@ class Sheet:
         self.keep(old, new)
         for rows, tile in self.tiles(old):
             for text, spots in self.layout():
-                art = label(tile, text, len(spots))
+                art = label(tile, text, len(spots), **self.looks.get(text, {}))
                 for i, (col, row) in enumerate(spots):
                     new.paste(art.crop((i * self.size, 0, (i + 1) * self.size, self.size)), self.box(col, row + rows)[:2])
         return new
@@ -206,14 +211,20 @@ class Pause(Table):
 
 class Options(Table):
     pitch, first, columns, dim, width, across, empty = 19, 1, 6, 6, 240, 12, (11, 5)
-    labels = [("Difficulty", 4, 4, 0), ("Easy", 4, 2, 0), ("Normal", 2, 2, 0), ("Hard", 3, 2, 1), ("BGM Volume", 5, 5, 0),
-              ("SE Volume", 4, 4, 0), ("Story", 5, 2, 3), ("On", 2, 2, 0), ("Off", 2, 2, 0), ("Save/Load", 7, 4, 3),
+    # Normal had 2 cells and Easy 4: LEVELS moves one over
+    labels = [("Difficulty", 4, 4, 0), ("Easy", 3, 2, 0), ("Normal", 3, 3, 0), ("Hard", 3, 2, 1), ("BGM Volume", 5, 5, 0),
+              ("SE Volume", 4, 4, 0), ("Story", 5, 3, 2), ("On", 2, 2, 0), ("Off", 2, 2, 0), ("Save/Load", 7, 4, 3),
               ("Button Setup", 5, 5, 0), ("How to Play", 5, 5, 0), ("Save", 3, 2, 0), ("Load", 3, 2, 0), ("Autosave", 5, 4, 0)]
     WHERE = [(0x17F8, 0x1808, ("Difficulty", "Easy", "Normal", "Hard")), (0x1818, 0x1820, ("BGM Volume",)), (0x1828, 0x182C, ("SE Volume",)),
              (0x1830, 0x183C, ("Story", "On", "Off")), (0x1848, 0x1850, ("Save/Load",)), (0x1858, 0x1860, ("Button Setup",)),
              (0x1868, 0x1870, ("How to Play",)), (0x1878, 0x1888, ("Save", "Load", "Autosave", "On", "Off"))]
     BUTTONS = ["Color\nChange", "Special\nMove"]  # 3 cells each: what a button does
     POPUP_X = 0x17DC, [208, 226, 244, 262, 280, 227, 245, 322, 340]  # the Japanese cells stood 19 px apart, not 18
+    LEVEL_X = 0x17A4, [202, 220, 238, 289, 307, 325]  # Easy, Normal
+    LEVELS = [  # (address, original code, new code): first cell and count, then first and end, of the lit level
+        (0x4BB54, "24160004", "addiu $s6, $zero, 3"), (0x4BC24, "241e0008", "addiu $fp, $zero, 7"),
+        (0x4BC2C, "24160002", "addiu $s6, $zero, 3"), (0x4C100, "24020008", "addiu $v0, $zero, 7"),
+        (0x4C34C, "241e0008", "addiu $fp, $zero, 7")]
 
     def draw(self, old):
         new = super().draw(old)
@@ -230,7 +241,8 @@ class Options(Table):
             spots = self.cells(*texts)
             yield 1, columns, [c for c, _ in spots]
             yield 1, rows, [r for _, r in spots]
-        yield 1, self.POPUP_X[0], [b for x in self.POPUP_X[1] for b in (x & 255, x >> 8)]
+        for at, xs in (self.POPUP_X, self.LEVEL_X):
+            yield 1, at, [b for x in xs for b in (x & 255, x >> 8)]
 
 
 class Wireless(Table):
@@ -240,6 +252,8 @@ class Wireless(Table):
     WORDS = [("Yes", 2, [(0, 1), (5, 6)]), ("No", 2, [(2, 3), (7, 8)]), ("First to 1", 4, [(10, 11, 12, 13)]),
              ("First to 2", 4, [(14, 15, 16, 17)]), ("First to 3", 4, [(18, 19, 20, 21)]), ("Small", 3, [(22, 23, 24)]),
              ("Normal", 2, [(25, 26)]), ("Large", 3, [(27, 28, 29)])]
+    looks = {"Small": dict(size=11, light=True, parts=("S", "ma", "ll")), "Normal": dict(size=11, light=True),
+             "Large": dict(size=11, light=True, parts=("L", "arg", "e"))}  # Normal has two cells: all three in its size
     ROWS = [0] * 11 + [1] * 3 + [0] + [1] * 3 + [0] + [1] * 5 + [0, 1, 2, 2, 2, 0]
     CALLS = [0x40E88, 0x40EB8, 0x40EE8, 0x40F18, 0x40F48, 0x40F78, 0x40FA8, 0x40FD8, 0x41008, 0x41038, 0x41070, 0x410A0, 0x410D0, 0x41100,
              0x41130, 0x41164, 0x41198, 0x411C8, 0x411F8, 0x4122C, 0x41260, 0x41294, 0x412CC, 0x412FC, 0x4132C, 0x41358, 0x41384, 0x413B0,
@@ -310,8 +324,8 @@ pause, again = Pause("Continue", 0x84F4C, 0x84F68), Pause("Play Again", 0x84F84,
 SHEETS = {
     "title_btn": title.draw,
     "LoadingStr": Strip(1, 7, [("Loading", 7)]).draw,
-    "demoword": Strip(4, 4, [("Demo in Progress", 8), ("Press a Button", 8)]).draw,
-    "warning00b": Strip(1, 6, [("Committee Notice", 6)], 20).draw,
+    "demoword": Strip(4, 4, [("Demo  in Progress", 8), ("Press a Button", 8)]).draw,
+    "warning00b": Strip(1, 6, [("NOTICE", 6)], 20).draw,
     "pauseword": pause.draw,
     "netcontinue": again.draw,
     "net_word": wireless.draw,
@@ -328,12 +342,14 @@ LETTER_LIMITS = [  # (address, original code, new code): the last letter is 69 n
     (0x15578, "2c620078", "sltiu $v0, $v1, 65"), (0x15610, "2402007b", "addiu $v0, $zero, 69"),
     (0x15654, "2402007b", "addiu $v0, $zero, 69"),
     # "Last": both cells side by side in one row
-    (0x14834, "26c50024", "addiu $a1, $s6, 90"), (0x1483C, "240200c6", "addiu $v0, $zero, 36")]
+    (0x14834, "26c50024", "addiu $a1, $s6, 90"), (0x1483C, "240200c6", "addiu $v0, $zero, 36"),
+    # the same in the table after the attract demo
+    (0x15D64, "24020024", "addiu $v0, $zero, 90"), (0x15D70, "240200c6", "addiu $v0, $zero, 36")]
 
 
 def code_changes(word):
     """[(address, original code, new code)] of all menu changes in the program; word(address) reads the original."""
-    out = list(LETTER_LIMITS)
+    out = LETTER_LIMITS + Options.LEVELS
     for call, column in wireless.columns_of().items():
         at = next(a for a in range(call, call - 48, -4) if word(a) >> 16 == 0x2408)  # addiu $t0, $zero, u
         out.append((at, f"{word(at):08x}", f"addiu $t0, $zero, {1 + 19 * column}"))

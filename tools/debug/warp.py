@@ -385,15 +385,18 @@ def view_story(sid, out):
             if over():
                 return f"the script has {n} messages" if only else None
             n += 1
-            g.play("4 circle;12 -")  # shows the rest of a message still being typed
-            if op() != CHECK_KEY:
-                return f"message {n} was gone before its shot"
-            if not only or int(only) == n:
-                shutil.copyfile(g.shot(f"{n:02d}.png"), out / f"{name}_{n:02d}.png")
-                if only:
-                    return None
             here = g.word(DATA + STORY_POS)  # not op(): it can be back on CHECK_KEY before the next look
             moved = lambda: g.word(DATA + STORY_POS) != here or over()
+            g.step(8)
+            shot = g.shot(f"{n:02d}.png")
+            g.play("4 circle;12 -")  # shows the rest of a message still being typed
+            gone = moved()  # a one-word message ("Yeah!") was whole already, so the press ended it: keep the first shot
+            if not only or int(only) == n:
+                shutil.copyfile(shot if gone else g.shot(f"{n:02d}.png"), out / f"{name}_{n:02d}.png")
+                if only:
+                    return None
+            if gone:
+                continue
             for _ in range(5):  # the game (the original too) misses a press now and then
                 g.play("4 circle;20 -")
                 if moved():

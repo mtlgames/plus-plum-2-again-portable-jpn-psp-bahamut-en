@@ -105,16 +105,20 @@ class Pgf:
     def with_letters(self, style):
         """The font file with our letters: their records go to the end, and the characters' pointers follow."""
         out = bytearray(self.data)
-        for char, letter in letters(style).items():
+        records = {char: record(letter, self.advance_y) for char, letter in letters(style).items()}
+        note = int.from_bytes(self.stored("♪"), "little")  # stands in English lines: up with the letters
+        top = (note >> 35 & 127) + style.up  # after the size (14 bits), width, height and left edge (7 each)
+        records["♪"] = (note & ~(127 << 35) | top << 35).to_bytes(len(self.stored("♪")), "little")
+        for char, data in records.items():
             out += bytes(-(len(out) - self.glyphs) % 4)
             pointer, bit = (len(out) - self.glyphs) // 4, self.index(char) * self.pointer_bits
             if pointer >> self.pointer_bits:
                 raise ValueError("font too large for its pointers")
-            out += record(letter, self.advance_y)
+            out += data
             p = self.pointer_at + bit // 8
             word = int.from_bytes(out[p:p + 4], "little") & ~((1 << self.pointer_bits) - 1 << bit % 8)
             out[p:p + 4] = (word | pointer << bit % 8).to_bytes(4, "little")
-        return bytes(out)
+        return bytes(out) + bytes(256)  # without room after it the last letter, ~, is not drawn and takes no space
 
 
 if __name__ == "__main__":

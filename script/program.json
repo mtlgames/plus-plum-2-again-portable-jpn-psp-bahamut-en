@@ -99,7 +99,7 @@
   "id": "8192c",
   "box": "warning",
   "jp": "メモリースティック¶の空き容量が不足しています\\nセーブをするためには空き容量が%dKB以上必要です\\n　　　 他のセーブデータを削除しますか？",
-  "en": "Not enough free space on the Memory\\nStick¶. Saving needs %dKB\\nor more. Delete other save data?"
+  "en": "Not enough space on the Memory Stick¶\\n(%dKB needed). Delete other save data?"
  },
  {
   "id": "819b8",
@@ -117,7 +117,7 @@
   "id": "81a0c",
   "box": "warning",
   "jp": "メモリースティック¶がロックされている為\\n　　　　　セーブに失敗しました\\n　　　　 セーブを中止しますか？",
-  "en": "Saving failed because the\\nMemory Stick¶ is locked.\\nCancel saving?"
+  "en": "The Memory Stick¶ is locked, so saving\\nfailed. Cancel saving?"
  },
  {
   "id": "81a78",
@@ -315,7 +315,7 @@
   "id": "86ae8",
   "box": "howto",
   "jp": "『たて・横・かぎ型』に同じ色\\nを３個以上揃えると、石を消す\\nことができます",
-  "en": "Line up 3 or more of a color\\n'vertically, horizontally or\\nin an L' to clear the stones."
+  "en": "Line up 3 or more of a color\\nvertically, horizontally or\\nin an L to clear the stones."
  },
  {
   "id": "86b6c",

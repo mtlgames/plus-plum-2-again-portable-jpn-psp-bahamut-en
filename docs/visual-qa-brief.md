@@ -32,5 +32,9 @@ Not bugs, `ok`:
 - the PSP's own save dialog (Yes, No, Back, Enter, "Save completed") in English in both columns: it is the console's;
 - in `text_*` sheets a debug tool puts each system string into a box of one kind, so the box may sit over a screen that
   has nothing to do with it, and a yes/no choice may show under a sentence that asks nothing;
+- menu words lie on a row of square tiles that bob, spin or fly in one by one, as in the original: no letter may cross a tile
+  edge, so letter gaps are a little uneven and a word may sit up to 3 px off centre in its plate; a tile caught in mid-spin;
+- the menu label "Tournament Mode" and the wireless "Small / Normal / Large" in smaller letters: they have few tiles;
+- the "JR" and "CITY TIMES" signs in the opening's town street, and English on signs that is the same in the original;
 - lines spoken by Elmo ("Kyui"), dialect, stretched vowels and `~`: they are in the script;
 - anything identical on the right.

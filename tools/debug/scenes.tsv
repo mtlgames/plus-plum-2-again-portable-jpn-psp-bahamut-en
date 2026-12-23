@@ -109,9 +109,9 @@ stress_scores_tournament	1455c	G+f20=00 G+d9c=ffe0f505fee0f505fde0f505fce0f505fb
 stress_scores_survival	1455c	G+f20=01 G+dd4=ffe0f505fee0f505fde0f505fce0f505fbe0f505 G+e04=6363636363	300 -	fn=15148 G+f20=01	high scores: five of 9999999x, 99 wins
 stress_win	cc98	G+f1f=00 G+f20=00 G+f21=00 G+c54=00 G+c88=01 G+c62=00 G+c96=01	?fn=cc98;700 -;=G+e0c=ffe0f505;30 -;!battle;=G+f1e=03;@3a4b0;200 -;!a;200 -;!b;200 -	G+f20=00	round won with a score of 99999999
 battle_attack	cc98	G+f1f=00 G+f20=00 G+f21=00 G+c54=08 G+c88=08 G+c62=00 G+c96=01	?fn=cc98;2100 -;!a;60 -;!b;60 -;!c;60 -;!d;60 -;!e;60 -;!f;60 -;!g;60 -;!h;60 -;!i;60 -;!j;60 -;!k;60 -;!l;60 -;!m;60 -;!n;60 -;!o;60 -;!p;60 -;!q;60 -;!r;60 -;!s;60 -	G+f20=00	two computers fight: the +n Attack counter, calls
-battle_stage2	cc98	G+f1f=00 G+f20=00 G+f21=03 G+c54=00 G+c88=01 G+c62=00 G+c96=05	?fn=cc98;700 -	fn=cc98 loads=bgcg_10	stage 2, signs in the background
-battle_stage4	cc98	G+f1f=00 G+f20=00 G+f21=05 G+c54=00 G+c88=01 G+c62=00 G+c96=08	?fn=cc98;700 -	fn=cc98 loads=bgcg_30	stage 4, signs in the background
-battle_stage5	cc98	G+f1f=00 G+f20=00 G+f21=06 G+c54=00 G+c88=01 G+c62=00 G+c96=09	?fn=cc98;700 -	fn=cc98 loads=bgcg_40	stage 5, signs in the background
+signs_stage2	47d1c	G+f1f=01 G+f20=00 G+f21=03 G+c54=00 G+c88=01 G+c62=00 G+c96=05	?fn=48510;20 -;!a;20 -;!b;20 -;!c;20 -	fn=48510 loads=bgcg_10	stage 2 background before the first message: painted signs
+signs_stage4	47d1c	G+f1f=01 G+f20=00 G+f21=05 G+c54=00 G+c88=01 G+c62=00 G+c96=08	?fn=48510;20 -;!a;20 -;!b;20 -;!c;20 -	fn=48510 loads=bgcg_30	stage 4 background before the first message: painted signs
+signs_stage5	47d1c	G+f1f=01 G+f20=00 G+f21=06 G+c54=00 G+c88=01 G+c62=00 G+c96=09	?fn=48510;20 -;!a;20 -;!b;20 -;!c;20 -	fn=48510 loads=bgcg_40	stage 5 background before the first message: painted signs
 score_demo	15c54	G+f20=05	200 -;!a;300 -;!b;300 -	loads=ScoreBtn00,ScoreParts03	high scores of both modes, shown after the attract demo
 handicap	cc98	G+f1f=00 G+f20=02 G+f21=00 G+c54=00 G+c88=01 G+c62=00 G+c96=01	?fn=cc98;700 -;@46b04;60 -;!a;60 -;!b;60 -	fn=46f30	handicap select
 wireless_rematch	cc98	G+f1f=00 G+f20=02 G+f21=00 G+c54=00 G+c88=01 G+c62=00 G+c96=01 C+3cfb8=98f3200e	?fn=cc98;700 -;=G+f1e=03;@3a4b0;200 -;!a;200 -;!b;200 -	G+f24=08	wireless: menu after a match; the code poke makes practice open it (0x38E60 for 0x38DF0)

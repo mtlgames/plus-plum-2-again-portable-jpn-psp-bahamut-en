@@ -165,13 +165,13 @@ def moves(*texts):
         im = Image.new("RGBA", im.size)
         for i, text in enumerate(texts):
             for k, part in enumerate(text.split("\n")):
-                line(im, part, (0, 26 * i + 12 * k, 123, 26 * i + 12 * k + 14), 10.5, "ffffff", EXTRA, "l", rim=(1.2, "70801c"), squeeze=0.66)
+                line(im, part, (0, 26 * i + 12 * k, 118, 26 * i + 12 * k + 14), 10.5, "ffffff", EXTRA, "l", rim=(1.2, "70801c"), squeeze=0.66)
         return im
     return draw
 
 
 picture("charaselect01")(moves(
-    "Drops a row of Weights on\nthe opponent's field", "Adds a row of Color Stones\nto the bottom of their field",
+    "Drops a row of Weights\non the opponent's field", "Adds a row of Color Stones\nto the bottom of their field",
     "Turns their most common\nColor Stone to its pair color", "Drops Color Stones on their\nfield in the shape of a cross"))
 picture("charaselect02")(moves(
     "Turns their least common\nColor Stone into Weights", "Clears the most common\nColor Stone from your field",
@@ -279,7 +279,7 @@ def chapters(im):
         line(im, text, (0, 20 * (i + 1), 176, 20 * (i + 1) + 19), 17, "804815", EXTRA, "l", rim=(1.6, "f3ecc7"))
     mirror(im, (34, 181, 151, 193), 2, 32)
     im.paste(icon, (98, 180))
-    line(im, "To end the lesson:", (2, 181, 91, 193), 11, "9a5a30", BOLD, "r")
+    line(im, "To finish:", (2, 181, 91, 193), 12,"9a5a30", BOLD, "r")
     line(im, "button", (110, 181, 150, 193), 12, "9a5a30", BOLD, "l")
     return im
 
