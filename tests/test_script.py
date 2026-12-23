@@ -34,7 +34,7 @@ def test_script_files_match_the_disc(files):
         have = [{k: e.get(k) for k in w} for e, w in zip(script.load(path), want, strict=True)]
         assert have == want, path
     on_disk = {p for p in script.SCRIPT.rglob("*.json")}
-    assert on_disk == {script.file_of(p) for p in files}
+    assert on_disk == {script.file_of(p) for p in [*files, script.CAPTIONS]}
 
 
 def test_roundtrip(files):
@@ -80,9 +80,12 @@ def test_insert(files):
     new = script.insert(AA00, files[AA00], [line])
     assert b'DrawMessage(0,0,0,0,"Huh... is that you Kanan?","voice_aa000");' in new
     assert [t[0]["jp"] for t in script.texts(AA00, new)][1:] == [t[0]["jp"] for t in script.texts(AA00, files[AA00])][1:]
+    new = script.insert(AA00, files[AA00], [{"id": "aa00:01", "en": "one\\ntwo\\nthree\\nfour"}])
+    assert b'DrawMessage(0,2,0,0,"one\\ntwo\\nthree\\nfour","voice_aa000");' in new  # a fourth line gets a 4-line bubble
     title = script.insert(script.XMB, files[script.XMB], [{"id": "title", "en": "Plus Plum 2 Again"}])
     assert script.texts(script.XMB, title)[0][0]["jp"] == "Plus Plum 2 Again"
-    for path, bad in ((AA00, {"id": "aa00:01", "en": "Huh, you"}), (AA00, {"id": "aa00:99", "en": "x"}),
-                      (AA00, {"id": "aa00:01", "en": "x" * 256}), (script.BOOT, {"id": "81654", "en": "x" * 24})):
+    for path, bad in ((AA00, {"id": "aa00:01", "en": "a real\nbreak"}), (AA00, {"id": "aa00:99", "en": "x"}),
+                      (AA00, {"id": "aa00:01", "en": "x" * 256}), (script.BOOT, {"id": "8192c", "en": "x" * 141}),
+                      (script.BOOT, {"id": "806b8", "en": "x" * 24})):
         with pytest.raises(ValueError):
             script.insert(path, files[path], [bad])

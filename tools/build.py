@@ -10,7 +10,9 @@ import tempfile
 from functools import lru_cache
 from pathlib import Path
 
+import captions
 import check_rom
+import engine
 import iso9660
 import lsd
 import script
@@ -67,13 +69,21 @@ def repack(out, files, disc):
     iso9660.patch(ROM, out, files)
 
 
-def build():
+def build(out=OUT, load=script.load):
+    """load(path): the entries (id, en) to put into that file of the disc."""
     check_rom.check()
-    OUT.parent.mkdir(exist_ok=True)
+    out.parent.mkdir(exist_ok=True)
     disc = read_disc()
-    files = {p: pack(p, script.insert(p, unpack(p, disc[p]), script.load(p)), disc[p]) for p in disc if script.file_of(p)}
-    repack(OUT, files, disc)
-    print(f"built {OUT.relative_to(ROOT).as_posix()} ({OUT.stat().st_size} bytes)")
+    files = {}
+    for p in filter(script.file_of, disc):
+        plain = script.insert(p, unpack(p, disc[p]), load(p))
+        if p == BOOT:
+            plain = captions.insert(plain, load(script.CAPTIONS), disc)
+        files[p] = pack(p, engine.patch_program(plain) if p == BOOT else plain, disc[p])
+    files[engine.JIS2UCS] = engine.patch_table(disc[engine.JIS2UCS])
+    files.update((p, engine.patch_font(p, disc[p])) for p in engine.FONTS)
+    repack(out, files, disc)
+    print(f"built {out.relative_to(ROOT).as_posix()} ({out.stat().st_size} bytes)")
 
 
 if __name__ == "__main__":

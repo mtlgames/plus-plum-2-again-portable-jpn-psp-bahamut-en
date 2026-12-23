@@ -47,6 +47,7 @@ TITLE_EXIT = 0x1135C  # lui a1 / addiu a1 at +8: the demo handler that exit goes
 LOAD_LSD = 0x1BE4  # LoadFileLSD(name, &data, &size)
 STORY = 0x48510  # handler: story scene
 STORY_OP = 0x11FF60  # opcode the script is on
+STORY_POS = 0x1201BC  # how far the script is read, in bytes
 CHECK_KEY = 3  # opcode: the message is up and waits for a button
 BOOTING = (0x17148, 0x17194, 0x17730)  # handlers: load, save prompts, logos
 # No save: cross = don't create one, circle = confirm.
@@ -325,6 +326,8 @@ BOXES = [
     (0x84D00, 0x85000, "boot_save_none", 0, (0xDE9C, 0xDF20)),  # warning box: quit, wireless
     (0x85640, 0x85680, "boot_save_none", 0, (0xDE9C, 0xDF20)),  # warning box: loading
     (0x852E0, 0x85340, "boot_save_none", 0, (0xDE9C, 0xDF20)),  # warning box: connection lost, WLAN off
+    (0x851D8, 0x85240, "boot_save_none", 0, (0xDE9C, 0xDF20)),  # warning box: no answer, stopped, waiting
+    (0x8526C, 0x85298, "boot_save_none", 0, (0xDE9C, 0xDF20)),  # warning box: challenged
     (0x85180, 0x852E0, "wireless_search", 0, (0x3E814, 0x3F810)),  # lobby line
     (0x86580, 0x866B0, "options", 0, (0x4E144, 0x4E434)),  # help line, scrolls
     (0x868A0, 0x87600, "howto_intro", 600, (0x4FA20,)),  # how-to-play bubble, types ~6 frames a character
@@ -389,8 +392,13 @@ def view_story(sid, out):
                 shutil.copyfile(g.shot(f"{n:02d}.png"), out / f"{name}_{n:02d}.png")
                 if only:
                     return None
-            g.play("4 circle")
-            g.until(lambda: op() != CHECK_KEY or over(), 300, f"end of message {n}")
+            here = g.word(DATA + STORY_POS)  # not op(): it can be back on CHECK_KEY before the next look
+            moved = lambda: g.word(DATA + STORY_POS) != here or over()
+            for _ in range(5):  # the game (the original too) misses a press now and then
+                g.play("4 circle;20 -")
+                if moved():
+                    break
+            g.until(moved, 300, f"end of message {n}")
 
     return sid, row["start"], run
 

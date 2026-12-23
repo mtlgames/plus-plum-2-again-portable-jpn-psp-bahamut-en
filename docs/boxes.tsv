@@ -1,0 +1,8 @@
+# group	wrap	line_max	shot	note   (px groups: pixels, checked by tools/lint.py; else cells; shots: warp.py view ID --rom build/marker.iso)
+story	px	254	work/qa/shots/box_story.png	256 px texture; 3 lines, 4 in bubbles 2 and 3; the last line only to 234 px: the cursor sits there
+howto	px	254	work/qa/shots/box_howto.png	256 px texture, 3 lines
+warning	px	254	work/qa/shots/box_warning.png	256 px texture, centred by the build; 2 lines above a yes/no choice
+caption	px	254	work/qa/shots/box_caption.png	2 lines, drawn by tools/captions.py over the opening
+lobby	px	254	work/qa/shots/box_lobby.png	one line; only 256 px of the 512 px texture show
+options	px	510	work/qa/shots/box_options.png	one line that scrolls by; the texture ends at 512 px
+save	none	42	work/qa/shots/box_save.png	left column of the PSP's save dialog, about 5.7 px a letter; the byte length of the slot is the tighter limit

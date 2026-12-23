@@ -24,8 +24,11 @@ roundtrip and the coverage.
 - `メモリースティック¶`: the `¶` is drawn as ™ (guess: only the code was read; look at it in the marker build).
 - **Pointers:** each ELF string is loaded by a relocated `lui`/`addiu` pair, no tables. A longer string goes to new space
   and its pair is repointed (`tools/elf.py refs ADDR` lists every user; 3 strings have 2-3 users).
-- **Free space:** none proven. The longest zero run in the file-backed data is 707 bytes at file 0x8AFE5 and is probably
-  live. Many slots have room for English; otherwise grow the ELF (`platform-psp.md`, "Growing it").
+- **Free space (verified):** log strings (`psp_font : SetText : ...`) only go to `0xC86C`, which returns without reading them.
+  `engine.SPARE` lists them: 3,288 bytes for program strings that outgrow their slot (`script.move`), and
+  `engine.CAPTION_ROOM`, 2,104 bytes, for the captions. A slot a string moved out of joins the spare room. If that ever runs
+  out: grow the ELF (`platform-psp.md`, "Growing it").
+- 8192c goes through `sprintf` into a stack buffer: 140 bytes at most (`script.MAX_BYTES`).
 
 ## Scripts (verified: opcode table at d:0x218, stride 0x144; edited scripts boot)
 Plain text, LF line ends, most with a final NUL, one call per line. Opcodes: Init LoadSound PlaySound CheckKey Wait DrawMessage DrawMesWindow Exit
@@ -42,12 +45,14 @@ SetWindowPos StopSound Clear DeleteSound SetFace Jump ScrInit NextGame SetOffSet
   Two original lines in `aa04` have a missing quote and still work, so an extractor must split on commas too.
 - Each string argument has a 256-byte slot: 255 bytes of text at most.
 
-**To do in phase 5:** commas and double quotes for English. Cheapest idea: write a spare byte in the script and turn it into
-`,` or `"` where the reader stores the character (`0x48EC4`).
+**Fixed in the build:** `script.insert` stores `,` and `"` as the half-width codes `､` and `｢`, which no text uses, and the
+character table `jis2ucs.bin` turns those into the real characters (`engine.STAND_IN`). A `;` in a text is safe (verified).
+A story line with four lines gets the 4-line twin of its bubble by itself.
 
 ## Renderer (verified: `0x7EF4` SetText read, English drawn in-game)
 - sceFont glyphs from a PGF, drawn into a 4-bit texture per text object, **proportional** (each glyph's own advance).
-  `096.PGF` (story, system, help) and `07.PGF` (one use, `0x43DA0`) both have ASCII. No VWF work needed.
+  `096.PGF` (story, help, lobby) and `07.PGF` (warning boxes, `0x43DA0`). Their own ASCII letters are all 8.5 px wide with no
+  real descenders, so the build puts proportional ones in (`tools/pgf.py`, `docs/fonts.md`), about 7 px a letter.
 - No word wrap: lines break only at `\n`. Text past the texture edge is cut.
 - Text object: +0x0C line height, +0x11C extra x advance, +0x11E extra line height, +0x120 / +0x122 texture width and
   height, +0x125 character count per line (10 lines).
@@ -58,12 +63,18 @@ SetWindowPos StopSound Clear DeleteSound SetFace Jump ScrInit NextGame SetOffSet
 | Option help (scrolls past, so length is free) | 512 x 32 | `0x4E110` |
 | Wireless messages | 512 x 32 | `0x3E6F8` |
 
-**To do in phase 5:** the typewriter effect reveals `count x 17` px per line (`0x4A500` upper bubble, `0x4A820` lower), right
-for full-width kana only. An English line of more than 15 characters reveals past 256 px and the texture repeats: a second
-copy of the line's start appears at its right (verified). Clamp the width to the texture.
-- Original lines are at most 15 characters (about 240 px). English at that font runs about 8-9 px a character: ~28 per line.
+- **Typewriter effect:** it reveals `count x 17` px per line (`0x4A500` upper bubble, `0x4A820` lower), right for full-width
+  kana only; past 256 px the texture repeats. The build stores the line's real width / 17 as the count (`engine.CODE`).
+- **Warning boxes:** each call site has its own x and letter squeeze, made for its Japanese line. The build gives all of them
+  one x and no squeeze, and `script.centre` pads each line to the middle, so the English in `script/` has no padding.
+- Box sizes in pixels: `docs/boxes.tsv`, checked by `tools/lint.py`.
 
-## Voices without text
-The opening plays 13 voiced lines with no text on screen (`VOICE_DD090`-`092`, `BB090`-`091`, `AA090`-`092`,
-`CC091`-`095`; file names in play order in `.rodata` from 0x81B1B). Battle shouts are voice only too. Subtitling the opening is a
-phase 5 question: it is drawn by the engine, not a movie.
+## Captions: voices without text
+The opening plays 13 voiced lines, all by Mana, with no text on screen (`VOICE_DD090`-`092`, `BB090`-`091`, `AA090`-`092`,
+`CC091`-`095`; file names in play order in `.rodata` from 0x81B1B). `script/captions.json` holds what they say (transcribed with
+faster-whisper large-v3 in two passes, which differ only in one word each of `bb090` and `cc094`; no person checked the wording) and `tools/captions.py` draws the English:
+- The two `PLAY` calls (`0xF160`, `0x929C`) go to `play`, which knows a voice by the size of its sound file and sets the caption
+  text in the warning boxes' text object. The frame's `DRAW_ALL` call (`0x7E4`) goes to `frame`, which draws the text 9 times
+  (outline, then white) while the voice is heard.
+- Each caption stays as long as its voice, 2.0 to 6.6 s: `python -X utf8 tools/debug/opening.py ISO OUT` lists and shoots them.
+- Battle shouts are voice only too and have no captions.

@@ -5,5 +5,4 @@ per file; a font with no known licence doesn't go into a release.
 
 | File | Source (URL, version) | Licence | Redistributable in a patch | Used for | Changes made |
 |---|---|---|---|---|---|
-| <fonts/vwf_8px.png> | <drawn for this project> | <MIT, same as repo> | yes | <dialogue VWF> | <-> |
-| <fonts/Title.ttf> | <url, v1.2> | <OFL 1.1> | <yes, as rendered glyphs> | <typeset.py title cards> | <-> |
+| `fonts/MPLUSRounded1c-Bold-ascii.ttf` | M PLUS Rounded 1c Bold, version 1.060, Google Fonts (`ofl/mplusrounded1c`) | OFL 1.1 (`fonts/OFL.txt`), no reserved font name | yes, as rendered glyphs | English letters in both of the game's PGF fonts (`tools/pgf.py`) | subset to ASCII |
