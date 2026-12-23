@@ -6,7 +6,7 @@
   "bubble": 0,
   "voice": "voice_aa000",
   "jp": "あや…カナンじゃねーか…",
-  "en": ""
+  "en": "Huh... Is that you, Kanan?"
  },
  {
   "id": "aa00:02",
@@ -15,7 +15,7 @@
   "bubble": 0,
   "voice": "voice_bb000",
   "jp": "いきなりテオとの勝負か……\\nついてないね",
-  "en": ""
+  "en": "Up against Teo right\\nfrom the start...\\nJust my luck."
  },
  {
   "id": "aa00:03",
@@ -24,7 +24,7 @@
   "bubble": 0,
   "voice": "voice_aa001",
   "jp": "まぁ……しょうがないよな。\\nカナンが弱気になるのもわかるよ",
-  "en": ""
+  "en": "Well... it can't be helped. I get why\\nyou're losing your nerve, Kanan."
  },
  {
   "id": "aa00:04",
@@ -33,7 +33,7 @@
   "bubble": 0,
   "voice": "voice_bb001",
   "jp": "は？",
-  "en": ""
+  "en": "What?"
  },
  {
   "id": "aa00:05",
@@ -42,7 +42,7 @@
   "bubble": 0,
   "voice": "voice_aa002",
   "jp": "善戦してるように見える戦い方を\\nしてやるからさ。そう気落ちする\\nなよ",
-  "en": ""
+  "en": "I'll fight so it looks like you're\\ngiving me a good match. So\\ndon't be so glum, okay?"
  },
  {
   "id": "aa00:06",
@@ -51,7 +51,7 @@
   "bubble": 1,
   "voice": "voice_bb002",
   "jp": "な、何言ってるんだよ、テオ！！\\nそうじゃなくって、知り合い同士\\nが初戦からさぁ…",
-  "en": ""
+  "en": "Wh-What are you talking about,\\nTeo!! That's not it! I just mean, two\\nfriends in the very first round..."
  },
  {
   "id": "aa00:07",
@@ -60,7 +60,7 @@
   "bubble": 0,
   "voice": "voice_aa003",
   "jp": "ああ、いいっていいって、わかっ\\nてるさ",
-  "en": ""
+  "en": "It's okay, it's okay. I get it."
  },
  {
   "id": "aa00:08",
@@ -69,6 +69,6 @@
   "bubble": 0,
   "voice": "voice_aa004",
   "jp": "カナンに恥をかかせるような真似\\nは絶対しない。だから、そう心配\\nすんなよな",
-  "en": ""
+  "en": "I'd never do anything to\\nembarrass you, Kanan. So don't\\nyou worry about a thing."
  }
 ]

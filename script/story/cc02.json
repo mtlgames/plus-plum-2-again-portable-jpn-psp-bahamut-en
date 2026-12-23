@@ -6,7 +6,7 @@
   "bubble": 0,
   "voice": "voice_cc013",
   "jp": "むむーー。強敵現る！",
-  "en": ""
+  "en": "Hmmm. A formidable foe appears!"
  },
  {
   "id": "cc02:02",
@@ -15,7 +15,7 @@
   "bubble": 0,
   "voice": "voice_dd008",
   "jp": "何言ってんのよ、マナちゃんった\\nら。私だって試合は初めてなんだ\\nから",
-  "en": ""
+  "en": "What are you saying,\\nMana-chan? This is my first\\nmatch, too, you know."
  },
  {
   "id": "cc02:03",
@@ -24,7 +24,7 @@
   "bubble": 0,
   "voice": "voice_cc014",
   "jp": "ん、そっか。１面だったよね、\\nそういえば",
-  "en": ""
+  "en": "Oh, right. This is Stage 1,\\nnow that I think about it."
  },
  {
   "id": "cc02:04",
@@ -33,7 +33,7 @@
   "bubble": 0,
   "voice": "voice_dd009",
   "jp": "え？…１面？",
-  "en": ""
+  "en": "Huh? ...Stage 1?"
  },
  {
   "id": "cc02:05",
@@ -42,7 +42,7 @@
   "bubble": 0,
   "voice": "voice_cc015",
   "jp": "そうですよ、イ・チ・メ・ン。\\n１面と言ったら、ザコのステージ\\nじゃないですかぁ",
-  "en": ""
+  "en": "That's right, S-T-A-G-E O-N-E.\\nAnd Stage 1 is always the one\\nwith the small fry, right~?"
  },
  {
   "id": "cc02:06",
@@ -51,7 +51,7 @@
   "bubble": 0,
   "voice": "voice_dd010",
   "jp": "ザコって…？？",
-  "en": ""
+  "en": "Small fry...??"
  },
  {
   "id": "cc02:07",
@@ -60,7 +60,7 @@
   "bubble": 0,
   "voice": "voice_cc016",
   "jp": "というわけで、誰にでも勝てるよ\\nうになってるわけ。\\n気楽に頑張りましょーっ！",
-  "en": ""
+  "en": "So it's made so that anybody\\ncan win. Let's all relax and\\ndo our best, okaaay!"
  },
  {
   "id": "cc02:08",
@@ -69,6 +69,6 @@
   "bubble": 0,
   "voice": "voice_dd011",
   "jp": "あのー、マナちゃん？\\n誰と喋っているのかしら…",
-  "en": ""
+  "en": "Um, Mana-chan?\\nWho are you talking to...?"
  }
 ]

@@ -6,7 +6,7 @@
   "bubble": 0,
   "voice": "voice_ee003",
   "jp": "ん…。お前、何を隠し持っている",
-  "en": ""
+  "en": "Hm... You. What are you hiding?"
  },
  {
   "id": "bb08:02",
@@ -15,7 +15,7 @@
   "bubble": 0,
   "voice": "voice_bb038",
   "jp": "え？誰が…？\\n何を…？？\\nどこに…？？？",
-  "en": ""
+  "en": "Huh? Who...?\\nHiding what...??\\nWhere...???"
  },
  {
   "id": "bb08:03",
@@ -24,7 +24,7 @@
   "bubble": 0,
   "voice": "voice_ee004",
   "jp": "お前が、何者かを、そのツボの中\\nに、だ。シラを切り２対１で勝負\\nに挑むなど卑怯な…",
-  "en": ""
+  "en": "You. Somebody. In that jar.\\nPlaying dumb so you can fight\\nme two on one... You coward."
  },
  {
   "id": "bb08:04",
@@ -33,7 +33,7 @@
   "bubble": 1,
   "voice": "voice_zz003",
   "jp": "なんだ、兄ちゃん。\\nケンカ売るならはっきり売りな！",
-  "en": ""
+  "en": "What's that, pal?\\nIf yer pickin' a fight, spit it out!"
  },
  {
   "id": "bb08:05",
@@ -42,7 +42,7 @@
   "bubble": 1,
   "voice": "voice_ee005",
   "jp": "なっ。ペットが喋くっただに！",
-  "en": ""
+  "en": "Wha!? Yer pet done talked!"
  },
  {
   "id": "bb08:06",
@@ -51,7 +51,7 @@
   "bubble": 1,
   "voice": "voice_ee006",
   "jp": "……貴様、異能使いか！！",
-  "en": ""
+  "en": "......Fiend! So you're a\\nwielder of strange powers!!"
  },
  {
   "id": "bb08:07",
@@ -60,7 +60,7 @@
   "bubble": 0,
   "voice": "voice_bb039",
   "jp": "あのー、何か話が違う方に流れて\\n全然みえないんですけどー…",
-  "en": ""
+  "en": "Umm, this is going off in some\\ndirection I can't follow at all..."
  },
  {
   "id": "bb08:08",
@@ -69,7 +69,7 @@
   "bubble": 1,
   "voice": "voice_zz004",
   "jp": "そうだそうだ。俺はペットなんか\\nじゃないぞ！改めやがれぃ！",
-  "en": ""
+  "en": "Darn right! I ain't no pet!\\nTake that back, ya hear!"
  },
  {
   "id": "bb08:09",
@@ -78,7 +78,7 @@
   "bubble": 0,
   "voice": "voice_ee007",
   "jp": "ふん、異能使い同士なら力を制御\\nする必要もあるまい",
-  "en": ""
+  "en": "Hmph. Between two wielders\\nof strange powers, there's\\nno need to hold mine back."
  },
  {
   "id": "bb08:10",
@@ -87,7 +87,7 @@
   "bubble": 0,
   "voice": "voice_bb040",
   "jp": "いや、だからさ…",
-  "en": ""
+  "en": "No, I mean, look..."
  },
  {
   "id": "bb08:11",
@@ -96,7 +96,7 @@
   "bubble": 1,
   "voice": "voice_ee008",
   "jp": "本気でやってやる。\\nペット共々かかってこい！",
-  "en": ""
+  "en": "I'll fight you for real.\\nYou and your pet, come at me!"
  },
  {
   "id": "bb08:12",
@@ -105,6 +105,6 @@
   "bubble": 1,
   "voice": "voice_zz005",
   "jp": "だから、改めやがれぃ！\\nこの、スットコドッコイ！！",
-  "en": ""
+  "en": "I told ya, take that back!\\nYa blasted blockhead!!"
  }
 ]

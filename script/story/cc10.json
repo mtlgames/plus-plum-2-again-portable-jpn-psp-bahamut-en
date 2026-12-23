@@ -6,7 +6,7 @@
   "bubble": 0,
   "voice": "voice_cc048",
   "jp": "ついに、決勝まで辿り着いたわ。\\nここまで来たら負けられない！！",
-  "en": ""
+  "en": "I've finally made it to the\\nfinal. I can't lose now that\\nI've come this far!!"
  },
  {
   "id": "cc10:02",
@@ -15,7 +15,7 @@
   "bubble": 0,
   "voice": "voice_jj016",
   "jp": "ふっはっはっはっはーーーっ。\\n良い気迫だ！これは面白い戦いに\\nなりそうだ",
-  "en": ""
+  "en": "Fwahahahahaaa!\\nWhat spirit! This promises to\\nbe an interesting battle."
  },
  {
   "id": "cc10:03",
@@ -24,7 +24,7 @@
   "bubble": 1,
   "voice": "voice_cc049",
   "jp": "だ、誰！？？",
-  "en": ""
+  "en": "Wh-Who's there!??"
  },
  {
   "id": "cc10:04",
@@ -33,7 +33,7 @@
   "bubble": 1,
   "voice": "voice_jj017",
   "jp": "この町を守り愛して２０余年",
-  "en": ""
+  "en": "For over 20 years I have loved\\nand protected this town!"
  },
  {
   "id": "cc10:05",
@@ -42,7 +42,7 @@
   "bubble": 1,
   "voice": "voice_jj018",
   "jp": "町の発展！町人の笑顔！！\\nそして熱くきびしい勝負こそ我が\\n生きがい！！",
-  "en": ""
+  "en": "The growth of the town! The smiles\\nof its people!! And a fierce, heated\\nbattle! These are what I live for!!"
  },
  {
   "id": "cc10:06",
@@ -51,7 +51,7 @@
   "bubble": 1,
   "voice": "voice_jj019",
   "jp": "わぁーたしが！！\\n町長だぁぁーーーーっ！！！！",
-  "en": ""
+  "en": "IIII AAAM!!\\nTHE MAYOOOR!!!!"
  },
  {
   "id": "cc10:07",
@@ -60,7 +60,7 @@
   "bubble": 0,
   "voice": "voice_cc050",
   "jp": "ワータシガー町長？？\\nギャグっぽい名前ね……",
-  "en": ""
+  "en": "Aiyam D. Mayor??\\nSounds like a gag name......"
  },
  {
   "id": "cc10:08",
@@ -69,7 +69,7 @@
   "bubble": 1,
   "voice": "voice_jj020",
   "jp": "ギャグでも名前でもないわーっ！\\n初対面且つ目上の者に対してその\\n態度！",
-  "en": ""
+  "en": "It's no gag, and it's no naaame!\\nSuch an attitude, to your elder,\\non our very first meeting!"
  },
  {
   "id": "cc10:09",
@@ -78,7 +78,7 @@
   "bubble": 1,
   "voice": "voice_jj021",
   "jp": "侮辱罪＆小生意気罪で逮捕してや\\nる！クサイ飯でも食って腹を冷や\\nすがよい！！",
-  "en": ""
+  "en": "I'll arrest you for contempt and\\nfirst-degree smart-aleckry! Go eat\\nprison slop till your belly aches!!"
  },
  {
   "id": "cc10:10",
@@ -87,7 +87,7 @@
   "bubble": 1,
   "voice": "voice_cc051",
   "jp": "横暴だーーっ！！",
-  "en": ""
+  "en": "That's tyrannyyy!!"
  },
  {
   "id": "cc10:11",
@@ -96,7 +96,7 @@
   "bubble": 0,
   "voice": "voice_jj022",
   "jp": "ふむ、確かにな。ならば、この俺\\nに勝負で勝てたら、無罪にしてや\\nろう",
-  "en": ""
+  "en": "Hmm, indeed it is. Then if you\\ncan beat me in this match, I\\nshall find you not guilty."
  },
  {
   "id": "cc10:12",
@@ -105,7 +105,7 @@
   "bubble": 1,
   "voice": "voice_cc052",
   "jp": "なぬ！！……そちも悪よのう",
-  "en": ""
+  "en": "Oho!! ......You are a wicked\\none too, my good man."
  },
  {
   "id": "cc10:13",
@@ -114,7 +114,7 @@
   "bubble": 0,
   "voice": "voice_jj023",
   "jp": "んんーふっふっふ。お主もな",
-  "en": ""
+  "en": "Hmmm-hmm-hmm. As are you."
  },
  {
   "id": "cc10:14",
@@ -123,7 +123,7 @@
   "bubble": 0,
   "voice": "voice_cc053",
   "jp": "ところで、決行はいつに…",
-  "en": ""
+  "en": "By the way, when do we\\ncarry out the plan...?"
  },
  {
   "id": "cc10:15",
@@ -132,7 +132,7 @@
   "bubble": 0,
   "voice": "voice_jj024",
   "jp": "そこが問題よのう。失敗は許され\\nないがゆえ…",
-  "en": ""
+  "en": "That is the question. For\\nwe cannot afford to fail..."
  },
  {
   "id": "cc10:16",
@@ -141,7 +141,7 @@
   "bubble": 0,
   "voice": "voice_cc054",
   "jp": "…では、わたくしめに良い考えが\\n１つ…",
-  "en": ""
+  "en": "...Then, if I may be so\\nbold, I have a good idea..."
  },
  {
   "id": "cc10:17",
@@ -150,6 +150,6 @@
   "bubble": 3,
   "voice": "voice_jj025",
   "jp": "おお、そうか！で、どんな良い策\\nが…ってオイ！司会者っ！！！\\nさっさと止めて試合を始めろ！！",
-  "en": ""
+  "en": "Ooh, do you! And what sort of clever\\nscheme... HEY! Announcer!!! Stop\\nus already and start the match!!"
  }
 ]

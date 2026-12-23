@@ -6,7 +6,7 @@
   "bubble": 0,
   "voice": "voice_dd012",
   "jp": "あれ、テオ君。こんなところで\\n何してるの？",
-  "en": ""
+  "en": "Oh, Teo-kun.\\nWhat are you doing here?"
  },
  {
   "id": "dd00:02",
@@ -15,7 +15,7 @@
   "bubble": 0,
   "voice": "voice_aa054",
   "jp": "あぁ、道に迷っちゃってー…\\nじゃ、なくって試合だよ！\\nフローラとやるの！俺が！！",
-  "en": ""
+  "en": "Yeah, I got lost...\\nI mean, no, it's a match!\\nI'm fighting you, Flora! Me!!"
  },
  {
   "id": "dd00:03",
@@ -24,7 +24,7 @@
   "bubble": 0,
   "voice": "voice_dd013",
   "jp": "えっ！あ、そうなんだ。\\nごめんなさい",
-  "en": ""
+  "en": "Huh!? Oh, is it?\\nI'm sorry."
  },
  {
   "id": "dd00:04",
@@ -33,7 +33,7 @@
   "bubble": 0,
   "voice": "voice_aa055",
   "jp": "らしくないなぁ……ボーーっとし\\nちゃってさ。\\n何かあったのか？",
-  "en": ""
+  "en": "This isn't like you......\\nYou're spacing out.\\nDid something happen?"
  },
  {
   "id": "dd00:05",
@@ -42,6 +42,6 @@
   "bubble": 0,
   "voice": "voice_dd014",
   "jp": "ううん、何でもないの。\\nさっ、そろそろ始めましょうか",
-  "en": ""
+  "en": "No, it's nothing.\\nNow, shall we begin?"
  }
 ]

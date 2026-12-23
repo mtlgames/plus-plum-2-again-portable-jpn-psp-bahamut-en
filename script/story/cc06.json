@@ -6,7 +6,7 @@
   "bubble": 0,
   "voice": "voice_ll007",
   "jp": "そこのお嬢さん、そこのお嬢さん",
-  "en": ""
+  "en": "You there, miss. You there, miss."
  },
  {
   "id": "cc06:02",
@@ -15,7 +15,7 @@
   "bubble": 0,
   "voice": "voice_cc031",
   "jp": "えっ？？あたしの事？？",
-  "en": ""
+  "en": "Huh?? Do you mean me??"
  },
  {
   "id": "cc06:03",
@@ -24,7 +24,7 @@
   "bubble": 0,
   "voice": "voice_ll008",
   "jp": "そうです。あなたの髪型。\\nぼかぁ、感銘を受けましたよ",
-  "en": ""
+  "en": "I do. That hairstyle of yours.\\nIt has moved me deeply."
  },
  {
   "id": "cc06:04",
@@ -33,7 +33,7 @@
   "bubble": 2,
   "voice": "voice_ll009",
   "jp": "存在感があるのにうるさくなく\\n非常に個性的なのに嫌味のない。\\n人の技とはとても思えません。\\nすんばらしいでっすっ！",
-  "en": ""
+  "en": "It stands out, but it's never\\nloud. So unique, yet never tacky.\\nIt can't be the work of human\\nhands. It's wonderfuuul!"
  },
  {
   "id": "cc06:05",
@@ -42,7 +42,7 @@
   "bubble": 0,
   "voice": "voice_cc032",
   "jp": "えっ？へへっ、\\nやっぱそうかなぁ～",
-  "en": ""
+  "en": "Huh? Heehee,\\nI thought so, too~"
  },
  {
   "id": "cc06:06",
@@ -51,7 +51,7 @@
   "bubble": 0,
   "voice": "voice_ll010",
   "jp": "そうですよ！まさに、コーディネ\\nイトはこーでねーと～ぉっ！",
-  "en": ""
+  "en": "Absolutely! With a 'do like that,\\nthere's nothing you can't 'dooo~!"
  },
  {
   "id": "cc06:07",
@@ -60,6 +60,6 @@
   "bubble": 0,
   "voice": "voice_cc033",
   "jp": "…………………………あんた…、\\nただそれが言いたかっただけね…\\n……",
-  "en": ""
+  "en": "....................You...... just\\nwanted to say that, didn't you......"
  }
 ]

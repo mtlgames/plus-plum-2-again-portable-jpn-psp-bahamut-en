@@ -6,7 +6,7 @@
   "bubble": 0,
   "voice": "voice_ll003",
   "jp": "ふっふふんふ～～ん、そ～～れ、\\nふっふふ～んふ～ん、や～～れ♪",
-  "en": ""
+  "en": "Hm-hmm-hm-hmmm~, and a-one~,\\nhm-hmmm~hm-hmm~,\\nand a-twooo~♪"
  },
  {
   "id": "bb06:02",
@@ -15,7 +15,7 @@
   "bubble": 0,
   "voice": "voice_bb027",
   "jp": "くすっ、陽気な子だなぁ…",
-  "en": ""
+  "en": "Heh, what a cheerful kid..."
  },
  {
   "id": "bb06:03",
@@ -24,7 +24,7 @@
   "bubble": 0,
   "voice": "voice_bb028",
   "jp": "って、あれ……雪だるま？？\\nなんで、雪だるまが…。それに、\\nあの竪琴どっかで…",
-  "en": ""
+  "en": "Wait, huh...... a snowman??\\nWhy is there a snowman...? And\\nI've seen that harp somewhere..."
  },
  {
   "id": "bb06:04",
@@ -33,7 +33,7 @@
   "bubble": 0,
   "voice": "voice_ll004",
   "jp": "やぁやぁ、君が次の相手だね。\\nよろしく～ベンベン",
-  "en": ""
+  "en": "Hey hey, so you're my next\\nopponent. Nice to meet you~!\\nTwang twang~!"
  },
  {
   "id": "bb06:05",
@@ -42,7 +42,7 @@
   "bubble": 0,
   "voice": "voice_bb029",
   "jp": "あの、もしかしてあなたは………\\n冬の大妖精…様ですか？",
-  "en": ""
+  "en": "Um, could you possibly be......\\nthe Great Fairy...... of Winter?"
  },
  {
   "id": "bb06:06",
@@ -51,7 +51,7 @@
   "bubble": 0,
   "voice": "voice_ll005",
   "jp": "あれ、僕の事知っている人がこの\\n時代にいるなんて。\\nめずらしいなぁ",
-  "en": ""
+  "en": "Oh my, someone in this age\\nknows who I am. How unusual."
  },
  {
   "id": "bb06:07",
@@ -60,7 +60,7 @@
   "bubble": 0,
   "voice": "voice_bb030",
   "jp": "やっぱりそうなんだ！村の歴史書\\nに出てましたから",
-  "en": ""
+  "en": "I knew it! You were in our\\nvillage's history book."
  },
  {
   "id": "bb06:08",
@@ -69,7 +69,7 @@
   "bubble": 2,
   "voice": "voice_bb031",
   "jp": "でも、大妖精様なんて髭ボウボウ\\nで物静かなおじいちゃんだと思っ\\nてたけど、見た目も内面も若々し\\nい方だったんですね",
-  "en": ""
+  "en": "But I thought the Great Fairy\\nwould be a quiet old man with\\na bushy beard. You look so\\nyoung, and act young, too."
  },
  {
   "id": "bb06:09",
@@ -78,7 +78,7 @@
   "bubble": 0,
   "voice": "voice_ll006",
   "jp": "まぁ、大妖精なだけに、大陽性っ\\nですから。\\nははっ、なんちてなんちて",
-  "en": ""
+  "en": "Well, I'm the Great Fairy, so of\\ncourse I'm in \"fairy\" good spirits!\\nHa ha, just kidding, kidding!"
  },
  {
   "id": "bb06:10",
@@ -87,6 +87,6 @@
   "bubble": 1,
   "voice": "voice_zz999",
   "jp": "……………………………………",
-  "en": ""
+  "en": ".............................."
  }
 ]

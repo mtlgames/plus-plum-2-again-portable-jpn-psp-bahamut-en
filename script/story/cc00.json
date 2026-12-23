@@ -6,7 +6,7 @@
   "bubble": 1,
   "voice": "voice_cc005",
   "jp": "は！！バカ警報が……バカ警報が\\n鳴っているわ！",
-  "en": ""
+  "en": "Gasp!! My idiot alarm......\\nMy idiot alarm is going off!"
  },
  {
   "id": "cc00:02",
@@ -15,7 +15,7 @@
   "bubble": 0,
   "voice": "voice_aa051",
   "jp": "ナニソレ？？俺には何にも聞こえ\\nないぞ？？",
-  "en": ""
+  "en": "What's that?? I don't\\nhear anything??"
  },
  {
   "id": "cc00:03",
@@ -24,7 +24,7 @@
   "bubble": 0,
   "voice": "voice_cc006",
   "jp": "テオに反応してるのよ。あたしの\\n頭の中で『危険！危険！！近づい\\nたらバカが移ちゃうよ～』って",
-  "en": ""
+  "en": "It's reacting to you, Teo. In\\nmy head it's going, \"Danger!\\nDanger!! Get close and\\nyou'll catch his stupid~!\""
  },
  {
   "id": "cc00:04",
@@ -33,7 +33,7 @@
   "bubble": 3,
   "voice": "voice_aa052",
   "jp": "なんだとーっ。いつもいつも脈絡\\nなくケンカ売りやがってもーーっ\\n今日という今日はぎゃふんと言わ\\nせてやるからなぁぁ！！",
-  "en": ""
+  "en": "Why, youuu! Always picking fights\\nout of nowhere! Today's the\\nday I make you say \"uncle\"!!"
  },
  {
   "id": "cc00:05",
@@ -42,7 +42,7 @@
   "bubble": 0,
   "voice": "voice_cc007",
   "jp": "ぎゃふん",
-  "en": ""
+  "en": "Uncle."
  },
  {
   "id": "cc00:06",
@@ -51,7 +51,7 @@
   "bubble": 1,
   "voice": "voice_aa053",
   "jp": "ぐぬぬぬあぁーーっっ！！",
-  "en": ""
+  "en": "Grrrraaaaaah!!"
  },
  {
   "id": "cc00:07",
@@ -60,6 +60,6 @@
   "bubble": 0,
   "voice": "voice_cc008",
   "jp": "試合前の心理戦は、あたしの大勝\\nね。ちょろいもんっすよ！",
-  "en": ""
+  "en": "I win the pre-match mind games\\nby a landslide. Easy-peasy!"
  }
 ]

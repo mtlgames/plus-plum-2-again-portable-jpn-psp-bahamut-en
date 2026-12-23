@@ -6,7 +6,7 @@
   "bubble": 0,
   "voice": "voice_aa012",
   "jp": "？？？お前が…もしかして……\\n次の相手か？？？",
-  "en": ""
+  "en": "??? Are you... by any\\nchance...... my next opponent???"
  },
  {
   "id": "aa03:02",
@@ -15,7 +15,7 @@
   "bubble": 0,
   "voice": "voice_gg000",
   "jp": "きゅきゃ、きゅぁあ～い",
-  "en": ""
+  "en": "Kyukya, kyuaaai~!"
  },
  {
   "id": "aa03:03",
@@ -24,7 +24,7 @@
   "bubble": 0,
   "voice": "voice_aa013",
   "jp": "なんか、喜んでるなぁ。宙に浮い\\nてるし。　　　変なヤツ",
-  "en": ""
+  "en": "It looks kinda happy. It's floating\\nin the air, too. What a weirdo."
  },
  {
   "id": "aa03:04",
@@ -33,7 +33,7 @@
   "bubble": 0,
   "voice": "voice_gg001",
   "jp": "きゅきゃ、きゅぁあ～い\\nきゅーーっっ",
-  "en": ""
+  "en": "Kyukya, kyuaaai~!\\nKyuuuu!!"
  },
  {
   "id": "aa03:05",
@@ -42,7 +42,7 @@
   "bubble": 0,
   "voice": "voice_aa014",
   "jp": "…………………ま、いいか。\\nよーーーーし、このまま優勝まで\\n駆け上がるぜ！",
-  "en": ""
+  "en": "............Oh well.\\nAll riiight! I'm gonna charge\\nstraight through to the title!"
  },
  {
   "id": "aa03:06",
@@ -51,6 +51,6 @@
   "bubble": 0,
   "voice": "voice_gg002",
   "jp": "きゅぁあ～いっ",
-  "en": ""
+  "en": "Kyuaaai~!"
  }
 ]

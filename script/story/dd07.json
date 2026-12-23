@@ -6,7 +6,7 @@
   "bubble": 0,
   "voice": "voice_dd033",
   "jp": "次の相手はあなたね、よろしくっ",
-  "en": ""
+  "en": "You're my next opponent.\\nNice to meet you!"
  },
  {
   "id": "dd07:02",
@@ -15,7 +15,7 @@
   "bubble": 0,
   "voice": "voice_dd034",
   "jp": "私ね、この町の人じゃないんだ。\\nあなたも、違うところから来たみ\\nたいだけど、どこから来たの？",
-  "en": ""
+  "en": "You know, I'm not from this town.\\nYou look like you're from somewhere\\nelse, too. Where are you from?"
  },
  {
   "id": "dd07:03",
@@ -24,7 +24,7 @@
   "bubble": 0,
   "voice": "voice_ff012",
   "jp": "あ、はい。北方の村「守座」から\\n来ました",
-  "en": ""
+  "en": "Oh, yes. I come from \"Kamisuwa,\"\\na village in the north."
  },
  {
   "id": "dd07:04",
@@ -33,7 +33,7 @@
   "bubble": 0,
   "voice": "voice_dd035",
   "jp": "北かぁ～。私行った事ないのよ。\\nどんなところなの？",
-  "en": ""
+  "en": "The north~. I've never\\nbeen there. What's it like?"
  },
  {
   "id": "dd07:05",
@@ -42,7 +42,7 @@
   "bubble": 0,
   "voice": "voice_ff013",
   "jp": "北はいいですよ～。\\n何と言っても一番は「こたつ」！",
-  "en": ""
+  "en": "The north is wonderful~. And the\\nbest thing of all is... the \"kotatsu\"!"
  },
  {
   "id": "dd07:06",
@@ -51,7 +51,7 @@
   "bubble": 0,
   "voice": "voice_dd036",
   "jp": "こた…つ？",
-  "en": ""
+  "en": "Kota...tsu?"
  },
  {
   "id": "dd07:07",
@@ -60,7 +60,7 @@
   "bubble": 0,
   "voice": "voice_ff014",
   "jp": "そう。手の届く範囲に色々な物を\\n集めてですね、おこたの中に寝転\\nがるの",
-  "en": ""
+  "en": "Yes. You gather all sorts of things\\nwithin arm's reach, and then you\\nlie down inside your kotatsu."
  },
  {
   "id": "dd07:08",
@@ -69,7 +69,7 @@
   "bubble": 2,
   "voice": "voice_ff015",
   "jp": "中はものすご～く暖かくて、ウト\\nウト～としながらお蜜柑の皮をむ\\nいて頬張るとこの上ない幸せを感\\nじられるの",
-  "en": ""
+  "en": "It's sooo warm inside. You doze,\\npeel a mandarin, and stuff your\\ncheeks. There's no greater bliss."
  },
  {
   "id": "dd07:09",
@@ -78,7 +78,7 @@
   "bubble": 0,
   "voice": "voice_ff016",
   "jp": "私だけの要塞って感じで、落ち着\\nくんですよ～",
-  "en": ""
+  "en": "It feels like my very own\\nfortress. It's so calming~"
  },
  {
   "id": "dd07:10",
@@ -87,7 +87,7 @@
   "bubble": 0,
   "voice": "voice_dd037",
   "jp": "へぇ～そうなんだ。\\nちょっと、いいなぁ～",
-  "en": ""
+  "en": "Wow~, I see.\\nThat sounds kinda nice~"
  },
  {
   "id": "dd07:11",
@@ -96,7 +96,7 @@
   "bubble": 2,
   "voice": "voice_ff017",
   "jp": "でね、テレビ見ながらアハハ～っ\\nて笑ってるとたま～に首とか足と\\nかがつっちゃったりするんだけど\\nこれがまたいい塩梅なのよね～",
-  "en": ""
+  "en": "And when you laugh at the TV,\\nnow and then you get a cramp\\nin your neck or your foot. And\\neven that is rather pleasant~"
  },
  {
   "id": "dd07:12",
@@ -105,7 +105,7 @@
   "bubble": 0,
   "voice": "voice_dd038",
   "jp": "そ、そうなの？",
-  "en": ""
+  "en": "I-Is it?"
  },
  {
   "id": "dd07:13",
@@ -114,7 +114,7 @@
   "bubble": 0,
   "voice": "voice_ff018",
   "jp": "そうそう、遠くの物を腕伸ばして\\n取るのが、わたし頑張ってます！\\nって気持ちになれてね",
-  "en": ""
+  "en": "Yes, yes. And when you stretch\\nout your arm for something\\nfar away, you feel like you're\\nreally working hard!"
  },
  {
   "id": "dd07:14",
@@ -123,7 +123,7 @@
   "bubble": 0,
   "voice": "voice_ff019",
   "jp": "なんとか取れた時の達成感が気持\\nちよくて、それでまたウトウト～\\nとくるから、身を任せて眠るの",
-  "en": ""
+  "en": "And it feels so good when you finally\\nget it. Then you're drowsy again, so\\nyou just let yourself drift off."
  },
  {
   "id": "dd07:15",
@@ -132,7 +132,7 @@
   "bubble": 2,
   "voice": "voice_ff020",
   "jp": "そうするとね起きた時、体はガチ\\nガチでいうこときかないわ、汗で\\nベトベトだわで、ものすごーく気\\nだるいんだけどね",
-  "en": ""
+  "en": "Then when you wake up,\\nyou're so stiff you can't move,\\nall sticky with sweat, and\\nfeeling awfully sluggish."
  },
  {
   "id": "dd07:16",
@@ -141,7 +141,7 @@
   "bubble": 2,
   "voice": "voice_ff021",
   "jp": "そんな時に小鳥のさえずりが聞こ\\nえたりすると、わたし生きてる～\\nって素敵な気分になれちゃう。\\nそんなお得感もあるのよ",
-  "en": ""
+  "en": "But if you hear the birds\\nchirping right then, you feel so\\nwonderful, like \"I'm alive~!\"\\nIt's such a good deal."
  },
  {
   "id": "dd07:17",
@@ -150,7 +150,7 @@
   "bubble": 0,
   "voice": "voice_dd039",
   "jp": "そ、それはどうかと……",
-  "en": ""
+  "en": "I-I'm not so sure about that......"
  },
  {
   "id": "dd07:18",
@@ -159,7 +159,7 @@
   "bubble": 0,
   "voice": "voice_ff022",
   "jp": "でも、行き過ぎると目覚めなかっ\\nたりするの。うちのおじい様がそ\\nうだったんだけどね",
-  "en": ""
+  "en": "But if you overdo it, you may never\\nwake up. That's what happened\\nto my grandfather, you see."
  },
  {
   "id": "dd07:19",
@@ -168,6 +168,6 @@
   "bubble": 1,
   "voice": "voice_dd040",
   "jp": "布団で寝ましょう！布団で！！",
-  "en": ""
+  "en": "Sleep in a futon!\\nA futon, please!!"
  }
 ]

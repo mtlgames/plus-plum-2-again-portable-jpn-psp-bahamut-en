@@ -6,7 +6,7 @@
   "bubble": 0,
   "voice": "voice_dd030",
   "jp": "次の相手はあなたですね。\\nどうぞ、よろしく",
-  "en": ""
+  "en": "You're my next opponent.\\nNice to meet you."
  },
  {
   "id": "dd06:02",
@@ -15,7 +15,7 @@
   "bubble": 0,
   "voice": "voice_ll011",
   "jp": "おお、なぁんて礼儀の正しい人で\\nしょう。何か、たしなんでいるの\\nですかぁ？",
-  "en": ""
+  "en": "Ohh, what a polite person you are.\\nDo you practice some sort of art~?"
  },
  {
   "id": "dd06:03",
@@ -24,7 +24,7 @@
   "bubble": 0,
   "voice": "voice_dd031",
   "jp": "たしなむ…なんていう程のもので\\nはないですが、格闘技を少しやっ\\nてます",
-  "en": ""
+  "en": "I wouldn't call it an \"art,\"\\nbut I do a little martial arts."
  },
  {
   "id": "dd06:04",
@@ -33,7 +33,7 @@
   "bubble": 2,
   "voice": "voice_ll012",
   "jp": "ほほー、格闘技…ですかぁ。\\n格闘家は、かくとぉーーあるべき\\nかぁ～！あはは～～なんちてなん\\nちて",
-  "en": ""
+  "en": "Ho ho, martial arts~. Well, a fighter\\nmust always do what's fight~!\\nAha ha~, just kidding, kidding!"
  },
  {
   "id": "dd06:05",
@@ -42,7 +42,7 @@
   "bubble": 0,
   "voice": "voice_dd032",
   "jp": "あ、あの、ごめんなさい。\\n今のって笑うところ…だったの？",
-  "en": ""
+  "en": "U-Um, I'm sorry.\\nWas that... supposed to be funny?"
  },
  {
   "id": "dd06:06",
@@ -51,6 +51,6 @@
   "bubble": 0,
   "voice": "voice_ll013",
   "jp": "うぅっ、まだまだ修行が足らない\\nなぁ。サメザメサメザメ…",
-  "en": ""
+  "en": "Ugh, I still need more\\ntraining. Sob sob sob..."
  }
 ]

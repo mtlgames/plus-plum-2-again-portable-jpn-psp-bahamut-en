@@ -6,7 +6,7 @@
   "bubble": 0,
   "voice": "voice_bb003",
   "jp": "あれっ…テオ",
-  "en": ""
+  "en": "Huh... Teo."
  },
  {
   "id": "bb00:02",
@@ -15,7 +15,7 @@
   "bubble": 0,
   "voice": "voice_aa047",
   "jp": "いきなりカナンとかぁ",
-  "en": ""
+  "en": "Right off the bat\\nagainst Kanan, huh..."
  },
  {
   "id": "bb00:03",
@@ -24,7 +24,7 @@
   "bubble": 0,
   "voice": "voice_aa048",
   "jp": "普通は組み合わせ決める時に考慮\\nするもんじゃないのかぁ？こーい\\nうのって",
-  "en": ""
+  "en": "Don't they usually think\\nabout stuff like this when\\nthey make the matchups?"
  },
  {
   "id": "bb00:04",
@@ -33,7 +33,7 @@
   "bubble": 0,
   "voice": "voice_bb004",
   "jp": "だろうけど……参加してる人数。\\n結構多いからね",
-  "en": ""
+  "en": "Probably, but... there are\\nquite a few people taking part."
  },
  {
   "id": "bb00:05",
@@ -42,7 +42,7 @@
   "bubble": 0,
   "voice": "voice_aa049",
   "jp": "まぁ、しょうがないか。どうせ、\\nいつかは戦う事になるんだしな",
-  "en": ""
+  "en": "Well, oh well. We were gonna have\\nto fight sooner or later anyway."
  },
  {
   "id": "bb00:06",
@@ -51,7 +51,7 @@
   "bubble": 0,
   "voice": "voice_bb005",
   "jp": "そうそう、この戦いが事実上の\\n決勝戦ってヤツさ。お客さんに\\nすごい試合を見せてやろう！",
-  "en": ""
+  "en": "That's right. You could say this\\nmatch is the real final. Let's show\\nthe crowd something amazing!"
  },
  {
   "id": "bb00:07",
@@ -60,6 +60,6 @@
   "bubble": 0,
   "voice": "voice_aa050",
   "jp": "あぁ！",
-  "en": ""
+  "en": "Yeah!"
  }
 ]

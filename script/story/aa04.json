@@ -6,7 +6,7 @@
   "bubble": 0,
   "voice": "voice_aa015",
   "jp": "なんだぁ？ずいぶんとちっこい奴\\nが相手だなぁ",
-  "en": ""
+  "en": "What the...? My\\nopponent's awfully tiny."
  },
  {
   "id": "aa04:02",
@@ -15,7 +15,7 @@
   "bubble": 1,
   "voice": "voice_hh000",
   "jp": "なんでちゅとーーーー。そんな事\\n肝っ玉のちいちゃそうなお子ちゃ\\nまに言われたくないでちゅな～",
-  "en": ""
+  "en": "Whaaat did you say!? I don't\\nwanna hear dat fwom a wittle\\nkid wid wittle bitty guts~!"
  },
  {
   "id": "aa04:03",
@@ -24,7 +24,7 @@
   "bubble": 1,
   "voice": "voice_aa016",
   "jp": "なにーーっ。お前こそ赤ん坊のく\\nせに！！そ～ろそろお昼寝の時間\\nじゃないのか～？",
-  "en": ""
+  "en": "Whaaat!? You're the baby here!!\\nIsn't it about time for your nap~?"
  },
  {
   "id": "aa04:04",
@@ -33,7 +33,7 @@
   "bubble": 1,
   "voice": "voice_hh001",
   "jp": "むかっっ！眠るのはお前の方で\\nちゅ。いっちゅんでお先真っ暗に\\nちてやるぅぅ",
-  "en": ""
+  "en": "Gwrr!! You're da one goin' to\\nsweep! One second, an' I'll make\\nyour future pitch-bwack!"
  },
  {
   "id": "aa04:05",
@@ -42,7 +42,7 @@
   "bubble": 0,
   "voice": "voice_hh002",
   "jp": "おまけに、寝てる横で\\n世にもおちょろちい話をささやい\\nてやるでちゅ！",
-  "en": ""
+  "en": "An' while you sweep, I'll whisper\\nscawy stowies wight in your ear!"
  },
  {
   "id": "aa04:06",
@@ -51,7 +51,7 @@
   "bubble": 0,
   "voice": "voice_aa017",
   "jp": "うっ…",
-  "en": ""
+  "en": "Urk..."
  },
  {
   "id": "aa04:07",
@@ -60,7 +60,7 @@
   "bubble": 0,
   "voice": "voice_hh003",
   "jp": "ぴっこ～～ん。その反応、もちか\\nちてもちかちて～～ぇ？",
-  "en": ""
+  "en": "Piiing~! Dat weaction...\\nCould it be? Could it beee~?"
  },
  {
   "id": "aa04:08",
@@ -69,6 +69,6 @@
   "bubble": 1,
   "voice": "voice_aa018",
   "jp": "だーーーーーーーーーーーっ！！\\nうっせぇぇーーーっ！！\\nさっさと勝負だ勝負っ！！！",
-  "en": ""
+  "en": "DAAAAAAAAAH!!\\nShut uuuup!!\\nLet's just fight already, fight!!!"
  }
 ]

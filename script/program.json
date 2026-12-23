@@ -3,480 +3,480 @@
   "id": "805e8",
   "box": "save",
   "jp": "ぷらすぷらむ２ａｇａｉｎ",
-  "en": ""
+  "en": "Plus Plum 2 Again"
  },
  {
   "id": "80610",
   "box": "save",
   "jp": "ぷらすぷらむ２ａｇａｉｎのセーブデータです",
-  "en": ""
+  "en": "Plus Plum 2 Again save data"
  },
  {
   "id": "806b8",
   "box": "save",
   "jp": "ｎｏ　ｄａｔａ",
-  "en": ""
+  "en": "no data"
  },
  {
   "id": "81578",
   "box": "warning",
   "jp": "　　　　自動セーブを有効にしました\\nメモリースティック デュオ¶アクセスランプ\\nが点滅している間はメモリースティック¶を抜\\nいたり、本体の電源を切らないで下さい",
-  "en": ""
+  "en": "Autosave is now on. While the Memory\\nStick Duo¶ access indicator is\\nflashing, do not remove the Memory\\nStick¶ or turn off the system."
  },
  {
   "id": "8161c",
   "box": "warning",
   "jp": "セーブデータが壊れています\\n　ロードを中止しますか？",
-  "en": ""
+  "en": "The save data is corrupted.\\nCancel loading?"
  },
  {
   "id": "81654",
   "box": "warning",
   "jp": "　 ロードが完了しました",
-  "en": ""
+  "en": "Loading complete."
  },
  {
   "id": "81670",
   "box": "warning",
   "jp": "　　セーブデータが見つかりませんでした\\n　　　　　ロードを中止しますか？",
-  "en": ""
+  "en": "No save data was found.\\nCancel loading?"
  },
  {
   "id": "816bc",
   "box": "warning",
   "jp": "　　セーブデータが見つかりませんでした\\n　　　 セーブデータを作成しますか？",
-  "en": ""
+  "en": "No save data was found.\\nCreate save data?"
  },
  {
   "id": "8170c",
   "box": "warning",
   "jp": "　ロードを中止しますか？",
-  "en": ""
+  "en": "Cancel loading?"
  },
  {
   "id": "81728",
   "box": "warning",
   "jp": "メモリースティック¶が見つかりませんでした\\n　　　　　ロードを中止しますか？",
-  "en": ""
+  "en": "No Memory Stick¶ was found.\\nCancel loading?"
  },
  {
   "id": "81778",
   "box": "warning",
   "jp": "ロード中にメモリースティック¶が抜かれました\\n　　　　　 ロードを中止しますか？",
-  "en": ""
+  "en": "The Memory Stick¶ was removed\\nwhile loading. Cancel loading?"
  },
  {
   "id": "817cc",
   "box": "warning",
   "jp": "セーブデータのロードに失敗しました\\n　　　ロードを中止しますか？",
-  "en": ""
+  "en": "Failed to load the save data.\\nCancel loading?"
  },
  {
   "id": "81810",
   "box": "warning",
   "jp": "　ロードが中断されました\\n　ロードを中止しますか？",
-  "en": ""
+  "en": "Loading was interrupted.\\nCancel loading?"
  },
  {
   "id": "81870",
   "box": "warning",
   "jp": "メモリースティック¶が見つかりませんでした\\n　　　　　セーブを中止しますか？",
-  "en": ""
+  "en": "No Memory Stick¶ was found.\\nCancel saving?"
  },
  {
   "id": "818c0",
   "box": "warning",
   "jp": "自動セーブを停止します",
-  "en": ""
+  "en": "Autosave will be turned off."
  },
  {
   "id": "818d8",
   "box": "warning",
   "jp": "セーブ中にメモリースティック¶が抜かれました\\n　　　　　 セーブを中止しますか？",
-  "en": ""
+  "en": "The Memory Stick¶ was removed\\nwhile saving. Cancel saving?"
  },
  {
   "id": "8192c",
   "box": "warning",
   "jp": "メモリースティック¶の空き容量が不足しています\\nセーブをするためには空き容量が%dKB以上必要です\\n　　　 他のセーブデータを削除しますか？",
-  "en": ""
+  "en": "Not enough free space on the Memory\\nStick¶. Saving needs %dKB\\nor more. Delete other save data?"
  },
  {
   "id": "819b8",
   "box": "warning",
   "jp": " セーブに失敗しました\\nセーブを中止しますか？",
-  "en": ""
+  "en": "Saving failed.\\nCancel saving?"
  },
  {
   "id": "819e8",
   "box": "warning",
   "jp": "他のセーブデータを削除しますか？",
-  "en": ""
+  "en": "Delete other save data?"
  },
  {
   "id": "81a0c",
   "box": "warning",
   "jp": "メモリースティック¶がロックされている為\\n　　　　　セーブに失敗しました\\n　　　　 セーブを中止しますか？",
-  "en": ""
+  "en": "Saving failed because the\\nMemory Stick¶ is locked.\\nCancel saving?"
  },
  {
   "id": "81a78",
   "box": "warning",
   "jp": "　セーブが中断されました\\n　セーブを中止しますか？",
-  "en": ""
+  "en": "Saving was interrupted.\\nCancel saving?"
  },
  {
   "id": "81aac",
   "box": "warning",
   "jp": "自動セーブ機能を有効にしますか？",
-  "en": ""
+  "en": "Turn on autosave?"
  },
  {
   "id": "84dfc",
   "box": "warning",
   "jp": "　　タイトル画面に戻ります\\n　　　 よろしいですか？",
-  "en": ""
+  "en": "You will return to the title screen.\\nIs that OK?"
  },
  {
   "id": "84e34",
   "box": "warning",
   "jp": "キャラクター選択画面に戻ります\\n　　　 よろしいですか？",
-  "en": ""
+  "en": "You will return to the character\\nselect screen. Is that OK?"
  },
  {
   "id": "84e70",
   "box": "warning",
   "jp": "マッチング画面に戻ります\\n　　よろしいですか？",
-  "en": ""
+  "en": "You will return to the matching screen.\\nIs that OK?"
  },
  {
   "id": "84ea4",
   "box": "warning",
   "jp": "ワイヤレスＬＡＮスイッチがオフになっています\\n　　　対戦相手との通信が切断されました",
-  "en": ""
+  "en": "The WLAN switch is off.\\nThe connection to your opponent was lost."
  },
  {
   "id": "84efc",
   "box": "warning",
   "jp": "対戦相手からの通信を待っています",
-  "en": ""
+  "en": "Waiting for your opponent..."
  },
  {
   "id": "84f20",
   "box": "warning",
   "jp": "対戦相手との通信が切断されました",
-  "en": ""
+  "en": "The connection to your opponent was lost."
  },
  {
   "id": "851a4",
   "box": "lobby",
   "jp": "対戦相手が見つかりません  ",
-  "en": ""
+  "en": "No opponents were found."
  },
  {
   "id": "851d8",
   "box": "warning",
   "jp": "相手からの応答がありませんでした ",
-  "en": ""
+  "en": "Your opponent did not respond."
  },
  {
   "id": "851fc",
   "box": "warning",
   "jp": "　　通信が中断されました",
-  "en": ""
+  "en": "The connection was interrupted."
  },
  {
   "id": "85218",
   "box": "warning",
   "jp": "相手からの応答を待っています\\n　　　　　　キャンセル  ",
-  "en": ""
+  "en": "Waiting for your opponent to respond.\\nCancel"
  },
  {
   "id": "85250",
   "box": "lobby",
   "jp": "ニックネームがありません ",
-  "en": ""
+  "en": "You have no nickname."
  },
  {
   "id": "8526c",
   "box": "warning",
   "jp": "対戦を申し込まれました 対戦を開始しますか ",
-  "en": ""
+  "en": "You have been challenged to a match.\\nStart the match?"
  },
  {
   "id": "85298",
   "box": "lobby",
   "jp": "対戦相手を選択してください  ",
-  "en": ""
+  "en": "Choose an opponent."
  },
  {
   "id": "852e4",
   "box": "warning",
   "jp": "対戦相手との通信が切断されました ",
-  "en": ""
+  "en": "The connection to your opponent was lost."
  },
  {
   "id": "85308",
   "box": "warning",
   "jp": "ワイヤレスＬＡＮスイッチがオフになっています \\n　　　対戦相手との通信が切断されました",
-  "en": ""
+  "en": "The WLAN switch is off.\\nThe connection to your opponent was lost."
  },
  {
   "id": "8564c",
   "box": "warning",
   "jp": "ゲームデータを読み込み中です",
-  "en": ""
+  "en": "Loading game data..."
  },
  {
   "id": "86594",
   "box": "options",
   "jp": "コンピュータの強さを設定します ",
-  "en": ""
+  "en": "Set the strength of the computer."
  },
  {
   "id": "865b8",
   "box": "options",
   "jp": "音楽の音の大きさを設定します ",
-  "en": ""
+  "en": "Set the volume of the music."
  },
  {
   "id": "865d8",
   "box": "options",
   "jp": "効果音とボイスの大きさを設定します ",
-  "en": ""
+  "en": "Set the volume of the sound effects and voices."
  },
  {
   "id": "865fc",
   "box": "options",
   "jp": "大会モードのストーリーをスキップします ",
-  "en": ""
+  "en": "Choose whether to skip the story in Tournament Mode."
  },
  {
   "id": "86624",
   "box": "options",
   "jp": "セーブ・ロード・自動セーブの設定をします ",
-  "en": ""
+  "en": "Change the save, load and autosave settings."
  },
  {
   "id": "86650",
   "box": "options",
   "jp": "ゲーム中に使用するボタンを設定します ",
-  "en": ""
+  "en": "Set the buttons used during the game."
  },
  {
   "id": "86678",
   "box": "options",
   "jp": "ゲームの簡単な説明を見ることができます ",
-  "en": ""
+  "en": "View a simple explanation of the game."
  },
  {
   "id": "868ac",
   "box": "howto",
   "jp": "それでは、ゲームの説明を始め\\nさせていただきます",
-  "en": ""
+  "en": "Now, allow me to explain\\nthe game."
  },
  {
   "id": "868fc",
   "box": "howto",
   "jp": "石は方向キーの左・右で移動、\\n方向キーの下で高速落下できます",
-  "en": ""
+  "en": "Move stones with left and right\\non the directional buttons.\\nPress down to drop them fast."
  },
  {
   "id": "86978",
   "box": "howto",
   "jp": "落下中の石は『色変化』ボタンを\\n押す事で、その石が持っている\\nもう一方の色に変わります",
-  "en": ""
+  "en": "While a stone is falling, press\\nthe 'Color Change' button to\\nswitch it to its other color."
  },
  {
   "id": "869d0",
   "box": "howto",
   "jp": "丸い石は『赤と青』",
-  "en": ""
+  "en": "Round stones are 'red and blue.'"
  },
  {
   "id": "869e4",
   "box": "howto",
   "jp": "石の形と色の関係をまずは覚えて\\nくださいね",
-  "en": ""
+  "en": "First, please remember\\nhow the stones' shapes\\nand colors go together."
  },
  {
   "id": "86a2c",
   "box": "howto",
   "jp": "バツの石は『紫と白』",
-  "en": ""
+  "en": "X-shaped stones are\\n'purple and white.'"
  },
  {
   "id": "86a60",
   "box": "howto",
   "jp": "十字の石は『黄色と緑』",
-  "en": ""
+  "en": "Plus-shaped stones\\nare 'yellow and green.'"
  },
  {
   "id": "86ae8",
   "box": "howto",
   "jp": "『たて・横・かぎ型』に同じ色\\nを３個以上揃えると、石を消す\\nことができます",
-  "en": ""
+  "en": "Line up 3 or more of a color\\n'vertically, horizontally or\\nin an L' to clear the stones."
  },
  {
   "id": "86b6c",
   "box": "howto",
   "jp": "石が消えた時消えた石と隣合って\\nいた石は、その石が持つもう一方\\nの色に変わってしまいます",
-  "en": ""
+  "en": "When stones are cleared,\\nthe stones next to them\\nchange to their other color."
  },
  {
   "id": "86bc8",
   "box": "howto",
   "jp": "困った性質ですが、それを利用す\\nることで『連鎖』を組む事ができ\\nるのです",
-  "en": ""
+  "en": "It's a tricky trait, but you\\ncan use it to build 'chains.'"
  },
  {
   "id": "86c14",
   "box": "howto",
   "jp": "連鎖とは、１個石を置いただけで\\n次々と積まれた石が消えていく事\\nをいいます",
-  "en": ""
+  "en": "A chain is when placing just\\none stone clears the piled-up\\nstones one after another."
  },
  {
   "id": "86c60",
   "box": "howto",
   "jp": "連鎖にはメリットがたくさん！チ\\nャンスがありましたら是非とも狙\\nっていきましょうっ！",
-  "en": ""
+  "en": "Chains have lots of benefits!\\nWhen you get a chance,\\nby all means go for one!"
  },
  {
   "id": "86d44",
   "box": "howto",
   "jp": "通常の色付き石が凍った状態の物\\nを『氷石』といいます",
-  "en": ""
+  "en": "A normal colored stone that is\\nfrozen is called an 'Ice Stone.'"
  },
  {
   "id": "86d7c",
   "box": "howto",
   "jp": "この数字はフィールドに石を置く\\n度にー１されて、０になると元の\\n色付き石に戻る事を表しています",
-  "en": ""
+  "en": "This number drops by 1 for each\\nstone put on the field. At 0, the\\nIce Stone is a colored stone again."
  },
  {
   "id": "86df8",
   "box": "howto",
   "jp": "氷石の上に数字がついているのを\\nご覧になれますでしょうか",
-  "en": ""
+  "en": "Can you see the number\\non top of the Ice Stone?"
  },
  {
   "id": "86e50",
   "box": "howto",
   "jp": "氷石は、大連鎖を決める事で相手\\nのフィールドに降らす事ができま\\nす",
-  "en": ""
+  "en": "Pull off a big chain to make Ice\\nStones rain on your opponent's field."
  },
  {
   "id": "86ee8",
   "box": "howto",
   "jp": "画面中央下部にある半円には\\n『特殊技』についての情報が表示\\nされます",
-  "en": ""
+  "en": "The half circle at the bottom\\ncenter of the screen shows your\\n'Special Move' information."
  },
  {
   "id": "86f30",
   "box": "howto",
   "jp": "連鎖をすると『特殊技ゲージ』が\\n少しずつ溜まっていき・・・",
-  "en": ""
+  "en": "Each chain fills the 'Special\\nMove Gauge' a little..."
  },
  {
   "id": "86f6c",
   "box": "howto",
   "jp": "ゲージが針の部分に触れると\\n『特殊技ストック』が増えます",
-  "en": ""
+  "en": "When the gauge touches the needle,\\nyour 'Special Move Stock' goes up."
  },
  {
   "id": "86fa8",
   "box": "howto",
   "jp": "特殊技を上手く使って、ゲームの\\n流れを掴む事が重要ですよ",
-  "en": ""
+  "en": "Using Special Moves well is the key\\nto controlling the flow of the game."
  },
  {
   "id": "87000",
   "box": "howto",
   "jp": "ストックがあれば『特殊技』\\nボタンを押す事で、キャラ固有の\\n技を発動！！",
-  "en": ""
+  "en": "If you have stock, press the\\n'Special Move' button to unleash\\nyour character's own move!!"
  },
  {
   "id": "870f4",
   "box": "howto",
   "jp": "画面中央にある、色付き石と\\n矢印の組み合わさった物を\\n『ターゲット石』といいます",
-  "en": ""
+  "en": "The colored stone with arrows\\nin the center of the screen\\nis called the 'Target Stone.'"
  },
  {
   "id": "87148",
   "box": "howto",
   "jp": "ターゲット石とは、現在重さの\\n対象となっている色がどれである\\nかを表しているものです",
-  "en": ""
+  "en": "The Target Stone shows\\nwhich color counts\\nfor weight right now."
  },
  {
   "id": "871a0",
   "box": "howto",
   "jp": "ターゲット石が上にあればその色\\nは軽く、",
-  "en": ""
+  "en": "If the Target Stone is\\nhigh, that color is light."
  },
  {
   "id": "871cc",
   "box": "howto",
   "jp": "色が変わるとちょっとだけ軽くな\\nってしまいます。頻繁に色を変え\\nるのは避けたいですね",
-  "en": ""
+  "en": "When the Target Stone changes\\ncolor, it gets a little lighter.\\nTry not to change it too often."
  },
  {
   "id": "87240",
   "box": "howto",
   "jp": "１連鎖目に消えた石の色が\\nターゲット石の色を決定します",
-  "en": ""
+  "en": "The color of the first stones\\nyou clear in a chain becomes\\nthe color of the Target Stone."
  },
  {
   "id": "87294",
   "box": "howto",
   "jp": "ターゲット石は、時間の経過で\\nじょじょに重くなります。\\n大連鎖を決めても重くできますよ",
-  "en": ""
+  "en": "The Target Stone slowly\\ngets heavier over time. Big\\nchains make it heavier, too."
  },
  {
   "id": "87308",
   "box": "howto",
   "jp": "下の方にあれば重い。\\nという事になります",
-  "en": ""
+  "en": "If it is low,\\nthat color is heavy."
  },
  {
   "id": "873c0",
   "box": "howto",
   "jp": "フィールドの土台は、双方に積ま\\nれた石の重量差によって上下しま\\nす",
-  "en": ""
+  "en": "Each field's base moves up and\\ndown with the difference in\\nweight between both sides' stones."
  },
  {
   "id": "87404",
   "box": "howto",
   "jp": "優勝目指して頑張ってくださいね",
-  "en": ""
+  "en": "Do your best and aim\\nfor the championship!"
  },
  {
   "id": "87424",
   "box": "howto",
   "jp": "それでは、レ～～～～～～ッツ\\nグラヴィィ～～～\\nファァ～～～～イィトッ！！！",
-  "en": ""
+  "en": "Now then, leeeeeeet's\\nGRAVYYYYYY\\nFIIIIIIIIIGHT!!!"
  },
  {
   "id": "874ac",
   "box": "howto",
   "jp": "以上、簡単ではありますが\\nゲームの説明を終わらせていただ\\nきます",
-  "en": ""
+  "en": "And that is the end of this\\nsimple explanation of the game."
  },
  {
   "id": "8750c",
   "box": "howto",
   "jp": "３カウント以内に土台が上がらな\\nかったら負け・・・となります",
-  "en": ""
+  "en": "If the base doesn't rise within\\na count of 3... you lose."
  },
  {
   "id": "87568",
   "box": "howto",
   "jp": "レフェリーが出てきて\\nカウントスタート！！",
-  "en": ""
+  "en": "The referee comes out\\nand starts the count!!"
  },
  {
   "id": "875b0",
   "box": "howto",
   "jp": "この土台が画面下の\\n『赤いライン』のところまで下が\\nってしまうと・・・",
-  "en": ""
+  "en": "If this base sinks down to the 'red\\nline' at the bottom of the screen..."
  }
 ]

@@ -6,7 +6,7 @@
   "bubble": 1,
   "voice": "voice_aa037",
   "jp": "な、な、なんだぁ？？\\nこのごっついおっさんはーーっ！",
-  "en": ""
+  "en": "Wh-Wh-What the...??\\nWho's this huge old guyyy!"
  },
  {
   "id": "aa10:02",
@@ -15,7 +15,7 @@
   "bubble": 1,
   "voice": "voice_jj000",
   "jp": "ふっはっはっはっはーーーっ。\\nこの町を守り愛して２０余年",
-  "en": ""
+  "en": "Fwahahahahaaa!\\nFor over 20 years I have loved\\nand protected this town!"
  },
  {
   "id": "aa10:03",
@@ -24,7 +24,7 @@
   "bubble": 1,
   "voice": "voice_jj001",
   "jp": "町の発展！町人の笑顔！！\\nそして熱くきびしい勝負こそ我が\\n生きがい！！",
-  "en": ""
+  "en": "The growth of the town! The smiles\\nof its people!! And a fierce, heated\\nbattle! These are what I live for!!"
  },
  {
   "id": "aa10:04",
@@ -33,7 +33,7 @@
   "bubble": 1,
   "voice": "voice_jj002",
   "jp": "俺が！町長だぁぁーーっ！！！！",
-  "en": ""
+  "en": "I AM! THE MAYOOOR!!!!"
  },
  {
   "id": "aa10:05",
@@ -42,7 +42,7 @@
   "bubble": 0,
   "voice": "voice_aa038",
   "jp": "オレガ町長？？　\\nぷっ……変な名前っ",
-  "en": ""
+  "en": "Iam D. Mayor??\\nPfft... What a weird name."
  },
  {
   "id": "aa10:06",
@@ -51,7 +51,7 @@
   "bubble": 1,
   "voice": "voice_jj003",
   "jp": "そんな名前じゃないわーーっ。\\n初対面且つ目上の者に対してその\\n態度！",
-  "en": ""
+  "en": "That is not my nameee! Such\\nan attitude, to your elder,\\non our very first meeting!"
  },
  {
   "id": "aa10:07",
@@ -60,7 +60,7 @@
   "bubble": 1,
   "voice": "voice_jj004",
   "jp": "侮辱罪＆フキダシ笑いの罪で逮捕\\nしてやる！人気も明かりもない独\\n房で肝を冷やすがよい！！",
-  "en": ""
+  "en": "I'll arrest you for contempt and\\nfor snickering! Go shiver in a cell\\nwith no company and no light!!"
  },
  {
   "id": "aa10:08",
@@ -69,7 +69,7 @@
   "bubble": 1,
   "voice": "voice_aa039",
   "jp": "そ、そんな無茶なぁーーっ",
-  "en": ""
+  "en": "Th-That's craaazy!"
  },
  {
   "id": "aa10:09",
@@ -78,7 +78,7 @@
   "bubble": 0,
   "voice": "voice_jj005",
   "jp": "だが、この俺に勝負で勝てたら、\\n無罪にしてやろう",
-  "en": ""
+  "en": "But if you can beat me in this\\nmatch, I shall find you not guilty."
  },
  {
   "id": "aa10:10",
@@ -87,7 +87,7 @@
   "bubble": 0,
   "voice": "voice_aa040",
   "jp": "…おっさん、職権使いまくりだな",
-  "en": ""
+  "en": "...This guy totally abuses his power."
  },
  {
   "id": "aa10:11",
@@ -96,7 +96,7 @@
   "bubble": 0,
   "voice": "voice_jj006",
   "jp": "あ？何か言ったか？",
-  "en": ""
+  "en": "Hm? Did you say something?"
  },
  {
   "id": "aa10:12",
@@ -105,7 +105,7 @@
   "bubble": 1,
   "voice": "voice_aa041",
   "jp": "な、何も言ってましぇぇーーーー\\nーーーん！！",
-  "en": ""
+  "en": "N-Nothiiing!\\nI didn't say anythiiing!!"
  },
  {
   "id": "aa10:13",
@@ -114,6 +114,6 @@
   "bubble": 1,
   "voice": "voice_jj007",
   "jp": "そうか？では、行くぞ！！\\nラァァーーーーストバトォォォー\\nーーーール！！",
-  "en": ""
+  "en": "Is that so? Then here we go!!\\nLAAAAAST BAAAAATTLLLE!!"
  }
 ]

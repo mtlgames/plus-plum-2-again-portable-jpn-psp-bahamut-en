@@ -6,7 +6,7 @@
   "bubble": 1,
   "voice": "voice_bb015",
   "jp": "う、うわ。もももももしかして、\\n君……精霊さん？",
-  "en": ""
+  "en": "Wh-Whoa. C-C-C-Could it\\nbe... Are you...... a spirit?"
  },
  {
   "id": "bb03:02",
@@ -15,7 +15,7 @@
   "bubble": 0,
   "voice": "voice_gg000",
   "jp": "きゅきゃ、きゅぁあ～い",
-  "en": ""
+  "en": "Kyukya, kyuaaai~!"
  },
  {
   "id": "bb03:03",
@@ -24,7 +24,7 @@
   "bubble": 2,
   "voice": "voice_bb016",
   "jp": "やっぱ、そうなんだ！\\nねぇねぇ、君ってさ、どこに住ん\\nでいるの？家族構成は？普段何食\\nべてるの？",
-  "en": ""
+  "en": "I knew it! Hey, hey, where do you\\nlive? How big is your family?\\nWhat do you usually eat?"
  },
  {
   "id": "bb03:04",
@@ -33,7 +33,7 @@
   "bubble": 0,
   "voice": "voice_gg003",
   "jp": "きゅい？",
-  "en": ""
+  "en": "Kyui?"
  },
  {
   "id": "bb03:05",
@@ -42,7 +42,7 @@
   "bubble": 2,
   "voice": "voice_bb017",
   "jp": "精霊族は自然の力を操るって聞く\\nけれど、あっ、もしよかったら…\\nなんだけどその力、見せて欲しい\\nなぁ～…なんて",
-  "en": ""
+  "en": "I've heard that spirits control\\nthe powers of nature. So, um,\\nif you don't mind... I'd love to\\nsee that power~... Maybe?"
  },
  {
   "id": "bb03:06",
@@ -51,7 +51,7 @@
   "bubble": 0,
   "voice": "voice_gg003",
   "jp": "きゅい？",
-  "en": ""
+  "en": "Kyui?"
  },
  {
   "id": "bb03:07",
@@ -60,7 +60,7 @@
   "bubble": 0,
   "voice": "voice_bb018",
   "jp": "……おー前のかーちゃんでーべー\\nそーーっ",
-  "en": ""
+  "en": "......Yooour mama's belly\\nbutton sticks ooout!"
  },
  {
   "id": "bb03:08",
@@ -69,7 +69,7 @@
   "bubble": 1,
   "voice": "voice_gg004",
   "jp": "きゅいぃぃーーっ！！",
-  "en": ""
+  "en": "Kyuiiiii!!"
  },
  {
   "id": "bb03:09",
@@ -78,6 +78,6 @@
   "bubble": 0,
   "voice": "voice_bb019",
   "jp": "ふむふむ。言葉は通じてる…っと",
-  "en": ""
+  "en": "I see, I see. It does\\nunderstand words... noted."
  }
 ]

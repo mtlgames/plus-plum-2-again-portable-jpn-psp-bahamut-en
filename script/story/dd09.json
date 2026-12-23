@@ -6,7 +6,7 @@
   "bubble": 0,
   "voice": "voice_zz999",
   "jp": "……………………………………",
-  "en": ""
+  "en": ".............................."
  },
  {
   "id": "dd09:02",
@@ -15,7 +15,7 @@
   "bubble": 0,
   "voice": "voice_ii010",
   "jp": "どうした？わしを見て怖気づいて\\nいるのか？\\nまぁ無理もないがなぁ",
-  "en": ""
+  "en": "What is it? Are ye\\nscared, lookin' at me?\\nWell, I can't blame ye."
  },
  {
   "id": "dd09:03",
@@ -24,7 +24,7 @@
   "bubble": 0,
   "voice": "voice_dd045",
   "jp": "怖気づいてなどいないわ。\\nただ、ちょっとね…",
-  "en": ""
+  "en": "I'm not scared at all.\\nIt's just, well..."
  },
  {
   "id": "dd09:04",
@@ -33,7 +33,7 @@
   "bubble": 0,
   "voice": "voice_ii011",
   "jp": "なんだ、惚れてたのか？\\nなら、そう言えばよい",
-  "en": ""
+  "en": "What, did ye fall for me?\\nThen just say so."
  },
  {
   "id": "dd09:05",
@@ -42,7 +42,7 @@
   "bubble": 1,
   "voice": "voice_dd046",
   "jp": "何言ってるのよ！！ただ、あなた\\nみたいに大柄だったらどうなんだ\\nろう、って考えてただけよ",
-  "en": ""
+  "en": "What are you saying!! I was\\njust wondering, what if it were\\nbig, like you? That's all!"
  },
  {
   "id": "dd09:06",
@@ -51,7 +51,7 @@
   "bubble": 1,
   "voice": "voice_ii012",
   "jp": "ぬあっはっはっはー。\\n冗談だ、冗談！",
-  "en": ""
+  "en": "Nwahahaha!\\nJust a joke, just a joke!"
  },
  {
   "id": "dd09:07",
@@ -60,7 +60,7 @@
   "bubble": 1,
   "voice": "voice_ii013",
   "jp": "まぁ、何だ。何事も大きいという\\n事はいい事だぞ。\\n外見も中身も野望もなぁ！",
-  "en": ""
+  "en": "Well, ye know. Bigger is\\nbetter in all things. In body,\\nin spirit, and in ambition!"
  },
  {
   "id": "dd09:08",
@@ -69,7 +69,7 @@
   "bubble": 3,
   "voice": "voice_dd047",
   "jp": "そうね。やっぱ大型種よ！大型種\\nしかないわ！！ありがとう！\\nあなたのおかげで、ようやく決断\\nできたわ",
-  "en": ""
+  "en": "You're right. It has to be a\\nlarge breed! Only a large breed\\nwill do!! Thank you! Thanks to\\nyou, I've finally decided!"
  },
  {
   "id": "dd09:09",
@@ -78,7 +78,7 @@
   "bubble": 1,
   "voice": "voice_ii014",
   "jp": "ぬあっはっはっはー。\\n礼なぞいらぬわ",
-  "en": ""
+  "en": "Nwahahaha!\\nNo thanks needed."
  },
  {
   "id": "dd09:10",
@@ -87,6 +87,6 @@
   "bubble": 0,
   "voice": "voice_ii015",
   "jp": "……でだ、「しゅ」ってーーー　\\n何だ？",
-  "en": ""
+  "en": "......So, this \"breed\" ye speak of...\\nWhat's that mean?"
  }
 ]

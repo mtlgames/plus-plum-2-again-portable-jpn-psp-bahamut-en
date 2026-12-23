@@ -6,7 +6,7 @@
   "bubble": 0,
   "voice": "voice_dd021",
   "jp": "あまり考えすぎてもしょうがない\\n…よね。どのみち優勝しなければ\\n叶わないのだし…",
-  "en": ""
+  "en": "No use thinking about it too\\nmuch... right? It won't come\\ntrue anyway, unless I win..."
  },
  {
   "id": "dd03:02",
@@ -15,7 +15,7 @@
   "bubble": 0,
   "voice": "voice_gg000",
   "jp": "きゅきゃ、きゅぁあ～い",
-  "en": ""
+  "en": "Kyukya, kyuaaai~!"
  },
  {
   "id": "dd03:03",
@@ -24,7 +24,7 @@
   "bubble": 0,
   "voice": "voice_dd022",
   "jp": "そうよ…ね。悩むのは優勝してか\\nらっだね",
-  "en": ""
+  "en": "You're... right. I'll save the\\nworrying for after I win!"
  },
  {
   "id": "dd03:04",
@@ -33,7 +33,7 @@
   "bubble": 0,
   "voice": "voice_gg001",
   "jp": "きゅきゃ、きゅぁあ～い、\\nきゅーーっっ",
-  "en": ""
+  "en": "Kyukya, kyuaaai~!\\nKyuuuu!!"
  },
  {
   "id": "dd03:05",
@@ -42,7 +42,7 @@
   "bubble": 0,
   "voice": "voice_dd023",
   "jp": "目標がはっきりしたら、よ～し、\\nあとは頑張るだけ。\\n張り切っていくぞーーっ！",
-  "en": ""
+  "en": "Now that my goal is clear,\\nokaaay, all that's left is to do\\nmy best. Let's go get 'em!"
  },
  {
   "id": "dd03:06",
@@ -51,6 +51,6 @@
   "bubble": 0,
   "voice": "voice_gg006",
   "jp": "きゃいっきゅきゅ～う",
-  "en": ""
+  "en": "Kyai! Kyukyuuu~!"
  }
 ]

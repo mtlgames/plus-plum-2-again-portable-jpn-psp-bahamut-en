@@ -6,7 +6,7 @@
   "bubble": 0,
   "voice": "voice_bb009",
   "jp": "…フ、フローラさん？",
-  "en": ""
+  "en": "...F-Flora-san?"
  },
  {
   "id": "bb02:02",
@@ -15,7 +15,7 @@
   "bubble": 0,
   "voice": "voice_dd003",
   "jp": "いきなりだね、カナン君。\\nお互い、全力出していこう！",
-  "en": ""
+  "en": "Already, huh, Kanan-kun?\\nLet's both give it our all!"
  },
  {
   "id": "bb02:03",
@@ -24,7 +24,7 @@
   "bubble": 0,
   "voice": "voice_bb010",
   "jp": "うん、まぁそうなんだけど…さ。\\nなんか、やりにくいなぁ",
-  "en": ""
+  "en": "Yeah, well, sure, but... It's\\nkind of awkward, fighting you."
  },
  {
   "id": "bb02:04",
@@ -33,7 +33,7 @@
   "bubble": 0,
   "voice": "voice_dd004",
   "jp": "そんな事言ってちゃすぐ負けちゃ\\nうぞ。あの「魔法具」で何か欲し\\nい物あるんでしょ？",
-  "en": ""
+  "en": "Talk like that and you'll\\nlose in no time. There's\\nsomething you want from that\\n\"magic artifact,\" right?"
  },
  {
   "id": "bb02:05",
@@ -42,7 +42,7 @@
   "bubble": 0,
   "voice": "voice_bb011",
   "jp": "欲しい物っていうか、わからない\\n物はいじってみたいだけなんだよ\\nね",
-  "en": ""
+  "en": "It's not so much that I want\\nsomething. I just like to tinker\\nwith things I don't understand."
  },
  {
   "id": "bb02:06",
@@ -51,7 +51,7 @@
   "bubble": 0,
   "voice": "voice_bb012",
   "jp": "フローラさんは何が欲しいの？",
-  "en": ""
+  "en": "What do you want, Flora-san?"
  },
  {
   "id": "bb02:07",
@@ -60,7 +60,7 @@
   "bubble": 0,
   "voice": "voice_dd005",
   "jp": "私は……ひ・み・つ",
-  "en": ""
+  "en": "Me? That's...... a se-cret."
  },
  {
   "id": "bb02:08",
@@ -69,7 +69,7 @@
   "bubble": 0,
   "voice": "voice_bb013",
   "jp": "えーっ。じゃあ、フローラさんが\\n優勝しないと、それが何なのかわ\\nからないのかぁ……",
-  "en": ""
+  "en": "Awww. So unless you win, Flora-san,\\nI'll never find out what it is......"
  },
  {
   "id": "bb02:09",
@@ -78,7 +78,7 @@
   "bubble": 0,
   "voice": "voice_dd006",
   "jp": "じゃあ、とりあえず負けてみる？",
-  "en": ""
+  "en": "Then how about you\\nlose, for a start?"
  },
  {
   "id": "bb02:10",
@@ -87,7 +87,7 @@
   "bubble": 0,
   "voice": "voice_bb014",
   "jp": "そ、そーいうわけにはいかないよ\\n……",
-  "en": ""
+  "en": "N-No, I can't do that......"
  },
  {
   "id": "bb02:11",
@@ -96,6 +96,6 @@
   "bubble": 0,
   "voice": "voice_dd007",
   "jp": "くすっ、じゃあ全力出していきま\\nしょ。ほら、試合、始まるよ",
-  "en": ""
+  "en": "Teehee, then let's go all out.\\nLook, the match is starting."
  }
 ]

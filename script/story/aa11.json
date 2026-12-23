@@ -6,7 +6,7 @@
   "bubble": 1,
   "voice": "voice_xx000",
   "jp": "優勝者は、若干１５歳！\\nテオ君です！！",
-  "en": ""
+  "en": "The champion is just 15 years old!\\nIt's Teo-kun!!"
  },
  {
   "id": "aa11:02",
@@ -15,7 +15,7 @@
   "bubble": 1,
   "voice": "voice_aa042",
   "jp": "やったぜっ！！優勝はこの俺っっ\\nだーーーーーーっ！！！",
-  "en": ""
+  "en": "I did it!!\\nThe champion is meeeee!!!"
  },
  {
   "id": "aa11:03",
@@ -24,7 +24,7 @@
   "bubble": 0,
   "voice": "voice_aa043",
   "jp": "優勝者は、やっぱり町内１周\\nパレードが基本だよなっ！",
-  "en": ""
+  "en": "When you win, the first thing\\nyou do is a victory parade\\naround the town, right!"
  },
  {
   "id": "aa11:04",
@@ -33,6 +33,6 @@
   "bubble": 1,
   "voice": "voice_aa044",
   "jp": "よーーし、それじゃーーって、　\\nな、何だぁぁ～～？",
-  "en": ""
+  "en": "Okaaay, then let's get...\\nWh-What's going ooon~?"
  }
 ]

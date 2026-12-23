@@ -6,7 +6,7 @@
   "bubble": 0,
   "voice": "voice_cc023",
   "jp": "次の相手はあなたかしら？",
-  "en": ""
+  "en": "Are you my next opponent?"
  },
  {
   "id": "cc04:02",
@@ -15,7 +15,7 @@
   "bubble": 0,
   "voice": "voice_hh008",
   "jp": "そうだ！名前はピクル。\\nよろちくな！",
-  "en": ""
+  "en": "Dat's wight! My name's Pickle.\\nNice to meetcha!"
  },
  {
   "id": "cc04:03",
@@ -24,7 +24,7 @@
   "bubble": 2,
   "voice": "voice_hh009",
   "jp": "ところでところで、さっきから\\n気になってんだけど～、その髪\\nから垂らちてるの、イケテル\\nつもりなんか？",
-  "en": ""
+  "en": "By da way, by da way, I've\\nbeen wonderin'~. Dat stuff\\ndanglin' fwom your hair.\\nYou think it wooks cool?"
  },
  {
   "id": "cc04:04",
@@ -33,7 +33,7 @@
   "bubble": 1,
   "voice": "voice_cc024",
   "jp": "むっ！！初対面のヒト捕まえとい\\nてイキナリしつれーな事言うガキ\\nんちょね",
-  "en": ""
+  "en": "Grr!! What a rude little brat!\\nYou've only just met me!"
  },
  {
   "id": "cc04:05",
@@ -42,7 +42,7 @@
   "bubble": 2,
   "voice": "voice_cc025",
   "jp": "これは、時代を先取りしたファッ\\nションよ！まぁ、お子ちゃまには\\nまだ早いからわからなくても当然\\nっっってとこかしら",
-  "en": ""
+  "en": "This is fashion that's ahead\\nof its time! Well, it's too\\nearly for a little baby, so of\\ncourse you don't get it."
  },
  {
   "id": "cc04:06",
@@ -51,7 +51,7 @@
   "bubble": 1,
   "voice": "voice_hh010",
   "jp": "むかっ！お子ちゃまお子ちゃま\\nうるちゃーーい",
-  "en": ""
+  "en": "Gwrr! Stop cawwin'\\nme a wittle baby!!"
  },
  {
   "id": "cc04:07",
@@ -60,7 +60,7 @@
   "bubble": 3,
   "voice": "voice_hh011",
   "jp": "それに、そんなキテレツなもの、\\n時代の方が追いちゅくのを拒否！\\nしゅるに決まってるんでちゅなー\\nーーっ",
-  "en": ""
+  "en": "Ahead of its time? Somefin' dat\\nweird? Time would wefuse to\\ncatch up wid it! Obviouswyyy!"
  },
  {
   "id": "cc04:08",
@@ -69,7 +69,7 @@
   "bubble": 1,
   "voice": "voice_cc026",
   "jp": "なぁぁんですってぇぇーー。\\nなんて、性格歪んだガキんちょ！\\n親の顔を見てみたいわねっ！！",
-  "en": ""
+  "en": "Whaaat did you saaay!? What a\\ntwisted little brat! I'd like to meet\\nthe parents who raised you!!"
  },
  {
   "id": "cc04:09",
@@ -78,7 +78,7 @@
   "bubble": 1,
   "voice": "voice_hh012",
   "jp": "なにをーーっっ。そっちこしょ、\\n山から母猿ちゅれてこーい！",
-  "en": ""
+  "en": "Whaaat!? Den you go bwing\\nyour mama monkey down\\nfwom da mountain!"
  },
  {
   "id": "cc04:10",
@@ -87,7 +87,7 @@
   "bubble": 1,
   "voice": "voice_cc027",
   "jp": "むきーーっっ！もう、謝ったって\\n許さないからねぇぇーー！この、\\nチビチビチビすけーーっ！！",
-  "en": ""
+  "en": "Grrraaah! It's too late to\\nsay sorry nowww! You teeny,\\ntiny, itty-bitty shriiimp!!"
  },
  {
   "id": "cc04:11",
@@ -96,6 +96,6 @@
   "bubble": 1,
   "voice": "voice_hh013",
   "jp": "変な頭！変な頭！！変な頭！！！\\n変な頭ーっ！！！！",
-  "en": ""
+  "en": "Weird hair! Weird hair!!\\nWeird hair!!!\\nWeird haaair!!!!"
  }
 ]

@@ -6,7 +6,7 @@
   "bubble": 0,
   "voice": "voice_ll000",
   "jp": "そこの君、そこの君",
-  "en": ""
+  "en": "You there. Yes, you there."
  },
  {
   "id": "aa06:02",
@@ -15,7 +15,7 @@
   "bubble": 0,
   "voice": "voice_aa022",
   "jp": "ん？オレの事か？？",
-  "en": ""
+  "en": "Hm? You mean me??"
  },
  {
   "id": "aa06:03",
@@ -24,7 +24,7 @@
   "bubble": 2,
   "voice": "voice_ll001",
   "jp": "そうです、そうです。\\nところでこの闘技場。前時代から\\nの仕掛けのようなものがあるとの\\n話ですよ。知ってました？",
-  "en": ""
+  "en": "I do, I do. So, about this\\narena. They say it hides some\\nsort of mechanism from a\\nbygone age. Did you know?"
  },
  {
   "id": "aa06:04",
@@ -33,7 +33,7 @@
   "bubble": 1,
   "voice": "voice_aa023",
   "jp": "へっ？何かあるのか？？\\nすっげーー秘密とか、変形したり\\nとか…",
-  "en": ""
+  "en": "Huh? There's something here??\\nLike a super-cool secret, or it\\ntransforms, or something...?"
  },
  {
   "id": "aa06:05",
@@ -42,7 +42,7 @@
   "bubble": 0,
   "voice": "voice_zz999",
   "jp": "……………………………………",
-  "en": ""
+  "en": ".............................."
  },
  {
   "id": "aa06:06",
@@ -51,7 +51,7 @@
   "bubble": 1,
   "voice": "voice_aa024",
   "jp": "…なんで黙るんだよ、教えてくれ\\nたっていいじゃんかよ！",
-  "en": ""
+  "en": "...Why'd you clam up? Come\\non, you could at least tell me!"
  },
  {
   "id": "aa06:07",
@@ -60,7 +60,7 @@
   "bubble": 0,
   "voice": "voice_ll002",
   "jp": "だってねぇ、よく言うじゃないで\\nすか。知らぬはほっとけって……\\nなむーー",
-  "en": ""
+  "en": "Well, you know what they\\nsay. Ignorance is bliss...\\nso I'll be ignoring you now.\\nAmeeen~"
  },
  {
   "id": "aa06:08",
@@ -69,6 +69,6 @@
   "bubble": 1,
   "voice": "voice_zz999",
   "jp": "……………………………………",
-  "en": ""
+  "en": ".............................."
  }
 ]

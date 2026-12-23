@@ -6,7 +6,7 @@
   "bubble": 0,
   "voice": "voice_dd019",
   "jp": "あら、マナちゃんが初戦の相手な\\nのね",
-  "en": ""
+  "en": "Oh, so you're my first\\nopponent, Mana-chan."
  },
  {
   "id": "dd02:02",
@@ -15,7 +15,7 @@
   "bubble": 2,
   "voice": "voice_cc059",
   "jp": "そうなんですよねぇ。いきなり\\nフローラさんが相手だなんて…。\\nあたしたちが潰しあったら、お宝\\nゲッチュー率大激減だわ",
-  "en": ""
+  "en": "I know, right? Up against you right\\naway, Flora-san... If we crush\\neach other, our treasure-snagging\\nodds take a nosedive!"
  },
  {
   "id": "dd02:03",
@@ -24,7 +24,7 @@
   "bubble": 0,
   "voice": "voice_zz999",
   "jp": "……………………………………",
-  "en": ""
+  "en": ".............................."
  },
  {
   "id": "dd02:04",
@@ -33,7 +33,7 @@
   "bubble": 0,
   "voice": "voice_cc060",
   "jp": "あれっ…フローラさん？\\nどうしたんですか？？",
-  "en": ""
+  "en": "Huh... Flora-san?\\nIs something wrong??"
  },
  {
   "id": "dd02:05",
@@ -42,6 +42,6 @@
   "bubble": 0,
   "voice": "voice_dd020",
   "jp": "えっ、あ、何でもないのよ。\\nそれじゃあ、始めましょうか",
-  "en": ""
+  "en": "Huh? Oh, it's nothing.\\nWell then, shall we begin?"
  }
 ]

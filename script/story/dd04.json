@@ -6,7 +6,7 @@
   "bubble": 0,
   "voice": "voice_dd024",
   "jp": "あまり考えすぎてもしょうがない\\n…よね。どのみち優勝しなければ\\n叶わないのだし…",
-  "en": ""
+  "en": "No use thinking about it too\\nmuch... right? It won't come\\ntrue anyway, unless I win..."
  },
  {
   "id": "dd04:02",
@@ -15,7 +15,7 @@
   "bubble": 0,
   "voice": "voice_hh014",
   "jp": "何か悩んでるみたいでちゅね。\\nどうちたんでちゅか？",
-  "en": ""
+  "en": "You wook wike somefin's\\nboddewin' you. What's wong?"
  },
  {
   "id": "dd04:03",
@@ -24,7 +24,7 @@
   "bubble": 0,
   "voice": "voice_dd025",
   "jp": "あ、大した事じゃないのよ。\\n私自身の問題だから、他所様に聞\\nいてもらう事でもないし…ね",
-  "en": ""
+  "en": "Oh, it's nothing big. It's my own\\nproblem, so I shouldn't bother\\nother people with it... you know."
  },
  {
   "id": "dd04:04",
@@ -33,7 +33,7 @@
   "bubble": 0,
   "voice": "voice_hh015",
   "jp": "そうなんでちゅか～。\\nそれならば、このピクル様に任せ\\nるんでちゅ！",
-  "en": ""
+  "en": "Is dat so~? Den weave\\nit to da gweat Pickle!"
  },
  {
   "id": "dd04:05",
@@ -42,7 +42,7 @@
   "bubble": 3,
   "voice": "voice_hh016",
   "jp": "いい～自白剤があるでちゅ。\\n早々にゲロっちまうでちゅ。そう\\nちゅれば罪は軽くなるでちゅ！\\n経験者は語るでちゅーーっ！！",
-  "en": ""
+  "en": "I've got some gweat twuth\\nsewum. Spill da beans quick,\\nan' your sentence gets wighter!\\nI know fwom expewience!!"
  },
  {
   "id": "dd04:06",
@@ -51,6 +51,6 @@
   "bubble": 0,
   "voice": "voice_dd026",
   "jp": "いえ、あのーー悪い事はしてない\\nんですけどーー",
-  "en": ""
+  "en": "No, ummm, I haven't done\\nanything wrong, thoughhh..."
  }
 ]

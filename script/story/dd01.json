@@ -6,7 +6,7 @@
   "bubble": 0,
   "voice": "voice_zz999",
   "jp": "……………………………………",
-  "en": ""
+  "en": ".............................."
  },
  {
   "id": "dd01:02",
@@ -15,7 +15,7 @@
   "bubble": 0,
   "voice": "voice_bb056",
   "jp": "フローラさん？",
-  "en": ""
+  "en": "Flora-san?"
  },
  {
   "id": "dd01:03",
@@ -24,7 +24,7 @@
   "bubble": 0,
   "voice": "voice_dd015",
   "jp": "えっ、あ、あれ？カ、カナン君？\\nどうしたの？？",
-  "en": ""
+  "en": "Huh? Oh, what? K-Kanan-kun?\\nWhat's wrong??"
  },
  {
   "id": "dd01:04",
@@ -33,7 +33,7 @@
   "bubble": 0,
   "voice": "voice_bb057",
   "jp": "どうしたのって…",
-  "en": ""
+  "en": "What's wrong, you ask..."
  },
  {
   "id": "dd01:05",
@@ -42,7 +42,7 @@
   "bubble": 0,
   "voice": "voice_bb058",
   "jp": "そういえば、フローラさん、\\nこっち来る前から何か考え事して\\nたけど何かあったの？",
-  "en": ""
+  "en": "Come to think of it, Flora-san,\\nyou've been deep in thought\\nsince before we came here.\\nDid something happen?"
  },
  {
   "id": "dd01:06",
@@ -51,7 +51,7 @@
   "bubble": 0,
   "voice": "voice_dd016",
   "jp": "あ、あれね。そ、そんな大した事\\nじゃないのよ",
-  "en": ""
+  "en": "Oh, that. I-It's really nothing much."
  },
  {
   "id": "dd01:07",
@@ -60,7 +60,7 @@
   "bubble": 0,
   "voice": "voice_bb059",
   "jp": "そうなの？なんか、そんな風には\\n見えない…っていうか",
-  "en": ""
+  "en": "Really? It kinda doesn't\\nlook that way to me..."
  },
  {
   "id": "dd01:08",
@@ -69,7 +69,7 @@
   "bubble": 0,
   "voice": "voice_bb060",
   "jp": "あ、いや、詮索してるわけじゃな\\nくて、その、なんていうか…さ",
-  "en": ""
+  "en": "Oh, no, I'm not trying to pry,\\nit's just, I mean... you know."
  },
  {
   "id": "dd01:09",
@@ -78,7 +78,7 @@
   "bubble": 2,
   "voice": "voice_dd017",
   "jp": "ごめんなさい。なんだか、心配か\\nけちゃってるね。でも、ほんとに\\nね、大した事じゃないの。\\n笑っちゃうくらいにね",
-  "en": ""
+  "en": "I'm sorry. I've made you worry.\\nBut really, it's nothing big.\\nIt's so small, you'd laugh."
  },
  {
   "id": "dd01:10",
@@ -87,6 +87,6 @@
   "bubble": 0,
   "voice": "voice_dd018",
   "jp": "そろそろ始まるみたいだし、まず\\nはお互いこの試合に集中しよっ！",
-  "en": ""
+  "en": "It looks like we're starting. For\\nnow, let's both focus on this match!"
  }
 ]
