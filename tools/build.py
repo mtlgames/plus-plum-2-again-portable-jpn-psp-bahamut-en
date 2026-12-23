@@ -2,6 +2,7 @@
 
     python -X utf8 tools/build.py
 
+The English comes from script/ (tools/script.py).
 unpack() gives a file as the game sees it, pack() stores an edited one, repack() writes the disc. A file whose unpacked
 bytes did not change goes back exactly as it was stored, so a build with no edits is the original disc
 (tests/test_identity.py)."""
@@ -12,6 +13,7 @@ from pathlib import Path
 import check_rom
 import iso9660
 import lsd
+import script
 
 ROOT = Path(__file__).resolve().parents[1]
 ROM = ROOT / "rom/Plus_Plum_2_Again_Portable_JPN_PSP-BAHAMUT.iso"
@@ -68,7 +70,9 @@ def repack(out, files, disc):
 def build():
     check_rom.check()
     OUT.parent.mkdir(exist_ok=True)
-    repack(OUT, {}, read_disc())  # edited files join here from phase 5
+    disc = read_disc()
+    files = {p: pack(p, script.insert(p, unpack(p, disc[p]), script.load(p)), disc[p]) for p in disc if script.file_of(p)}
+    repack(OUT, files, disc)
     print(f"built {OUT.relative_to(ROOT).as_posix()} ({OUT.stat().st_size} bytes)")
 
 

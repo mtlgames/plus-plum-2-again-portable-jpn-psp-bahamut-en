@@ -1,0 +1,47 @@
+[
+ {
+  "id": "dd02:01",
+  "speaker": "フローラ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_dd019",
+  "jp": "あら、マナちゃんが初戦の相手な\\nのね",
+  "en": ""
+ },
+ {
+  "id": "dd02:02",
+  "speaker": "マナ",
+  "box": "story",
+  "bubble": 2,
+  "voice": "voice_cc059",
+  "jp": "そうなんですよねぇ。いきなり\\nフローラさんが相手だなんて…。\\nあたしたちが潰しあったら、お宝\\nゲッチュー率大激減だわ",
+  "en": ""
+ },
+ {
+  "id": "dd02:03",
+  "speaker": "フローラ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_zz999",
+  "jp": "……………………………………",
+  "en": ""
+ },
+ {
+  "id": "dd02:04",
+  "speaker": "マナ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_cc060",
+  "jp": "あれっ…フローラさん？\\nどうしたんですか？？",
+  "en": ""
+ },
+ {
+  "id": "dd02:05",
+  "speaker": "フローラ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_dd020",
+  "jp": "えっ、あ、何でもないのよ。\\nそれじゃあ、始めましょうか",
+  "en": ""
+ }
+]

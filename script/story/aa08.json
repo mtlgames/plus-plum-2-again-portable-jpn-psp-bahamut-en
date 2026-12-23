@@ -1,0 +1,65 @@
+[
+ {
+  "id": "aa08:01",
+  "speaker": "アート",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_ee000",
+  "jp": "おい、お前。宝は俺がいただく。\\n無駄にあがいたりするなよ",
+  "en": ""
+ },
+ {
+  "id": "aa08:02",
+  "speaker": "テオ",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_aa029",
+  "jp": "なんだと！お前……まさか……　\\nドロボウか！！",
+  "en": ""
+ },
+ {
+  "id": "aa08:03",
+  "speaker": "アート",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_ee001",
+  "jp": "誰がドロボウだ！お前との勝負は\\n時間の無駄だ、と言っているんだ",
+  "en": ""
+ },
+ {
+  "id": "aa08:04",
+  "speaker": "テオ",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_aa030",
+  "jp": "昼間っからなんて堂々としたドロ\\nボウなんだ。だけど、お前の思う\\n通りにはさせないぞ！",
+  "en": ""
+ },
+ {
+  "id": "aa08:05",
+  "speaker": "テオ",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_aa031",
+  "jp": "全身全霊をかけて必ず止めてやる\\n！！かかってこい！！！",
+  "en": ""
+ },
+ {
+  "id": "aa08:06",
+  "speaker": "アート",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_ee002",
+  "jp": "ちがーーーっ、ドロボウでねーと\\nせっちょるっちゅーに！！！",
+  "en": ""
+ },
+ {
+  "id": "aa08:07",
+  "speaker": "テオ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_aa032",
+  "jp": "……な、何者だ？お前……",
+  "en": ""
+ }
+]

@@ -1,0 +1,119 @@
+[
+ {
+  "id": "bb07:01",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_bb032",
+  "jp": "ほぅぇ～～～っ………",
+  "en": ""
+ },
+ {
+  "id": "bb07:02",
+  "speaker": "アリア",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_ff004",
+  "jp": "あの、どうなさいましたか？\\n体調がすぐれないのでしょうか？\\nお顔も赤いようですし…",
+  "en": ""
+ },
+ {
+  "id": "bb07:03",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_bb033",
+  "jp": "あ、いいいやいや、な、　な、　\\nななんでもありません",
+  "en": ""
+ },
+ {
+  "id": "bb07:04",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_bb034",
+  "jp": "ちょっと気合がはいりすぎちゃっ\\nて…風にあたっていればすぐ治り\\nます、はい、大丈夫です！！",
+  "en": ""
+ },
+ {
+  "id": "bb07:05",
+  "speaker": "アリア",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_ff005",
+  "jp": "はぁ……あまりご無理はなさらな\\nいでくださいね",
+  "en": ""
+ },
+ {
+  "id": "bb07:06",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_bb035",
+  "jp": "は、はいい！！ありがたきお言葉\\nもったいなくございますです！",
+  "en": ""
+ },
+ {
+  "id": "bb07:07",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_zz000",
+  "jp": "言～ってやろ～言ってやろ。\\nフローラさんにぃ言ってやろ～♪",
+  "en": ""
+ },
+ {
+  "id": "bb07:08",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_bb036",
+  "jp": "ううう、うるさいぞ！ヒデマロ。\\nほら。試合も始まるし\\n集中集中！！",
+  "en": ""
+ },
+ {
+  "id": "bb07:09",
+  "speaker": "アリア",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_ff006",
+  "jp": "あ、そうです。わたし微熱を下げ\\nる良い歌を知ってるんですよ。\\nちょっと両手を拝借…",
+  "en": ""
+ },
+ {
+  "id": "bb07:10",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_bb037",
+  "jp": "あいいい、いきいきなりなななな\\nなぁぁぁ～～●■▲×◆◎▼……",
+  "en": ""
+ },
+ {
+  "id": "bb07:11",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_zz001",
+  "jp": "………………こ、この娘、わざと\\nやってるのか？",
+  "en": ""
+ },
+ {
+  "id": "bb07:12",
+  "speaker": "アリア",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_ff007",
+  "jp": "…あれ？おかしいですね、\\n熱が上がってしまいました",
+  "en": ""
+ },
+ {
+  "id": "bb07:13",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_zz002",
+  "jp": "…………いや、これが世に伝わる\\n「てんねん」という人種か。\\nあな、おそろしや……",
+  "en": ""
+ }
+]

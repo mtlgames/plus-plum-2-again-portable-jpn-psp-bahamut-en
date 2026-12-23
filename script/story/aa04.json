@@ -1,0 +1,74 @@
+[
+ {
+  "id": "aa04:01",
+  "speaker": "テオ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_aa015",
+  "jp": "なんだぁ？ずいぶんとちっこい奴\\nが相手だなぁ",
+  "en": ""
+ },
+ {
+  "id": "aa04:02",
+  "speaker": "ピクル",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_hh000",
+  "jp": "なんでちゅとーーーー。そんな事\\n肝っ玉のちいちゃそうなお子ちゃ\\nまに言われたくないでちゅな～",
+  "en": ""
+ },
+ {
+  "id": "aa04:03",
+  "speaker": "テオ",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_aa016",
+  "jp": "なにーーっ。お前こそ赤ん坊のく\\nせに！！そ～ろそろお昼寝の時間\\nじゃないのか～？",
+  "en": ""
+ },
+ {
+  "id": "aa04:04",
+  "speaker": "ピクル",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_hh001",
+  "jp": "むかっっ！眠るのはお前の方で\\nちゅ。いっちゅんでお先真っ暗に\\nちてやるぅぅ",
+  "en": ""
+ },
+ {
+  "id": "aa04:05",
+  "speaker": "ピクル",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_hh002",
+  "jp": "おまけに、寝てる横で\\n世にもおちょろちい話をささやい\\nてやるでちゅ！",
+  "en": ""
+ },
+ {
+  "id": "aa04:06",
+  "speaker": "テオ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_aa017",
+  "jp": "うっ…",
+  "en": ""
+ },
+ {
+  "id": "aa04:07",
+  "speaker": "ピクル",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_hh003",
+  "jp": "ぴっこ～～ん。その反応、もちか\\nちてもちかちて～～ぇ？",
+  "en": ""
+ },
+ {
+  "id": "aa04:08",
+  "speaker": "テオ",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_aa018",
+  "jp": "だーーーーーーーーーーーっ！！\\nうっせぇぇーーーっ！！\\nさっさと勝負だ勝負っ！！！",
+  "en": ""
+ }
+]

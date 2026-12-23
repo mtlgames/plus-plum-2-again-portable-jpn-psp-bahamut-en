@@ -1,0 +1,74 @@
+[
+ {
+  "id": "cc07:01",
+  "speaker": "マナ",
+  "box": "story",
+  "bubble": 2,
+  "voice": "voice_cc034",
+  "jp": "はえ～っ。キレイな人だなぁ。\\n真のお嬢様って、この人みたいな\\nのを言うんだろうなぁ…。\\nよーーし！見習わなくっちゃ！",
+  "en": ""
+ },
+ {
+  "id": "cc07:02",
+  "speaker": "アリア",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_ff008",
+  "jp": "あの、どうなさいましたか？",
+  "en": ""
+ },
+ {
+  "id": "cc07:03",
+  "speaker": "マナ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_cc035",
+  "jp": "じぃぃぃぃぃ～～～～～～～っ",
+  "en": ""
+ },
+ {
+  "id": "cc07:04",
+  "speaker": "アリア",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_ff009",
+  "jp": "あ、あの……えっと…",
+  "en": ""
+ },
+ {
+  "id": "cc07:05",
+  "speaker": "マナ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_cc036",
+  "jp": "じぃぃぃぃぃぃ～～～～～っっ。\\nうむぅぅ～～っ",
+  "en": ""
+ },
+ {
+  "id": "cc07:06",
+  "speaker": "アリア",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_ff010",
+  "jp": "え……あ、え、えっと………\\nな、何でしょう……か？？",
+  "en": ""
+ },
+ {
+  "id": "cc07:07",
+  "speaker": "マナ",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_cc037",
+  "jp": "角度が悪いわねー…角度が！！",
+  "en": ""
+ },
+ {
+  "id": "cc07:08",
+  "speaker": "アリア",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_ff011",
+  "jp": "は、はいぃ～～っ",
+  "en": ""
+ }
+]

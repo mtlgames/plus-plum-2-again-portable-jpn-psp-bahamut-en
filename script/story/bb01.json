@@ -1,0 +1,56 @@
+[
+ {
+  "id": "bb01:01",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_bb006",
+  "jp": "あれっ、マナ。どうしたんだい",
+  "en": ""
+ },
+ {
+  "id": "bb01:02",
+  "speaker": "マナ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_cc002",
+  "jp": "ふっふっふー。勝ちにきたのよ",
+  "en": ""
+ },
+ {
+  "id": "bb01:03",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_bb007",
+  "jp": "……勝ちにって。あ、まさか、\\nマナが相手なのかい",
+  "en": ""
+ },
+ {
+  "id": "bb01:04",
+  "speaker": "マナ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_cc003",
+  "jp": "そういう事♪いかに、血を分けた\\n兄妹とはいえ手加減はしないわ",
+  "en": ""
+ },
+ {
+  "id": "bb01:05",
+  "speaker": "マナ",
+  "box": "story",
+  "bubble": 3,
+  "voice": "voice_cc004",
+  "jp": "私の華麗なるデビュー戦。栄光へ\\nの第１歩の敗者として、永遠に名\\nを残す事を光栄に思いなさい。\\nほーーっほっほっほーーっ",
+  "en": ""
+ },
+ {
+  "id": "bb01:06",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_bb008",
+  "jp": "…全く。また、何かの影響を受け\\nてるな……マナのヤツ……",
+  "en": ""
+ }
+]

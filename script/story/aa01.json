@@ -1,0 +1,47 @@
+[
+ {
+  "id": "aa01:01",
+  "speaker": "テオ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_aa005",
+  "jp": "げ……マナ",
+  "en": ""
+ },
+ {
+  "id": "aa01:02",
+  "speaker": "マナ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_cc000",
+  "jp": "なによ…その『げっ』ってのは…",
+  "en": ""
+ },
+ {
+  "id": "aa01:03",
+  "speaker": "テオ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_aa006",
+  "jp": "いや、ほら、さぁ。いきなりマナ\\nと戦うとは思わなかったからさ",
+  "en": ""
+ },
+ {
+  "id": "aa01:04",
+  "speaker": "マナ",
+  "box": "story",
+  "bubble": 2,
+  "voice": "voice_cc001",
+  "jp": "はは～ん、わかったぁ。あたしと\\n戦ってケッチョンけちょんに負け\\nて恥かくのがツライのね。\\n棄権してもよくってよ、テオ",
+  "en": ""
+ },
+ {
+  "id": "aa01:05",
+  "speaker": "テオ",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_aa007",
+  "jp": "ぬぬナ…なんだっとぉぉー。\\n絶対泣かしちゃるーーー！！",
+  "en": ""
+ }
+]

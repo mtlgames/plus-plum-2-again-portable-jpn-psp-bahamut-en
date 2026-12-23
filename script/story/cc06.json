@@ -1,0 +1,65 @@
+[
+ {
+  "id": "cc06:01",
+  "speaker": "フェブラリー",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_ll007",
+  "jp": "そこのお嬢さん、そこのお嬢さん",
+  "en": ""
+ },
+ {
+  "id": "cc06:02",
+  "speaker": "マナ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_cc031",
+  "jp": "えっ？？あたしの事？？",
+  "en": ""
+ },
+ {
+  "id": "cc06:03",
+  "speaker": "フェブラリー",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_ll008",
+  "jp": "そうです。あなたの髪型。\\nぼかぁ、感銘を受けましたよ",
+  "en": ""
+ },
+ {
+  "id": "cc06:04",
+  "speaker": "フェブラリー",
+  "box": "story",
+  "bubble": 2,
+  "voice": "voice_ll009",
+  "jp": "存在感があるのにうるさくなく\\n非常に個性的なのに嫌味のない。\\n人の技とはとても思えません。\\nすんばらしいでっすっ！",
+  "en": ""
+ },
+ {
+  "id": "cc06:05",
+  "speaker": "マナ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_cc032",
+  "jp": "えっ？へへっ、\\nやっぱそうかなぁ～",
+  "en": ""
+ },
+ {
+  "id": "cc06:06",
+  "speaker": "フェブラリー",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_ll010",
+  "jp": "そうですよ！まさに、コーディネ\\nイトはこーでねーと～ぉっ！",
+  "en": ""
+ },
+ {
+  "id": "cc06:07",
+  "speaker": "マナ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_cc033",
+  "jp": "…………………………あんた…、\\nただそれが言いたかっただけね…\\n……",
+  "en": ""
+ }
+]

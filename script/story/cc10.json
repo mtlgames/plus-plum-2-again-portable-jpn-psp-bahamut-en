@@ -1,0 +1,155 @@
+[
+ {
+  "id": "cc10:01",
+  "speaker": "マナ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_cc048",
+  "jp": "ついに、決勝まで辿り着いたわ。\\nここまで来たら負けられない！！",
+  "en": ""
+ },
+ {
+  "id": "cc10:02",
+  "speaker": "町長",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_jj016",
+  "jp": "ふっはっはっはっはーーーっ。\\n良い気迫だ！これは面白い戦いに\\nなりそうだ",
+  "en": ""
+ },
+ {
+  "id": "cc10:03",
+  "speaker": "マナ",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_cc049",
+  "jp": "だ、誰！？？",
+  "en": ""
+ },
+ {
+  "id": "cc10:04",
+  "speaker": "町長",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_jj017",
+  "jp": "この町を守り愛して２０余年",
+  "en": ""
+ },
+ {
+  "id": "cc10:05",
+  "speaker": "町長",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_jj018",
+  "jp": "町の発展！町人の笑顔！！\\nそして熱くきびしい勝負こそ我が\\n生きがい！！",
+  "en": ""
+ },
+ {
+  "id": "cc10:06",
+  "speaker": "町長",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_jj019",
+  "jp": "わぁーたしが！！\\n町長だぁぁーーーーっ！！！！",
+  "en": ""
+ },
+ {
+  "id": "cc10:07",
+  "speaker": "マナ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_cc050",
+  "jp": "ワータシガー町長？？\\nギャグっぽい名前ね……",
+  "en": ""
+ },
+ {
+  "id": "cc10:08",
+  "speaker": "町長",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_jj020",
+  "jp": "ギャグでも名前でもないわーっ！\\n初対面且つ目上の者に対してその\\n態度！",
+  "en": ""
+ },
+ {
+  "id": "cc10:09",
+  "speaker": "町長",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_jj021",
+  "jp": "侮辱罪＆小生意気罪で逮捕してや\\nる！クサイ飯でも食って腹を冷や\\nすがよい！！",
+  "en": ""
+ },
+ {
+  "id": "cc10:10",
+  "speaker": "マナ",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_cc051",
+  "jp": "横暴だーーっ！！",
+  "en": ""
+ },
+ {
+  "id": "cc10:11",
+  "speaker": "町長",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_jj022",
+  "jp": "ふむ、確かにな。ならば、この俺\\nに勝負で勝てたら、無罪にしてや\\nろう",
+  "en": ""
+ },
+ {
+  "id": "cc10:12",
+  "speaker": "マナ",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_cc052",
+  "jp": "なぬ！！……そちも悪よのう",
+  "en": ""
+ },
+ {
+  "id": "cc10:13",
+  "speaker": "町長",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_jj023",
+  "jp": "んんーふっふっふ。お主もな",
+  "en": ""
+ },
+ {
+  "id": "cc10:14",
+  "speaker": "マナ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_cc053",
+  "jp": "ところで、決行はいつに…",
+  "en": ""
+ },
+ {
+  "id": "cc10:15",
+  "speaker": "町長",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_jj024",
+  "jp": "そこが問題よのう。失敗は許され\\nないがゆえ…",
+  "en": ""
+ },
+ {
+  "id": "cc10:16",
+  "speaker": "マナ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_cc054",
+  "jp": "…では、わたくしめに良い考えが\\n１つ…",
+  "en": ""
+ },
+ {
+  "id": "cc10:17",
+  "speaker": "町長",
+  "box": "story",
+  "bubble": 3,
+  "voice": "voice_jj025",
+  "jp": "おお、そうか！で、どんな良い策\\nが…ってオイ！司会者っ！！！\\nさっさと止めて試合を始めろ！！",
+  "en": ""
+ }
+]

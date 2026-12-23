@@ -1,0 +1,74 @@
+[
+ {
+  "id": "aa06:01",
+  "speaker": "フェブラリー",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_ll000",
+  "jp": "そこの君、そこの君",
+  "en": ""
+ },
+ {
+  "id": "aa06:02",
+  "speaker": "テオ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_aa022",
+  "jp": "ん？オレの事か？？",
+  "en": ""
+ },
+ {
+  "id": "aa06:03",
+  "speaker": "フェブラリー",
+  "box": "story",
+  "bubble": 2,
+  "voice": "voice_ll001",
+  "jp": "そうです、そうです。\\nところでこの闘技場。前時代から\\nの仕掛けのようなものがあるとの\\n話ですよ。知ってました？",
+  "en": ""
+ },
+ {
+  "id": "aa06:04",
+  "speaker": "テオ",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_aa023",
+  "jp": "へっ？何かあるのか？？\\nすっげーー秘密とか、変形したり\\nとか…",
+  "en": ""
+ },
+ {
+  "id": "aa06:05",
+  "speaker": "フェブラリー",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_zz999",
+  "jp": "……………………………………",
+  "en": ""
+ },
+ {
+  "id": "aa06:06",
+  "speaker": "テオ",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_aa024",
+  "jp": "…なんで黙るんだよ、教えてくれ\\nたっていいじゃんかよ！",
+  "en": ""
+ },
+ {
+  "id": "aa06:07",
+  "speaker": "フェブラリー",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_ll002",
+  "jp": "だってねぇ、よく言うじゃないで\\nすか。知らぬはほっとけって……\\nなむーー",
+  "en": ""
+ },
+ {
+  "id": "aa06:08",
+  "speaker": "テオ",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_zz999",
+  "jp": "……………………………………",
+  "en": ""
+ }
+]

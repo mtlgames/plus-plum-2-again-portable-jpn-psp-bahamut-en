@@ -1,0 +1,74 @@
+[
+ {
+  "id": "aa07:01",
+  "speaker": "テオ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_aa025",
+  "jp": "ん？何拝んでいるんだ？？\\nそろそろ試合始まるぞ",
+  "en": ""
+ },
+ {
+  "id": "aa07:02",
+  "speaker": "アリア",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_ff000",
+  "jp": "え…。ああ、神様に『試合が無事\\nに終わりますように』ってね、\\n歌を捧げているの",
+  "en": ""
+ },
+ {
+  "id": "aa07:03",
+  "speaker": "テオ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_aa026",
+  "jp": "ふーん。どんな歌なんだ？",
+  "en": ""
+ },
+ {
+  "id": "aa07:04",
+  "speaker": "アリア",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_ff001",
+  "jp": "聴いてみますか？",
+  "en": ""
+ },
+ {
+  "id": "aa07:05",
+  "speaker": "テオ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_aa027",
+  "jp": "うーーん。いいや、もうすぐ試合\\n始まるし",
+  "en": ""
+ },
+ {
+  "id": "aa07:06",
+  "speaker": "アリア",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_ff002",
+  "jp": "ええ～～、そんな事言わずに聴い\\nてみてくださいよ～～",
+  "en": ""
+ },
+ {
+  "id": "aa07:07",
+  "speaker": "テオ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_aa028",
+  "jp": "っていうかさ、もう、レフェリー\\n来たし…",
+  "en": ""
+ },
+ {
+  "id": "aa07:08",
+  "speaker": "アリア",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_ff003",
+  "jp": "う、うわーーっ、まだ神様への歌\\nも終ってないのにーー。し、審判\\nさーん、ちょーーっと待ーーっ",
+  "en": ""
+ }
+]

@@ -1,0 +1,65 @@
+[
+ {
+  "id": "bb00:01",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_bb003",
+  "jp": "あれっ…テオ",
+  "en": ""
+ },
+ {
+  "id": "bb00:02",
+  "speaker": "テオ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_aa047",
+  "jp": "いきなりカナンとかぁ",
+  "en": ""
+ },
+ {
+  "id": "bb00:03",
+  "speaker": "テオ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_aa048",
+  "jp": "普通は組み合わせ決める時に考慮\\nするもんじゃないのかぁ？こーい\\nうのって",
+  "en": ""
+ },
+ {
+  "id": "bb00:04",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_bb004",
+  "jp": "だろうけど……参加してる人数。\\n結構多いからね",
+  "en": ""
+ },
+ {
+  "id": "bb00:05",
+  "speaker": "テオ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_aa049",
+  "jp": "まぁ、しょうがないか。どうせ、\\nいつかは戦う事になるんだしな",
+  "en": ""
+ },
+ {
+  "id": "bb00:06",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_bb005",
+  "jp": "そうそう、この戦いが事実上の\\n決勝戦ってヤツさ。お客さんに\\nすごい試合を見せてやろう！",
+  "en": ""
+ },
+ {
+  "id": "bb00:07",
+  "speaker": "テオ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_aa050",
+  "jp": "あぁ！",
+  "en": ""
+ }
+]

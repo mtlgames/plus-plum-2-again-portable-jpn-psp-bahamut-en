@@ -1,0 +1,65 @@
+[
+ {
+  "id": "aa02:01",
+  "speaker": "テオ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_aa008",
+  "jp": "あれ、フローラ。こんなところで\\n何してるんだ？ああ、応援か！！",
+  "en": ""
+ },
+ {
+  "id": "aa02:02",
+  "speaker": "フローラ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_dd000",
+  "jp": "闘場に上がっているのに、応援な\\nわけないでしょ。\\n試合よ、し・あ・い！",
+  "en": ""
+ },
+ {
+  "id": "aa02:03",
+  "speaker": "テオ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_aa009",
+  "jp": "へっ？？フローラとやるのか？\\n俺が！！？",
+  "en": ""
+ },
+ {
+  "id": "aa02:04",
+  "speaker": "フローラ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_dd001",
+  "jp": "そうよ。そーいう組み合わせなん\\nだもん。\\nさ、本気でいくわよーーっ",
+  "en": ""
+ },
+ {
+  "id": "aa02:05",
+  "speaker": "テオ",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_aa010",
+  "jp": "ちょ、ちょっと…なんで、そんな\\nワクワクしてるんだよぉぉ！",
+  "en": ""
+ },
+ {
+  "id": "aa02:06",
+  "speaker": "フローラ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_dd002",
+  "jp": "え？そんな事ないよぉ",
+  "en": ""
+ },
+ {
+  "id": "aa02:07",
+  "speaker": "テオ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_aa011",
+  "jp": "……………めちゃくちゃ本気だ。\\n大丈夫かな………オレ",
+  "en": ""
+ }
+]

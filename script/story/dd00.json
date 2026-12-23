@@ -1,0 +1,47 @@
+[
+ {
+  "id": "dd00:01",
+  "speaker": "フローラ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_dd012",
+  "jp": "あれ、テオ君。こんなところで\\n何してるの？",
+  "en": ""
+ },
+ {
+  "id": "dd00:02",
+  "speaker": "テオ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_aa054",
+  "jp": "あぁ、道に迷っちゃってー…\\nじゃ、なくって試合だよ！\\nフローラとやるの！俺が！！",
+  "en": ""
+ },
+ {
+  "id": "dd00:03",
+  "speaker": "フローラ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_dd013",
+  "jp": "えっ！あ、そうなんだ。\\nごめんなさい",
+  "en": ""
+ },
+ {
+  "id": "dd00:04",
+  "speaker": "テオ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_aa055",
+  "jp": "らしくないなぁ……ボーーっとし\\nちゃってさ。\\n何かあったのか？",
+  "en": ""
+ },
+ {
+  "id": "dd00:05",
+  "speaker": "フローラ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_dd014",
+  "jp": "ううん、何でもないの。\\nさっ、そろそろ始めましょうか",
+  "en": ""
+ }
+]

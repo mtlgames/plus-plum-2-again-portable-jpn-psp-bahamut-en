@@ -1,0 +1,56 @@
+[
+ {
+  "id": "aa03:01",
+  "speaker": "テオ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_aa012",
+  "jp": "？？？お前が…もしかして……\\n次の相手か？？？",
+  "en": ""
+ },
+ {
+  "id": "aa03:02",
+  "speaker": "エルモ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_gg000",
+  "jp": "きゅきゃ、きゅぁあ～い",
+  "en": ""
+ },
+ {
+  "id": "aa03:03",
+  "speaker": "テオ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_aa013",
+  "jp": "なんか、喜んでるなぁ。宙に浮い\\nてるし。　　　変なヤツ",
+  "en": ""
+ },
+ {
+  "id": "aa03:04",
+  "speaker": "エルモ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_gg001",
+  "jp": "きゅきゃ、きゅぁあ～い\\nきゅーーっっ",
+  "en": ""
+ },
+ {
+  "id": "aa03:05",
+  "speaker": "テオ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_aa014",
+  "jp": "…………………ま、いいか。\\nよーーーーし、このまま優勝まで\\n駆け上がるぜ！",
+  "en": ""
+ },
+ {
+  "id": "aa03:06",
+  "speaker": "エルモ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_gg002",
+  "jp": "きゅぁあ～いっ",
+  "en": ""
+ }
+]

@@ -1,0 +1,83 @@
+[
+ {
+  "id": "bb03:01",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_bb015",
+  "jp": "う、うわ。もももももしかして、\\n君……精霊さん？",
+  "en": ""
+ },
+ {
+  "id": "bb03:02",
+  "speaker": "エルモ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_gg000",
+  "jp": "きゅきゃ、きゅぁあ～い",
+  "en": ""
+ },
+ {
+  "id": "bb03:03",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 2,
+  "voice": "voice_bb016",
+  "jp": "やっぱ、そうなんだ！\\nねぇねぇ、君ってさ、どこに住ん\\nでいるの？家族構成は？普段何食\\nべてるの？",
+  "en": ""
+ },
+ {
+  "id": "bb03:04",
+  "speaker": "エルモ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_gg003",
+  "jp": "きゅい？",
+  "en": ""
+ },
+ {
+  "id": "bb03:05",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 2,
+  "voice": "voice_bb017",
+  "jp": "精霊族は自然の力を操るって聞く\\nけれど、あっ、もしよかったら…\\nなんだけどその力、見せて欲しい\\nなぁ～…なんて",
+  "en": ""
+ },
+ {
+  "id": "bb03:06",
+  "speaker": "エルモ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_gg003",
+  "jp": "きゅい？",
+  "en": ""
+ },
+ {
+  "id": "bb03:07",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_bb018",
+  "jp": "……おー前のかーちゃんでーべー\\nそーーっ",
+  "en": ""
+ },
+ {
+  "id": "bb03:08",
+  "speaker": "エルモ",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_gg004",
+  "jp": "きゅいぃぃーーっ！！",
+  "en": ""
+ },
+ {
+  "id": "bb03:09",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_bb019",
+  "jp": "ふむふむ。言葉は通じてる…っと",
+  "en": ""
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "id": "dd01:01",
+  "speaker": "フローラ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_zz999",
+  "jp": "……………………………………",
+  "en": ""
+ },
+ {
+  "id": "dd01:02",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_bb056",
+  "jp": "フローラさん？",
+  "en": ""
+ },
+ {
+  "id": "dd01:03",
+  "speaker": "フローラ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_dd015",
+  "jp": "えっ、あ、あれ？カ、カナン君？\\nどうしたの？？",
+  "en": ""
+ },
+ {
+  "id": "dd01:04",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_bb057",
+  "jp": "どうしたのって…",
+  "en": ""
+ },
+ {
+  "id": "dd01:05",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_bb058",
+  "jp": "そういえば、フローラさん、\\nこっち来る前から何か考え事して\\nたけど何かあったの？",
+  "en": ""
+ },
+ {
+  "id": "dd01:06",
+  "speaker": "フローラ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_dd016",
+  "jp": "あ、あれね。そ、そんな大した事\\nじゃないのよ",
+  "en": ""
+ },
+ {
+  "id": "dd01:07",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_bb059",
+  "jp": "そうなの？なんか、そんな風には\\n見えない…っていうか",
+  "en": ""
+ },
+ {
+  "id": "dd01:08",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_bb060",
+  "jp": "あ、いや、詮索してるわけじゃな\\nくて、その、なんていうか…さ",
+  "en": ""
+ },
+ {
+  "id": "dd01:09",
+  "speaker": "フローラ",
+  "box": "story",
+  "bubble": 2,
+  "voice": "voice_dd017",
+  "jp": "ごめんなさい。なんだか、心配か\\nけちゃってるね。でも、ほんとに\\nね、大した事じゃないの。\\n笑っちゃうくらいにね",
+  "en": ""
+ },
+ {
+  "id": "dd01:10",
+  "speaker": "フローラ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_dd018",
+  "jp": "そろそろ始まるみたいだし、まず\\nはお互いこの試合に集中しよっ！",
+  "en": ""
+ }
+]

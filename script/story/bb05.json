@@ -1,0 +1,83 @@
+[
+ {
+  "id": "bb05:01",
+  "speaker": "トンコッツ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_kk005",
+  "jp": "きょっきょっきょ…。次の相手は\\nこ～んなお子様。今回も勝利は私\\nたちのもの間違いなし",
+  "en": ""
+ },
+ {
+  "id": "bb05:02",
+  "speaker": "トンコッツ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_kk050",
+  "jp": "ブッヒブッヒ",
+  "en": ""
+ },
+ {
+  "id": "bb05:03",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_zz999",
+  "jp": "……………………………………",
+  "en": ""
+ },
+ {
+  "id": "bb05:04",
+  "speaker": "トンコッツ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_kk006",
+  "jp": "おびえちゃってまぁ…。\\nこれは不戦勝もありそうですねぇ",
+  "en": ""
+ },
+ {
+  "id": "bb05:05",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_bb024",
+  "jp": "………………………………サ……\\nサインください！！",
+  "en": ""
+ },
+ {
+  "id": "bb05:06",
+  "speaker": "トンコッツ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_kk007",
+  "jp": "サイン？？？",
+  "en": ""
+ },
+ {
+  "id": "bb05:07",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 2,
+  "voice": "voice_bb025",
+  "jp": "いやぁ、びっくりしましたよ。\\nこ～んなところでモンスターに出\\n会えるなんて。今日の僕は激しく\\nツイてるぞ！うん",
+  "en": ""
+ },
+ {
+  "id": "bb05:08",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_bb026",
+  "jp": "あ、後ろの方もサイン\\nよろしく～。\\n手形でもいいっすよ～♪",
+  "en": ""
+ },
+ {
+  "id": "bb05:09",
+  "speaker": "トンコッツ",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_kk052",
+  "jp": "ヒブーーー？？",
+  "en": ""
+ }
+]

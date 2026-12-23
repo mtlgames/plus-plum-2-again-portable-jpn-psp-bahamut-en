@@ -1,0 +1,74 @@
+[
+ {
+  "id": "cc02:01",
+  "speaker": "マナ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_cc013",
+  "jp": "むむーー。強敵現る！",
+  "en": ""
+ },
+ {
+  "id": "cc02:02",
+  "speaker": "フローラ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_dd008",
+  "jp": "何言ってんのよ、マナちゃんった\\nら。私だって試合は初めてなんだ\\nから",
+  "en": ""
+ },
+ {
+  "id": "cc02:03",
+  "speaker": "マナ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_cc014",
+  "jp": "ん、そっか。１面だったよね、\\nそういえば",
+  "en": ""
+ },
+ {
+  "id": "cc02:04",
+  "speaker": "フローラ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_dd009",
+  "jp": "え？…１面？",
+  "en": ""
+ },
+ {
+  "id": "cc02:05",
+  "speaker": "マナ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_cc015",
+  "jp": "そうですよ、イ・チ・メ・ン。\\n１面と言ったら、ザコのステージ\\nじゃないですかぁ",
+  "en": ""
+ },
+ {
+  "id": "cc02:06",
+  "speaker": "フローラ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_dd010",
+  "jp": "ザコって…？？",
+  "en": ""
+ },
+ {
+  "id": "cc02:07",
+  "speaker": "マナ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_cc016",
+  "jp": "というわけで、誰にでも勝てるよ\\nうになってるわけ。\\n気楽に頑張りましょーっ！",
+  "en": ""
+ },
+ {
+  "id": "cc02:08",
+  "speaker": "フローラ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_dd011",
+  "jp": "あのー、マナちゃん？\\n誰と喋っているのかしら…",
+  "en": ""
+ }
+]

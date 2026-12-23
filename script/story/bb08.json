@@ -1,0 +1,110 @@
+[
+ {
+  "id": "bb08:01",
+  "speaker": "アート",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_ee003",
+  "jp": "ん…。お前、何を隠し持っている",
+  "en": ""
+ },
+ {
+  "id": "bb08:02",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_bb038",
+  "jp": "え？誰が…？\\n何を…？？\\nどこに…？？？",
+  "en": ""
+ },
+ {
+  "id": "bb08:03",
+  "speaker": "アート",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_ee004",
+  "jp": "お前が、何者かを、そのツボの中\\nに、だ。シラを切り２対１で勝負\\nに挑むなど卑怯な…",
+  "en": ""
+ },
+ {
+  "id": "bb08:04",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_zz003",
+  "jp": "なんだ、兄ちゃん。\\nケンカ売るならはっきり売りな！",
+  "en": ""
+ },
+ {
+  "id": "bb08:05",
+  "speaker": "アート",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_ee005",
+  "jp": "なっ。ペットが喋くっただに！",
+  "en": ""
+ },
+ {
+  "id": "bb08:06",
+  "speaker": "アート",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_ee006",
+  "jp": "……貴様、異能使いか！！",
+  "en": ""
+ },
+ {
+  "id": "bb08:07",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_bb039",
+  "jp": "あのー、何か話が違う方に流れて\\n全然みえないんですけどー…",
+  "en": ""
+ },
+ {
+  "id": "bb08:08",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_zz004",
+  "jp": "そうだそうだ。俺はペットなんか\\nじゃないぞ！改めやがれぃ！",
+  "en": ""
+ },
+ {
+  "id": "bb08:09",
+  "speaker": "アート",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_ee007",
+  "jp": "ふん、異能使い同士なら力を制御\\nする必要もあるまい",
+  "en": ""
+ },
+ {
+  "id": "bb08:10",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_bb040",
+  "jp": "いや、だからさ…",
+  "en": ""
+ },
+ {
+  "id": "bb08:11",
+  "speaker": "アート",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_ee008",
+  "jp": "本気でやってやる。\\nペット共々かかってこい！",
+  "en": ""
+ },
+ {
+  "id": "bb08:12",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_zz005",
+  "jp": "だから、改めやがれぃ！\\nこの、スットコドッコイ！！",
+  "en": ""
+ }
+]

@@ -1,16 +1,25 @@
 # Text
 
-Everything is Shift-JIS (cp932) except the two save-file titles (UTF-8). A line break is the two characters `\n`
+Everything is Shift-JIS (cp932) except the save-file strings and `PARAM.SFO` (UTF-8). A line break is the two characters `\n`
 (backslash, n) in both the ELF and the scripts. No other control codes.
+
+`tools/script.py` extracts all of it to `script/*.json` and writes the English back; `tests/test_script.py` proves the
+roundtrip and the coverage.
 
 ## Where the text is (verified)
 | What | Where | Amount |
 |---|---|---|
-| Story | 48 scripts, `data/pp2/{aa,bb,cc,dd}{00-11}.LSD` | 413 messages, ~10,300 characters |
+| Story | 48 scripts, `data/pp2/{aa,bb,cc,dd}{00-11}.LSD` | 413 messages, 13 of them empty: 400 texts, ~10,300 characters |
 | System messages, wireless, option help, how to play | ELF `.rodata` 0x7F5A0-0x89200 | 77 strings (`test_every_elf_string_is_relocated`) |
-| Save title and detail | ELF 0x805E8 `ぷらすぷらむ２ａｇａｉｎ`, 0x80610 `...のセーブデータです`, UTF-8 | 2 |
+| Save title, detail, empty slot | ELF 0x805E8 `ぷらすぷらむ２ａｇａｉｎ`, 0x80610 `...のセーブデータです`, 0x806B8 `ｎｏ　ｄａｔａ`, UTF-8 | 3 |
 | XMB title | `PARAM.SFO` TITLE, UTF-8, 128-byte slot | 1 |
 | Everything else on screen | images, see `graphics.tsv` | |
+
+- Already English, not extracted: 9 connection messages at 0x87E48-0x87F54 (`Now Connecting to Network ...`), rough grammar.
+  They look like SDK sample code; whether the game ever shows them is not checked.
+- No other file on the disc holds a run of 6 kana in Shift-JIS or 4 in UTF-8 (scanned 2026-12-24, unpacked), apart from the
+  firmware updater's title, a font table and chance hits in two images.
+- 84E70, 84EFC and 84F20 have a stray space after their terminator; nothing points at it.
 
 - `メモリースティック¶`: the `¶` is drawn as ™ (guess: only the code was read; look at it in the marker build).
 - **Pointers:** each ELF string is loaded by a relocated `lui`/`addiu` pair, no tables. A longer string goes to new space
@@ -19,7 +28,7 @@ Everything is Shift-JIS (cp932) except the two save-file titles (UTF-8). A line 
   live. Many slots have room for English; otherwise grow the ELF (`platform-psp.md`, "Growing it").
 
 ## Scripts (verified: opcode table at d:0x218, stride 0x144; edited scripts boot)
-Plain text, CRLF, one call per line. Opcodes: Init LoadSound PlaySound CheckKey Wait DrawMessage DrawMesWindow Exit
+Plain text, LF line ends, most with a final NUL, one call per line. Opcodes: Init LoadSound PlaySound CheckKey Wait DrawMessage DrawMesWindow Exit
 SetWindowPos StopSound Clear DeleteSound SetFace Jump ScrInit NextGame SetOffSet. Interpreter: `0x486E0`-`0x49600`.
 
 `DrawMessage(side, bubble, ?, ?, "text", "voice_xxnnn");`

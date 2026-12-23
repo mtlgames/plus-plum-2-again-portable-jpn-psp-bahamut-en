@@ -1,0 +1,29 @@
+[
+ {
+  "id": "cc11:01",
+  "speaker": "司会者",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_xx002",
+  "jp": "優勝者は、なんと１４歳！\\nマナちゃんです！！",
+  "en": ""
+ },
+ {
+  "id": "cc11:02",
+  "speaker": "マナ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_cc055",
+  "jp": "…これが、ウワサのお宝ねっ。\\nこれさえあれば～～ウッシッシッ\\nシッシーーー！",
+  "en": ""
+ },
+ {
+  "id": "cc11:03",
+  "speaker": "マナ",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_cc056",
+  "jp": "な、何よぉぉーーー、\\nこの光はーーーーっっ",
+  "en": ""
+ }
+]

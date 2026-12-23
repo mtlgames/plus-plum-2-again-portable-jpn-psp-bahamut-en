@@ -1,0 +1,38 @@
+[
+ {
+  "id": "aa11:01",
+  "speaker": "司会者",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_xx000",
+  "jp": "優勝者は、若干１５歳！\\nテオ君です！！",
+  "en": ""
+ },
+ {
+  "id": "aa11:02",
+  "speaker": "テオ",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_aa042",
+  "jp": "やったぜっ！！優勝はこの俺っっ\\nだーーーーーーっ！！！",
+  "en": ""
+ },
+ {
+  "id": "aa11:03",
+  "speaker": "テオ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_aa043",
+  "jp": "優勝者は、やっぱり町内１周\\nパレードが基本だよなっ！",
+  "en": ""
+ },
+ {
+  "id": "aa11:04",
+  "speaker": "テオ",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_aa044",
+  "jp": "よーーし、それじゃーーって、　\\nな、何だぁぁ～～？",
+  "en": ""
+ }
+]

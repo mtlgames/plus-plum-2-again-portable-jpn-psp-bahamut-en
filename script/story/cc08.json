@@ -1,0 +1,110 @@
+[
+ {
+  "id": "cc08:01",
+  "speaker": "アート",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_ee009",
+  "jp": "おい、お前",
+  "en": ""
+ },
+ {
+  "id": "cc08:02",
+  "speaker": "マナ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_cc038",
+  "jp": "は、はい。…なんでしょか～…",
+  "en": ""
+ },
+ {
+  "id": "cc08:03",
+  "speaker": "アート",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_ee010",
+  "jp": "ミソ汁で好きな具は何だ…",
+  "en": ""
+ },
+ {
+  "id": "cc08:04",
+  "speaker": "マナ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_cc039",
+  "jp": "は？",
+  "en": ""
+ },
+ {
+  "id": "cc08:05",
+  "speaker": "アート",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_ee011",
+  "jp": "ミソ汁で一番好きな具は何だと\\n聞いている",
+  "en": ""
+ },
+ {
+  "id": "cc08:06",
+  "speaker": "マナ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_cc040",
+  "jp": "そりゃあもう、カボチャでしょ～",
+  "en": ""
+ },
+ {
+  "id": "cc08:07",
+  "speaker": "アート",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_ee012",
+  "jp": "なぬ！\\nこぉんのあんぽんたんがっ！！",
+  "en": ""
+ },
+ {
+  "id": "cc08:08",
+  "speaker": "マナ",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_cc041",
+  "jp": "なによー。あんたが言え！！\\nって言ったんでしょ。じゃあ、\\nあんたは何が好きなのよ！",
+  "en": ""
+ },
+ {
+  "id": "cc08:09",
+  "speaker": "アート",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_ee013",
+  "jp": "トーフだ",
+  "en": ""
+ },
+ {
+  "id": "cc08:10",
+  "speaker": "マナ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_cc042",
+  "jp": "ふーん。つまりは、外道対王道\\nって言いたいわけね。\\n望むところよっ",
+  "en": ""
+ },
+ {
+  "id": "cc08:11",
+  "speaker": "アート",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_ee014",
+  "jp": "そういう意味で言ったわけでは…",
+  "en": ""
+ },
+ {
+  "id": "cc08:12",
+  "speaker": "マナ",
+  "box": "story",
+  "bubble": 3,
+  "voice": "voice_cc043",
+  "jp": "わかってないわね。カボチャを\\n笑うものはカボチャに泣くのよ！\\nそしてあんたは、カボチャ好きの\\nあたしに泣かされなさい！！",
+  "en": ""
+ }
+]

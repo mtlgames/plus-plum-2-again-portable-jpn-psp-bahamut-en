@@ -1,0 +1,92 @@
+[
+ {
+  "id": "dd09:01",
+  "speaker": "フローラ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_zz999",
+  "jp": "……………………………………",
+  "en": ""
+ },
+ {
+  "id": "dd09:02",
+  "speaker": "キャノン坊主",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_ii010",
+  "jp": "どうした？わしを見て怖気づいて\\nいるのか？\\nまぁ無理もないがなぁ",
+  "en": ""
+ },
+ {
+  "id": "dd09:03",
+  "speaker": "フローラ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_dd045",
+  "jp": "怖気づいてなどいないわ。\\nただ、ちょっとね…",
+  "en": ""
+ },
+ {
+  "id": "dd09:04",
+  "speaker": "キャノン坊主",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_ii011",
+  "jp": "なんだ、惚れてたのか？\\nなら、そう言えばよい",
+  "en": ""
+ },
+ {
+  "id": "dd09:05",
+  "speaker": "フローラ",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_dd046",
+  "jp": "何言ってるのよ！！ただ、あなた\\nみたいに大柄だったらどうなんだ\\nろう、って考えてただけよ",
+  "en": ""
+ },
+ {
+  "id": "dd09:06",
+  "speaker": "キャノン坊主",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_ii012",
+  "jp": "ぬあっはっはっはー。\\n冗談だ、冗談！",
+  "en": ""
+ },
+ {
+  "id": "dd09:07",
+  "speaker": "キャノン坊主",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_ii013",
+  "jp": "まぁ、何だ。何事も大きいという\\n事はいい事だぞ。\\n外見も中身も野望もなぁ！",
+  "en": ""
+ },
+ {
+  "id": "dd09:08",
+  "speaker": "フローラ",
+  "box": "story",
+  "bubble": 3,
+  "voice": "voice_dd047",
+  "jp": "そうね。やっぱ大型種よ！大型種\\nしかないわ！！ありがとう！\\nあなたのおかげで、ようやく決断\\nできたわ",
+  "en": ""
+ },
+ {
+  "id": "dd09:09",
+  "speaker": "キャノン坊主",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_ii014",
+  "jp": "ぬあっはっはっはー。\\n礼なぞいらぬわ",
+  "en": ""
+ },
+ {
+  "id": "dd09:10",
+  "speaker": "キャノン坊主",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_ii015",
+  "jp": "……でだ、「しゅ」ってーーー　\\n何だ？",
+  "en": ""
+ }
+]

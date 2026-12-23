@@ -1,0 +1,173 @@
+[
+ {
+  "id": "dd07:01",
+  "speaker": "フローラ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_dd033",
+  "jp": "次の相手はあなたね、よろしくっ",
+  "en": ""
+ },
+ {
+  "id": "dd07:02",
+  "speaker": "フローラ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_dd034",
+  "jp": "私ね、この町の人じゃないんだ。\\nあなたも、違うところから来たみ\\nたいだけど、どこから来たの？",
+  "en": ""
+ },
+ {
+  "id": "dd07:03",
+  "speaker": "アリア",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_ff012",
+  "jp": "あ、はい。北方の村「守座」から\\n来ました",
+  "en": ""
+ },
+ {
+  "id": "dd07:04",
+  "speaker": "フローラ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_dd035",
+  "jp": "北かぁ～。私行った事ないのよ。\\nどんなところなの？",
+  "en": ""
+ },
+ {
+  "id": "dd07:05",
+  "speaker": "アリア",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_ff013",
+  "jp": "北はいいですよ～。\\n何と言っても一番は「こたつ」！",
+  "en": ""
+ },
+ {
+  "id": "dd07:06",
+  "speaker": "フローラ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_dd036",
+  "jp": "こた…つ？",
+  "en": ""
+ },
+ {
+  "id": "dd07:07",
+  "speaker": "アリア",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_ff014",
+  "jp": "そう。手の届く範囲に色々な物を\\n集めてですね、おこたの中に寝転\\nがるの",
+  "en": ""
+ },
+ {
+  "id": "dd07:08",
+  "speaker": "アリア",
+  "box": "story",
+  "bubble": 2,
+  "voice": "voice_ff015",
+  "jp": "中はものすご～く暖かくて、ウト\\nウト～としながらお蜜柑の皮をむ\\nいて頬張るとこの上ない幸せを感\\nじられるの",
+  "en": ""
+ },
+ {
+  "id": "dd07:09",
+  "speaker": "アリア",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_ff016",
+  "jp": "私だけの要塞って感じで、落ち着\\nくんですよ～",
+  "en": ""
+ },
+ {
+  "id": "dd07:10",
+  "speaker": "フローラ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_dd037",
+  "jp": "へぇ～そうなんだ。\\nちょっと、いいなぁ～",
+  "en": ""
+ },
+ {
+  "id": "dd07:11",
+  "speaker": "アリア",
+  "box": "story",
+  "bubble": 2,
+  "voice": "voice_ff017",
+  "jp": "でね、テレビ見ながらアハハ～っ\\nて笑ってるとたま～に首とか足と\\nかがつっちゃったりするんだけど\\nこれがまたいい塩梅なのよね～",
+  "en": ""
+ },
+ {
+  "id": "dd07:12",
+  "speaker": "フローラ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_dd038",
+  "jp": "そ、そうなの？",
+  "en": ""
+ },
+ {
+  "id": "dd07:13",
+  "speaker": "アリア",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_ff018",
+  "jp": "そうそう、遠くの物を腕伸ばして\\n取るのが、わたし頑張ってます！\\nって気持ちになれてね",
+  "en": ""
+ },
+ {
+  "id": "dd07:14",
+  "speaker": "アリア",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_ff019",
+  "jp": "なんとか取れた時の達成感が気持\\nちよくて、それでまたウトウト～\\nとくるから、身を任せて眠るの",
+  "en": ""
+ },
+ {
+  "id": "dd07:15",
+  "speaker": "アリア",
+  "box": "story",
+  "bubble": 2,
+  "voice": "voice_ff020",
+  "jp": "そうするとね起きた時、体はガチ\\nガチでいうこときかないわ、汗で\\nベトベトだわで、ものすごーく気\\nだるいんだけどね",
+  "en": ""
+ },
+ {
+  "id": "dd07:16",
+  "speaker": "アリア",
+  "box": "story",
+  "bubble": 2,
+  "voice": "voice_ff021",
+  "jp": "そんな時に小鳥のさえずりが聞こ\\nえたりすると、わたし生きてる～\\nって素敵な気分になれちゃう。\\nそんなお得感もあるのよ",
+  "en": ""
+ },
+ {
+  "id": "dd07:17",
+  "speaker": "フローラ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_dd039",
+  "jp": "そ、それはどうかと……",
+  "en": ""
+ },
+ {
+  "id": "dd07:18",
+  "speaker": "アリア",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_ff022",
+  "jp": "でも、行き過ぎると目覚めなかっ\\nたりするの。うちのおじい様がそ\\nうだったんだけどね",
+  "en": ""
+ },
+ {
+  "id": "dd07:19",
+  "speaker": "フローラ",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_dd040",
+  "jp": "布団で寝ましょう！布団で！！",
+  "en": ""
+ }
+]

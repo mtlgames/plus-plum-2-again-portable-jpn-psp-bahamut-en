@@ -1,0 +1,56 @@
+[
+ {
+  "id": "dd03:01",
+  "speaker": "フローラ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_dd021",
+  "jp": "あまり考えすぎてもしょうがない\\n…よね。どのみち優勝しなければ\\n叶わないのだし…",
+  "en": ""
+ },
+ {
+  "id": "dd03:02",
+  "speaker": "エルモ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_gg000",
+  "jp": "きゅきゃ、きゅぁあ～い",
+  "en": ""
+ },
+ {
+  "id": "dd03:03",
+  "speaker": "フローラ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_dd022",
+  "jp": "そうよ…ね。悩むのは優勝してか\\nらっだね",
+  "en": ""
+ },
+ {
+  "id": "dd03:04",
+  "speaker": "エルモ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_gg001",
+  "jp": "きゅきゃ、きゅぁあ～い、\\nきゅーーっっ",
+  "en": ""
+ },
+ {
+  "id": "dd03:05",
+  "speaker": "フローラ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_dd023",
+  "jp": "目標がはっきりしたら、よ～し、\\nあとは頑張るだけ。\\n張り切っていくぞーーっ！",
+  "en": ""
+ },
+ {
+  "id": "dd03:06",
+  "speaker": "エルモ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_gg006",
+  "jp": "きゃいっきゅきゅ～う",
+  "en": ""
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "id": "cc03:01",
+  "speaker": "マナ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_cc017",
+  "jp": "次の相手はあなたかしら？",
+  "en": ""
+ },
+ {
+  "id": "cc03:02",
+  "speaker": "エルモ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_gg005",
+  "jp": "きゅいっ！",
+  "en": ""
+ },
+ {
+  "id": "cc03:03",
+  "speaker": "マナ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_cc018",
+  "jp": "あんたもさぁ、もしかしなくても\\nお宝狙い…とか？",
+  "en": ""
+ },
+ {
+  "id": "cc03:04",
+  "speaker": "エルモ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_gg003",
+  "jp": "きゅい？",
+  "en": ""
+ },
+ {
+  "id": "cc03:05",
+  "speaker": "マナ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_cc019",
+  "jp": "だからこの大会に参加してるん…\\nだよね？？",
+  "en": ""
+ },
+ {
+  "id": "cc03:06",
+  "speaker": "エルモ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_gg003",
+  "jp": "きゅい？",
+  "en": ""
+ },
+ {
+  "id": "cc03:07",
+  "speaker": "マナ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_cc020",
+  "jp": "勝てなくても、全力出して楽しめ\\nればそれでいいわけね",
+  "en": ""
+ },
+ {
+  "id": "cc03:08",
+  "speaker": "エルモ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_gg003",
+  "jp": "きゅい？",
+  "en": ""
+ },
+ {
+  "id": "cc03:09",
+  "speaker": "マナ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_cc021",
+  "jp": "なるほどね。参加する事に意義が\\nあるとか思ってるわけだ！\\nよっくわかったわ",
+  "en": ""
+ },
+ {
+  "id": "cc03:10",
+  "speaker": "マナ",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_cc022",
+  "jp": "そんな人には絶対負けない！\\n金メダルはあたしの物よ！！",
+  "en": ""
+ }
+]

@@ -1,0 +1,74 @@
+[
+ {
+  "id": "cc09:01",
+  "speaker": "マナ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_cc044",
+  "jp": "お宝までもうすぐ♪\\nウッシッシッシ……",
+  "en": ""
+ },
+ {
+  "id": "cc09:02",
+  "speaker": "キャノン坊主",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_ii006",
+  "jp": "それは叶わぬことよ。アレはわし\\nの物になるのだからなぁ",
+  "en": ""
+ },
+ {
+  "id": "cc09:03",
+  "speaker": "マナ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_cc045",
+  "jp": "何あんた。もしかして坊さん？\\n坊さんがそんなこと言っていい\\nわけ？？",
+  "en": ""
+ },
+ {
+  "id": "cc09:04",
+  "speaker": "キャノン坊主",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_ii007",
+  "jp": "欲しい物を欲しがって何が悪い。\\nわしは、全力をもってアレを手に\\n入れるぞぃ",
+  "en": ""
+ },
+ {
+  "id": "cc09:05",
+  "speaker": "マナ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_cc046",
+  "jp": "そりゃ間違ってはいないけどさ～",
+  "en": ""
+ },
+ {
+  "id": "cc09:06",
+  "speaker": "キャノン坊主",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_ii008",
+  "jp": "そうであろうよ。先程から感じて\\nいたのだが、わしとお主、同じニ\\nオイがするからのう",
+  "en": ""
+ },
+ {
+  "id": "cc09:07",
+  "speaker": "キャノン坊主",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_ii009",
+  "jp": "さて、どっちが物欲王の名に相応\\nしいか、勝負といこうか！",
+  "en": ""
+ },
+ {
+  "id": "cc09:08",
+  "speaker": "マナ",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_cc047",
+  "jp": "ちょっと、あんたと一緒にしない\\nでよ！！",
+  "en": ""
+ }
+]

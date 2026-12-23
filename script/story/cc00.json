@@ -1,0 +1,65 @@
+[
+ {
+  "id": "cc00:01",
+  "speaker": "マナ",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_cc005",
+  "jp": "は！！バカ警報が……バカ警報が\\n鳴っているわ！",
+  "en": ""
+ },
+ {
+  "id": "cc00:02",
+  "speaker": "テオ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_aa051",
+  "jp": "ナニソレ？？俺には何にも聞こえ\\nないぞ？？",
+  "en": ""
+ },
+ {
+  "id": "cc00:03",
+  "speaker": "マナ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_cc006",
+  "jp": "テオに反応してるのよ。あたしの\\n頭の中で『危険！危険！！近づい\\nたらバカが移ちゃうよ～』って",
+  "en": ""
+ },
+ {
+  "id": "cc00:04",
+  "speaker": "テオ",
+  "box": "story",
+  "bubble": 3,
+  "voice": "voice_aa052",
+  "jp": "なんだとーっ。いつもいつも脈絡\\nなくケンカ売りやがってもーーっ\\n今日という今日はぎゃふんと言わ\\nせてやるからなぁぁ！！",
+  "en": ""
+ },
+ {
+  "id": "cc00:05",
+  "speaker": "マナ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_cc007",
+  "jp": "ぎゃふん",
+  "en": ""
+ },
+ {
+  "id": "cc00:06",
+  "speaker": "テオ",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_aa053",
+  "jp": "ぐぬぬぬあぁーーっっ！！",
+  "en": ""
+ },
+ {
+  "id": "cc00:07",
+  "speaker": "マナ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_cc008",
+  "jp": "試合前の心理戦は、あたしの大勝\\nね。ちょろいもんっすよ！",
+  "en": ""
+ }
+]

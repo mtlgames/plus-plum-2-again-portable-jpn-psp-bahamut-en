@@ -1,0 +1,83 @@
+[
+ {
+  "id": "dd08:01",
+  "speaker": "フローラ",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_dd041",
+  "jp": "あなたから今、何か嫌な気を感じ\\nたわ",
+  "en": ""
+ },
+ {
+  "id": "dd08:02",
+  "speaker": "アート",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_ee015",
+  "jp": "いきなり何だ",
+  "en": ""
+ },
+ {
+  "id": "dd08:03",
+  "speaker": "フローラ",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_dd042",
+  "jp": "あなた、何か恐ろしい事を企んで\\nいたりするの？",
+  "en": ""
+ },
+ {
+  "id": "dd08:04",
+  "speaker": "アート",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_ee016",
+  "jp": "ふっ、言い掛かりはよしてもらお\\nうか",
+  "en": ""
+ },
+ {
+  "id": "dd08:05",
+  "speaker": "アート",
+  "box": "story",
+  "bubble": 2,
+  "voice": "voice_ee017",
+  "jp": "だいたいだ、個人の願望を必ず叶\\nえる。そんな宝、誰の手に渡った\\nとしても同じ事……君とて例外で\\nはなかろう",
+  "en": ""
+ },
+ {
+  "id": "dd08:06",
+  "speaker": "フローラ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_dd043",
+  "jp": "わ、わたしは………………………\\nフフッ",
+  "en": ""
+ },
+ {
+  "id": "dd08:07",
+  "speaker": "アート",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_ee018",
+  "jp": "な、なしてそこで幸せそうに笑う\\n！！",
+  "en": ""
+ },
+ {
+  "id": "dd08:08",
+  "speaker": "フローラ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_dd044",
+  "jp": "フフッ、えい、やぁ～",
+  "en": ""
+ },
+ {
+  "id": "dd08:09",
+  "speaker": "アート",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_ee019",
+  "jp": "な、なんなんだ………やはり女は\\n理解でけん！女はっっ！",
+  "en": ""
+ }
+]

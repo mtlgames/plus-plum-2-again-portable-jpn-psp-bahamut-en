@@ -1,0 +1,101 @@
+[
+ {
+  "id": "bb02:01",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_bb009",
+  "jp": "…フ、フローラさん？",
+  "en": ""
+ },
+ {
+  "id": "bb02:02",
+  "speaker": "フローラ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_dd003",
+  "jp": "いきなりだね、カナン君。\\nお互い、全力出していこう！",
+  "en": ""
+ },
+ {
+  "id": "bb02:03",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_bb010",
+  "jp": "うん、まぁそうなんだけど…さ。\\nなんか、やりにくいなぁ",
+  "en": ""
+ },
+ {
+  "id": "bb02:04",
+  "speaker": "フローラ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_dd004",
+  "jp": "そんな事言ってちゃすぐ負けちゃ\\nうぞ。あの「魔法具」で何か欲し\\nい物あるんでしょ？",
+  "en": ""
+ },
+ {
+  "id": "bb02:05",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_bb011",
+  "jp": "欲しい物っていうか、わからない\\n物はいじってみたいだけなんだよ\\nね",
+  "en": ""
+ },
+ {
+  "id": "bb02:06",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_bb012",
+  "jp": "フローラさんは何が欲しいの？",
+  "en": ""
+ },
+ {
+  "id": "bb02:07",
+  "speaker": "フローラ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_dd005",
+  "jp": "私は……ひ・み・つ",
+  "en": ""
+ },
+ {
+  "id": "bb02:08",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_bb013",
+  "jp": "えーっ。じゃあ、フローラさんが\\n優勝しないと、それが何なのかわ\\nからないのかぁ……",
+  "en": ""
+ },
+ {
+  "id": "bb02:09",
+  "speaker": "フローラ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_dd006",
+  "jp": "じゃあ、とりあえず負けてみる？",
+  "en": ""
+ },
+ {
+  "id": "bb02:10",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_bb014",
+  "jp": "そ、そーいうわけにはいかないよ\\n……",
+  "en": ""
+ },
+ {
+  "id": "bb02:11",
+  "speaker": "フローラ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_dd007",
+  "jp": "くすっ、じゃあ全力出していきま\\nしょ。ほら、試合、始まるよ",
+  "en": ""
+ }
+]

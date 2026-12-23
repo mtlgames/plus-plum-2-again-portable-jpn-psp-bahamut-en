@@ -1,0 +1,74 @@
+[
+ {
+  "id": "bb04:01",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_bb020",
+  "jp": "う、うわ。もももももしかして、\\n君……精霊さん？",
+  "en": ""
+ },
+ {
+  "id": "bb04:02",
+  "speaker": "ピクル",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_hh004",
+  "jp": "ぶーーっ！ハズレ！！\\nどこをどう見たら精霊なんぞに\\n見えるんやぁーーっ！",
+  "en": ""
+ },
+ {
+  "id": "bb04:03",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_bb021",
+  "jp": "えっ、あ、ごめん。じゃあ、君は\\nいったい…",
+  "en": ""
+ },
+ {
+  "id": "bb04:04",
+  "speaker": "ピクル",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_hh005",
+  "jp": "うん、そぉだねぇ～。\\nじゃあ当ててみるんでちゅな～",
+  "en": ""
+ },
+ {
+  "id": "bb04:05",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_bb022",
+  "jp": "いいけど……ノーヒントはきつい\\nかなぁ～……なんて",
+  "en": ""
+ },
+ {
+  "id": "bb04:06",
+  "speaker": "ピクル",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_hh006",
+  "jp": "ヒントは１ちゅにつき１００００\\nイェンでちゅ！再挑戦は\\n３００００イェンなり～",
+  "en": ""
+ },
+ {
+  "id": "bb04:07",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_bb023",
+  "jp": "あ、悪魔だぁぁーーっ！！",
+  "en": ""
+ },
+ {
+  "id": "bb04:08",
+  "speaker": "ピクル",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_hh007",
+  "jp": "あれ～…ぴんぽ～～ん。\\nちぇいかいちぇいかいぃぃ～～。\\nちゅま～んないの～",
+  "en": ""
+ }
+]

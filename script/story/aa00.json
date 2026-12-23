@@ -1,0 +1,74 @@
+[
+ {
+  "id": "aa00:01",
+  "speaker": "テオ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_aa000",
+  "jp": "あや…カナンじゃねーか…",
+  "en": ""
+ },
+ {
+  "id": "aa00:02",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_bb000",
+  "jp": "いきなりテオとの勝負か……\\nついてないね",
+  "en": ""
+ },
+ {
+  "id": "aa00:03",
+  "speaker": "テオ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_aa001",
+  "jp": "まぁ……しょうがないよな。\\nカナンが弱気になるのもわかるよ",
+  "en": ""
+ },
+ {
+  "id": "aa00:04",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_bb001",
+  "jp": "は？",
+  "en": ""
+ },
+ {
+  "id": "aa00:05",
+  "speaker": "テオ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_aa002",
+  "jp": "善戦してるように見える戦い方を\\nしてやるからさ。そう気落ちする\\nなよ",
+  "en": ""
+ },
+ {
+  "id": "aa00:06",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_bb002",
+  "jp": "な、何言ってるんだよ、テオ！！\\nそうじゃなくって、知り合い同士\\nが初戦からさぁ…",
+  "en": ""
+ },
+ {
+  "id": "aa00:07",
+  "speaker": "テオ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_aa003",
+  "jp": "ああ、いいっていいって、わかっ\\nてるさ",
+  "en": ""
+ },
+ {
+  "id": "aa00:08",
+  "speaker": "テオ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_aa004",
+  "jp": "カナンに恥をかかせるような真似\\nは絶対しない。だから、そう心配\\nすんなよな",
+  "en": ""
+ }
+]

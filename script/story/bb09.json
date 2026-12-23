@@ -1,0 +1,83 @@
+[
+ {
+  "id": "bb09:01",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_bb041",
+  "jp": "なんか、おっかなそうな人が相手\\nだな…",
+  "en": ""
+ },
+ {
+  "id": "bb09:02",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_zz006",
+  "jp": "それより見てみろよ、あのデカイ\\n筒。ありゃ、花火だぜぃ",
+  "en": ""
+ },
+ {
+  "id": "bb09:03",
+  "speaker": "キャノン坊主",
+  "box": "story",
+  "bubble": 3,
+  "voice": "voice_ii003",
+  "jp": "ぬあっはっはっはー。花火か！\\nまぁ、そのようなもんだ。こいつ\\nのでかさはどでかい事を成し遂げ\\nる事の象徴ぞ",
+  "en": ""
+ },
+ {
+  "id": "bb09:04",
+  "speaker": "キャノン坊主",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_ii004",
+  "jp": "どんな事からも逃げずに、大輪の\\n花を咲かせる。その生き方を見失\\nわないようにとな",
+  "en": ""
+ },
+ {
+  "id": "bb09:05",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 3,
+  "voice": "voice_zz007",
+  "jp": "くーーっ、こいつぁ粋だぜ！！\\nこんなところで、江戸情緒を思い\\n起こさせてくれる漢に出会えると\\nは！",
+  "en": ""
+ },
+ {
+  "id": "bb09:06",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_bb042",
+  "jp": "……え、江戸って……何？？",
+  "en": ""
+ },
+ {
+  "id": "bb09:07",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_zz008",
+  "jp": "気に入った！俺は気に入ったぞ！\\n早速、飲んで語りあかそうぞ",
+  "en": ""
+ },
+ {
+  "id": "bb09:08",
+  "speaker": "キャノン坊主",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_ii005",
+  "jp": "うぬ、お主とは気が合いそうだ。\\n酒の美味い店は任せておけ！",
+  "en": ""
+ },
+ {
+  "id": "bb09:09",
+  "speaker": "カナン",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_bb043",
+  "jp": "……あ、あの～、試合は～～？？",
+  "en": ""
+ }
+]

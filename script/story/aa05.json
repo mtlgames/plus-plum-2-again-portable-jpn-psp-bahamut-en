@@ -1,0 +1,92 @@
+[
+ {
+  "id": "aa05:01",
+  "speaker": "テオ",
+  "box": "story",
+  "bubble": 1,
+  "voice": "voice_aa019",
+  "jp": "なっ…なんだよ…。\\n２人掛かりでくるのかよ…。\\nきったねぇーー",
+  "en": ""
+ },
+ {
+  "id": "aa05:02",
+  "speaker": "トンコッツ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_kk000",
+  "jp": "何が『きったねぇーー』ですか。\\n目的の為には戦略は十二分に練る\\nこれ当たり前！",
+  "en": ""
+ },
+ {
+  "id": "aa05:03",
+  "speaker": "トンコッツ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_kk001",
+  "jp": "対策も練らず後から文句ばかりを\\n言うお前など戦う前から負けてい\\nるようなものですよ",
+  "en": ""
+ },
+ {
+  "id": "aa05:04",
+  "speaker": "トンコッツ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_kk050",
+  "jp": "ブッヒブッヒ",
+  "en": ""
+ },
+ {
+  "id": "aa05:05",
+  "speaker": "テオ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_aa020",
+  "jp": "戦略も何もルール違反じゃねーか",
+  "en": ""
+ },
+ {
+  "id": "aa05:06",
+  "speaker": "トンコッツ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_kk002",
+  "jp": "きょっきょっきょ…。\\n何も知らないのですね。\\nでは、教えてあげましょう！",
+  "en": ""
+ },
+ {
+  "id": "aa05:07",
+  "speaker": "トンコッツ",
+  "box": "story",
+  "bubble": 2,
+  "voice": "voice_kk003",
+  "jp": "力のバランスが悪い者である場合\\nその劣っている部分を補う範ちゅ\\nうであればタッグを組む事が許さ\\nれているのですよ",
+  "en": ""
+ },
+ {
+  "id": "aa05:08",
+  "speaker": "トンコッツ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_kk004",
+  "jp": "ヒブーは能なし。わたくしは肉な\\nし。どうです！！何も問題などな\\nいでしょう",
+  "en": ""
+ },
+ {
+  "id": "aa05:09",
+  "speaker": "トンコッツ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_kk051",
+  "jp": "ブッヒブッヒ…\\n………　　ヒ？？",
+  "en": ""
+ },
+ {
+  "id": "aa05:10",
+  "speaker": "テオ",
+  "box": "story",
+  "bubble": 0,
+  "voice": "voice_aa021",
+  "jp": "……じ、自分で言うか……それを",
+  "en": ""
+ }
+]
