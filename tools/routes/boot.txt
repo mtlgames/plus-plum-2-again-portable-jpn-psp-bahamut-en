@@ -1,0 +1,10 @@
+# Cold boot, no save -> title screen. Cross = don't create a save, circle = confirm "stop loading"; Start skips the opening.
+300 -
+6 cross
+120 -
+6 circle
+500 -
+6 start
+300 -
+6 start
+200 -
