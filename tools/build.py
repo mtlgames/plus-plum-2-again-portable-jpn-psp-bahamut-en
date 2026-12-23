@@ -88,7 +88,7 @@ def build(out=OUT, load=script.load):
     files[engine.JIS2UCS] = engine.patch_table(disc[engine.JIS2UCS])
     files.update((p, engine.patch_font(p, disc[p])) for p in engine.FONTS)
     repack(out, files, disc)
-    print(f"built {out.relative_to(ROOT).as_posix()} ({out.stat().st_size} bytes)")
+    print(f"built {out.as_posix()} ({out.stat().st_size} bytes)")
 
 
 if __name__ == "__main__":
