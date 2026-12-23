@@ -2,21 +2,73 @@
 
     python -X utf8 tools/build.py
 
-shortcut: copies the disc unchanged, replace with the real unpack/repack in phase 3."""
-import shutil
+unpack() gives a file as the game sees it, pack() stores an edited one, repack() writes the disc. A file whose unpacked
+bytes did not change goes back exactly as it was stored, so a build with no edits is the original disc
+(tests/test_identity.py)."""
+import tempfile
+from functools import lru_cache
 from pathlib import Path
 
 import check_rom
+import iso9660
+import lsd
 
 ROOT = Path(__file__).resolve().parents[1]
 ROM = ROOT / "rom/Plus_Plum_2_Again_Portable_JPN_PSP-BAHAMUT.iso"
 OUT = ROOT / "build/plusplum2_en.iso"
+BOOT = "/PSP_GAME/SYSDIR/BOOT.BIN"  # the plain program: edit this one
+EBOOT = "/PSP_GAME/SYSDIR/EBOOT.BIN"  # the same program encrypted: the PSP runs this one
+
+
+def read_disc(iso=ROM):
+    """{path: bytes as stored}"""
+    files = {}
+    with open(iso, "rb") as f:
+        for path, lba, size, _ in iso9660.listing(f):
+            f.seek(lba * 2048)
+            files[path] = f.read(size)
+    return files
+
+
+def is_packed(path):
+    """Images and story scripts. The sounds are LSD too, but nothing edits them."""
+    return "/data/pp2/" in path and path.endswith(".LSD")
+
+
+@lru_cache(maxsize=4)  # pack() asks again for the file its caller just unpacked; decoding is the slow part
+def unpack(path, stored):
+    return lsd.decode(stored) if is_packed(path) else stored
+
+
+def pack(path, plain, stored):
+    """`stored` is the original: returned as it is when `plain` has no change (we don't match its packer's bytes)."""
+    if plain == unpack(path, stored):
+        return stored
+    return lsd.encode(plain) if is_packed(path) else plain
+
+
+def sign(plain):
+    """EBOOT.BIN from the plain program."""
+    import pyeboot
+    with tempfile.TemporaryDirectory() as tmp:
+        elf, out = Path(tmp, "plain.elf"), Path(tmp, "EBOOT.BIN")
+        elf.write_bytes(plain)
+        pyeboot.sign(str(elf), str(out), "1")
+        return out.read_bytes()
+
+
+def repack(out, files, disc):
+    """Write the disc `disc` (read_disc) to `out` with `files`, {path: stored bytes}. An edited BOOT.BIN goes in as EBOOT.BIN."""
+    files = dict(files)
+    if files.get(BOOT, disc[BOOT]) != disc[BOOT]:
+        files[EBOOT] = sign(files.pop(BOOT))
+    iso9660.patch(ROM, out, files)
 
 
 def build():
     check_rom.check()
     OUT.parent.mkdir(exist_ok=True)
-    shutil.copyfile(ROM, OUT)
+    repack(OUT, {}, read_disc())  # edited files join here from phase 5
     print(f"built {OUT.relative_to(ROOT).as_posix()} ({OUT.stat().st_size} bytes)")
 
 
