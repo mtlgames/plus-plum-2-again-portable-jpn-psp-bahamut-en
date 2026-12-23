@@ -14,6 +14,7 @@ build on. ELF addresses are written as `tools/elf.py` takes them: `0x4A500` = se
 |---|---|---|
 | `lsd.md` | LSD container and its 4 x 4 compression modes, disc layout | verified |
 | `text.md` | Where the text is, encoding, script format, renderer, limits, free space | verified; guesses marked |
+| `scenes.md` | Screens (task handlers), game struct, story script choice, warps, save data | verified |
 | `graphics.md`, `graphics.tsv` | Every image on the disc, which ones carry Japanese, how cell labels are built | verified |
 
 Prior work: none found (web search 2026-12-24: no earlier patch, no official English release or character names).

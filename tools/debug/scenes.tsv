@@ -1,0 +1,102 @@
+# scene	start	pokes	route	proof	note
+boot_save_none	boot	-	300 -	fn=17148	no save data: create one?
+boot_save_stop	boot	-	300 -;6 cross;120 -	fn=17148	stop loading?
+boot_save_loaded	boot:G+f2b=01,G+d9c=ffe0f505	-	540 -	fn=17730 G+f2b=01 G+d9c=ffe0f505	edited save (hidden character, top score 99999999) loads; "loading game data" notice
+opening	boot	-	300 -;6 cross;120 -;6 circle;700 -;!a;300 -;!b;300 -;!c;300 -;!d;300 -;!e;300 -;!f;?fn=fec0;300 -;!g;300 -;!h;?fn=10540;300 -;!i;300 -;!j;300 -	fn=10540 loads=opcg_09,opcg_08_11	whole opening, voiced lines
+title_start	-	-	60 -	fn=111f0	title, press START
+title_menu	-	-	100 -;6 start;150 -	fn=11708	title menu
+demo	cd40	-	?fn=ce38;400 -	fn=ce38 G+f20=05	attract demo battle
+select_tournament	12294	G+f20=00	?fn=13a68;200 -	fn=13a68 G+f20=00	character select, tournament
+select_survival	12294	G+f20=01	?fn=13a68;200 -	fn=13a68 G+f20=01	character select, survival
+select_practice	12294	G+f20=02	?fn=13a68;200 -	fn=13a68 G+f20=02	character select, practice
+select_unlocked	12294	G+f20=02 G+f2b=01	?fn=13a68;200 -	fn=13a68 G+f2b=01	character select with the hidden character
+story_aa00	47d1c	G+f1f=01 G+f20=00 G+f21=00 G+c54=00 G+c88=01 G+c62=00 G+c96=01	?fn=48510;300 -	fn=48510 loads=aa00	Teo meets Kanan
+story_aa01	47d1c	G+f1f=01 G+f20=00 G+f21=00 G+c54=00 G+c88=01 G+c62=00 G+c96=02	?fn=48510;300 -	fn=48510 loads=aa01	Teo meets Mana
+story_aa02	47d1c	G+f1f=01 G+f20=00 G+f21=00 G+c54=00 G+c88=01 G+c62=00 G+c96=03	?fn=48510;300 -	fn=48510 loads=aa02	Teo meets Flora
+story_aa08	47d1c	G+f1f=01 G+f20=00 G+f21=04 G+c54=00 G+c88=01 G+c62=00 G+c96=04	?fn=48510;300 -	fn=48510 loads=aa08	Teo meets Art
+story_aa07	47d1c	G+f1f=01 G+f20=00 G+f21=03 G+c54=00 G+c88=01 G+c62=00 G+c96=05	?fn=48510;300 -	fn=48510 loads=aa07	Teo meets Aria
+story_aa03	47d1c	G+f1f=01 G+f20=00 G+f21=01 G+c54=00 G+c88=01 G+c62=00 G+c96=06	?fn=48510;300 -	fn=48510 loads=aa03	Teo meets Elmo
+story_aa04	47d1c	G+f1f=01 G+f20=00 G+f21=01 G+c54=00 G+c88=01 G+c62=00 G+c96=07	?fn=48510;300 -	fn=48510 loads=aa04	Teo meets Pickle
+story_aa09	47d1c	G+f1f=01 G+f20=00 G+f21=05 G+c54=00 G+c88=01 G+c62=00 G+c96=08	?fn=48510;300 -	fn=48510 loads=aa09	Teo meets Cannon monk
+story_aa10	47d1c	G+f1f=01 G+f20=00 G+f21=06 G+c54=00 G+c88=01 G+c62=00 G+c96=09	?fn=48510;300 -	fn=48510 loads=aa10	Teo meets Mayor
+story_aa05	47d1c	G+f1f=01 G+f20=00 G+f21=02 G+c54=00 G+c88=01 G+c62=00 G+c96=0a	?fn=48510;300 -	fn=48510 loads=aa05	Teo meets Tonkotsu
+story_aa06	47d1c	G+f1f=01 G+f20=00 G+f21=02 G+c54=00 G+c88=01 G+c62=00 G+c96=0b	?fn=48510;300 -	fn=48510 loads=aa06	Teo meets February
+story_aa11	47d1c	G+f1f=01 G+f20=00 G+f21=07 G+c54=00 G+c88=01 G+c62=00 G+c96=09	?fn=48510;300 -	fn=48510 loads=aa11	Teo: ending talk
+ending_aa	45bf4	G+f1f=01 G+f20=00 G+f21=07 G+c54=00 G+c88=01 G+c62=00 G+c96=09	700 -	fn=45bf4 loads=edcg_a1	Teo: ending picture
+story_bb00	47d1c	G+f1f=01 G+f20=00 G+f21=00 G+c54=00 G+c88=01 G+c62=01 G+c96=00	?fn=48510;300 -	fn=48510 loads=bb00	Kanan meets Teo
+story_bb01	47d1c	G+f1f=01 G+f20=00 G+f21=00 G+c54=00 G+c88=01 G+c62=01 G+c96=02	?fn=48510;300 -	fn=48510 loads=bb01	Kanan meets Mana
+story_bb02	47d1c	G+f1f=01 G+f20=00 G+f21=00 G+c54=00 G+c88=01 G+c62=01 G+c96=03	?fn=48510;300 -	fn=48510 loads=bb02	Kanan meets Flora
+story_bb08	47d1c	G+f1f=01 G+f20=00 G+f21=04 G+c54=00 G+c88=01 G+c62=01 G+c96=04	?fn=48510;300 -	fn=48510 loads=bb08	Kanan meets Art
+story_bb07	47d1c	G+f1f=01 G+f20=00 G+f21=03 G+c54=00 G+c88=01 G+c62=01 G+c96=05	?fn=48510;300 -	fn=48510 loads=bb07	Kanan meets Aria
+story_bb03	47d1c	G+f1f=01 G+f20=00 G+f21=01 G+c54=00 G+c88=01 G+c62=01 G+c96=06	?fn=48510;300 -	fn=48510 loads=bb03	Kanan meets Elmo
+story_bb04	47d1c	G+f1f=01 G+f20=00 G+f21=01 G+c54=00 G+c88=01 G+c62=01 G+c96=07	?fn=48510;300 -	fn=48510 loads=bb04	Kanan meets Pickle
+story_bb09	47d1c	G+f1f=01 G+f20=00 G+f21=05 G+c54=00 G+c88=01 G+c62=01 G+c96=08	?fn=48510;300 -	fn=48510 loads=bb09	Kanan meets Cannon monk
+story_bb10	47d1c	G+f1f=01 G+f20=00 G+f21=06 G+c54=00 G+c88=01 G+c62=01 G+c96=09	?fn=48510;300 -	fn=48510 loads=bb10	Kanan meets Mayor
+story_bb05	47d1c	G+f1f=01 G+f20=00 G+f21=02 G+c54=00 G+c88=01 G+c62=01 G+c96=0a	?fn=48510;300 -	fn=48510 loads=bb05	Kanan meets Tonkotsu
+story_bb06	47d1c	G+f1f=01 G+f20=00 G+f21=02 G+c54=00 G+c88=01 G+c62=01 G+c96=0b	?fn=48510;300 -	fn=48510 loads=bb06	Kanan meets February
+story_bb11	47d1c	G+f1f=01 G+f20=00 G+f21=07 G+c54=00 G+c88=01 G+c62=01 G+c96=09	?fn=48510;300 -	fn=48510 loads=bb11	Kanan: ending talk
+ending_bb	45bf4	G+f1f=01 G+f20=00 G+f21=07 G+c54=00 G+c88=01 G+c62=01 G+c96=09	700 -	fn=45bf4 loads=edcg_b1	Kanan: ending picture
+story_cc00	47d1c	G+f1f=01 G+f20=00 G+f21=00 G+c54=00 G+c88=01 G+c62=02 G+c96=00	?fn=48510;300 -	fn=48510 loads=cc00	Mana meets Teo
+story_cc01	47d1c	G+f1f=01 G+f20=00 G+f21=00 G+c54=00 G+c88=01 G+c62=02 G+c96=01	?fn=48510;300 -	fn=48510 loads=cc01	Mana meets Kanan
+story_cc02	47d1c	G+f1f=01 G+f20=00 G+f21=00 G+c54=00 G+c88=01 G+c62=02 G+c96=03	?fn=48510;300 -	fn=48510 loads=cc02	Mana meets Flora
+story_cc08	47d1c	G+f1f=01 G+f20=00 G+f21=04 G+c54=00 G+c88=01 G+c62=02 G+c96=04	?fn=48510;300 -	fn=48510 loads=cc08	Mana meets Art
+story_cc07	47d1c	G+f1f=01 G+f20=00 G+f21=03 G+c54=00 G+c88=01 G+c62=02 G+c96=05	?fn=48510;300 -	fn=48510 loads=cc07	Mana meets Aria
+story_cc03	47d1c	G+f1f=01 G+f20=00 G+f21=01 G+c54=00 G+c88=01 G+c62=02 G+c96=06	?fn=48510;300 -	fn=48510 loads=cc03	Mana meets Elmo
+story_cc04	47d1c	G+f1f=01 G+f20=00 G+f21=01 G+c54=00 G+c88=01 G+c62=02 G+c96=07	?fn=48510;300 -	fn=48510 loads=cc04	Mana meets Pickle
+story_cc09	47d1c	G+f1f=01 G+f20=00 G+f21=05 G+c54=00 G+c88=01 G+c62=02 G+c96=08	?fn=48510;300 -	fn=48510 loads=cc09	Mana meets Cannon monk
+story_cc10	47d1c	G+f1f=01 G+f20=00 G+f21=06 G+c54=00 G+c88=01 G+c62=02 G+c96=09	?fn=48510;300 -	fn=48510 loads=cc10	Mana meets Mayor
+story_cc05	47d1c	G+f1f=01 G+f20=00 G+f21=02 G+c54=00 G+c88=01 G+c62=02 G+c96=0a	?fn=48510;300 -	fn=48510 loads=cc05	Mana meets Tonkotsu
+story_cc06	47d1c	G+f1f=01 G+f20=00 G+f21=02 G+c54=00 G+c88=01 G+c62=02 G+c96=0b	?fn=48510;300 -	fn=48510 loads=cc06	Mana meets February
+story_cc11	47d1c	G+f1f=01 G+f20=00 G+f21=07 G+c54=00 G+c88=01 G+c62=02 G+c96=09	?fn=48510;300 -	fn=48510 loads=cc11	Mana: ending talk
+ending_cc	45bf4	G+f1f=01 G+f20=00 G+f21=07 G+c54=00 G+c88=01 G+c62=02 G+c96=09	700 -	fn=45bf4 loads=edcg_c1	Mana: ending picture
+story_dd00	47d1c	G+f1f=01 G+f20=00 G+f21=00 G+c54=00 G+c88=01 G+c62=03 G+c96=00	?fn=48510;300 -	fn=48510 loads=dd00	Flora meets Teo
+story_dd01	47d1c	G+f1f=01 G+f20=00 G+f21=00 G+c54=00 G+c88=01 G+c62=03 G+c96=01	?fn=48510;300 -	fn=48510 loads=dd01	Flora meets Kanan
+story_dd02	47d1c	G+f1f=01 G+f20=00 G+f21=00 G+c54=00 G+c88=01 G+c62=03 G+c96=02	?fn=48510;300 -	fn=48510 loads=dd02	Flora meets Mana
+story_dd08	47d1c	G+f1f=01 G+f20=00 G+f21=04 G+c54=00 G+c88=01 G+c62=03 G+c96=04	?fn=48510;300 -	fn=48510 loads=dd08	Flora meets Art
+story_dd07	47d1c	G+f1f=01 G+f20=00 G+f21=03 G+c54=00 G+c88=01 G+c62=03 G+c96=05	?fn=48510;300 -	fn=48510 loads=dd07	Flora meets Aria
+story_dd03	47d1c	G+f1f=01 G+f20=00 G+f21=01 G+c54=00 G+c88=01 G+c62=03 G+c96=06	?fn=48510;300 -	fn=48510 loads=dd03	Flora meets Elmo
+story_dd04	47d1c	G+f1f=01 G+f20=00 G+f21=01 G+c54=00 G+c88=01 G+c62=03 G+c96=07	?fn=48510;300 -	fn=48510 loads=dd04	Flora meets Pickle
+story_dd09	47d1c	G+f1f=01 G+f20=00 G+f21=05 G+c54=00 G+c88=01 G+c62=03 G+c96=08	?fn=48510;300 -	fn=48510 loads=dd09	Flora meets Cannon monk
+story_dd10	47d1c	G+f1f=01 G+f20=00 G+f21=06 G+c54=00 G+c88=01 G+c62=03 G+c96=09	?fn=48510;300 -	fn=48510 loads=dd10	Flora meets Mayor
+story_dd05	47d1c	G+f1f=01 G+f20=00 G+f21=02 G+c54=00 G+c88=01 G+c62=03 G+c96=0a	?fn=48510;300 -	fn=48510 loads=dd05	Flora meets Tonkotsu
+story_dd06	47d1c	G+f1f=01 G+f20=00 G+f21=02 G+c54=00 G+c88=01 G+c62=03 G+c96=0b	?fn=48510;300 -	fn=48510 loads=dd06	Flora meets February
+story_dd11	47d1c	G+f1f=01 G+f20=00 G+f21=07 G+c54=00 G+c88=01 G+c62=03 G+c96=09	?fn=48510;300 -	fn=48510 loads=dd11	Flora: ending talk
+ending_dd	45bf4	G+f1f=01 G+f20=00 G+f21=07 G+c54=00 G+c88=01 G+c62=03 G+c96=09	700 -	fn=45bf4 loads=edcg_d1	Flora: ending picture
+credits	45f50	G+f1f=01 G+f20=00 G+f21=07 G+c54=00 G+c88=01 G+c62=00 G+c96=09	?fn=46348;300 -;!a;500 -;!b;500 -;!c;500 -;!d;500 -;!e;500 -;!f;400 -	fn=46348 loads=staff05	whole staff roll
+battle_tournament	cc98	G+f1f=00 G+f20=00 G+f21=00 G+c54=00 G+c88=01 G+c62=00 G+c96=01	?fn=cc98;700 -	fn=cc98 G+f1f=03 G+f20=00	tournament battle
+battle_survival	cc98	G+f1f=00 G+f20=01 G+f21=00 G+c54=00 G+c88=01 G+c62=00 G+c96=01	?fn=cc98;700 -	fn=cc98 G+f1f=03 G+f20=01	survival battle
+battle_practice	cc98	G+f1f=00 G+f20=02 G+f21=00 G+c54=00 G+c88=01 G+c62=00 G+c96=01	?fn=cc98;700 -	fn=cc98 G+f1f=03 G+f20=02	practice battle
+pause_tournament	cc98	G+f1f=00 G+f20=00 G+f21=00 G+c54=00 G+c88=01 G+c62=00 G+c96=01	?fn=cc98;700 -;6 start;60 -	fn=cc98 G+f24=04 G+f20=00	pause menu
+pause_survival	cc98	G+f1f=00 G+f20=01 G+f21=00 G+c54=00 G+c88=01 G+c62=00 G+c96=01	?fn=cc98;700 -;6 start;60 -	fn=cc98 G+f24=04 G+f20=01	pause menu
+pause_practice	cc98	G+f1f=00 G+f20=02 G+f21=00 G+c54=00 G+c88=01 G+c62=00 G+c96=01	?fn=cc98;700 -;6 start;60 -	fn=cc98 G+f24=04 G+f20=02	pause menu
+win_tournament	cc98	G+f1f=00 G+f20=00 G+f21=00 G+c54=00 G+c88=01 G+c62=00 G+c96=01	?fn=cc98;700 -;=G+f1e=03;@3a4b0;200 -;!a;200 -;!b;200 -	G+f20=00	round won, clear bonus
+lose_tournament	cc98	G+f1f=00 G+f20=00 G+f21=00 G+c54=00 G+c88=01 G+c62=00 G+c96=01	?fn=cc98;700 -;=G+f1e=02;@3a4b0;200 -;!a;200 -;!b;200 -	G+f20=00	round lost, continue?
+win_survival	cc98	G+f1f=00 G+f20=01 G+f21=00 G+c54=00 G+c88=01 G+c62=00 G+c96=01	?fn=cc98;700 -;=G+f1e=03;@3a4b0;200 -;!a;200 -;!b;200 -	G+f20=01	round won, clear bonus
+lose_survival	cc98	G+f1f=00 G+f20=01 G+f21=00 G+c54=00 G+c88=01 G+c62=00 G+c96=01	?fn=cc98;700 -;=G+f1e=02;@3a4b0;200 -;!a;200 -;!b;200 -	G+f20=01	round lost, continue?
+win_practice	cc98	G+f1f=00 G+f20=02 G+f21=00 G+c54=00 G+c88=01 G+c62=00 G+c96=01	?fn=cc98;700 -;=G+f1e=03;@3a4b0;200 -;!a;200 -;!b;200 -	G+f20=02	round won, clear bonus
+lose_practice	cc98	G+f1f=00 G+f20=02 G+f21=00 G+c54=00 G+c88=01 G+c62=00 G+c96=01	?fn=cc98;700 -;=G+f1e=02;@3a4b0;200 -;!a;200 -;!b;200 -	G+f20=02	round lost, continue?
+gameover	cc98	G+f1f=00 G+f20=00 G+f21=00 G+c54=00 G+c88=01 G+c62=00 G+c96=01	?fn=cc98;700 -;=G+f1e=02;@3a4b0;400 -;@3e11c;100 -;!a;100 -;!b;60 -	G+f20=00	game over
+score_tournament	1455c	G+f20=00	300 -	fn=15148 G+f20=00	high score table
+score_name_tournament	1455c	G+f20=00 G+e0c=ffff0f00 G+e10=ffff0f00 G+c5a=20	300 -;!a;6 down;60 -	G+f20=00	high score name entry
+score_survival	1455c	G+f20=01	300 -	fn=15148 G+f20=01	high score table
+score_name_survival	1455c	G+f20=01 G+e0c=ffff0f00 G+e10=ffff0f00 G+c5a=20	300 -;!a;6 down;60 -	G+f20=01	high score name entry
+options	4aca8	-	?fn=4bd74;60 -	fn=4bd74	options
+options_music	4aca8	-	?fn=4bd74;60 -;6 down;45 -;120 -	fn=4bd74	options, row 2 and its help line
+options_sound	4aca8	-	?fn=4bd74;60 -;6 down;45 -;6 down;45 -;120 -	fn=4bd74	options, row 3 and its help line
+options_story	4aca8	-	?fn=4bd74;60 -;6 down;45 -;6 down;45 -;6 down;45 -;120 -	fn=4bd74	options, row 4 and its help line
+options_save	4aca8	-	?fn=4bd74;60 -;6 down;45 -;6 down;45 -;6 down;45 -;6 down;45 -;120 -	fn=4bd74	options, row 5 and its help line
+options_buttons	4aca8	-	?fn=4bd74;60 -;6 down;45 -;6 down;45 -;6 down;45 -;6 down;45 -;6 down;45 -;120 -	fn=4bd74	options, row 6 and its help line
+options_help	4aca8	-	?fn=4bd74;60 -;6 down;45 -;6 down;45 -;6 down;45 -;6 down;45 -;6 down;45 -;6 down;45 -;120 -	fn=4bd74	options, row 7 and its help line
+options_save_open	4aca8	-	?fn=4bd74;60 -;6 down;45 -;6 down;45 -;6 down;45 -;6 down;45 -;6 circle;120 -	loads=Option00	options: save, load, auto save
+options_buttons_open	4aca8	-	?fn=4bd74;60 -;6 down;45 -;6 down;45 -;6 down;45 -;6 down;45 -;6 down;45 -;6 circle;120 -	loads=Option00	options: button setup
+howto_intro	4e948	-	?fn=4fa84;200 -	fn=4fa84	how to play, intro
+howto_1_move	4e948	-	?fn=4fa84;100 -;@4fc10;400 -	loads=operate_00	how to play, step 1
+howto_2_colour	4e948	-	?fn=4fa84;100 -;@500e8;400 -	loads=operate_00	how to play, step 2
+howto_3_clear	4e948	-	?fn=4fa84;100 -;@50b30;400 -	loads=operate_00	how to play, step 3
+howto_4_chain	4e948	-	?fn=4fa84;100 -;@512a8;400 -	loads=operate_00	how to play, step 4
+howto_5_ice	4e948	-	?fn=4fa84;100 -;@51b38;400 -	loads=operate_00	how to play, step 5
+howto_6_special	4e948	-	?fn=4fa84;100 -;@5226c;400 -	loads=operate_00	how to play, step 6
+howto_7_target	4e948	-	?fn=4fa84;100 -;@52ac8;400 -	loads=operate_00	how to play, step 7
+howto_8_platform	4e948	-	?fn=4fa84;100 -;@5349c;400 -	loads=operate_00	how to play, step 8
+wireless_search	3e5e4	G+f20=04	200 -	fn=3eed8	wireless lobby, no opponent
+wireless_settings	cc98	G+f20=04 G+f1f=00 C+b3f8=05000010	60 -;!battle;@4082c;200 -	fn=414cc loads=net_select	wireless versus settings; the code poke ends the wait for the other PSP's data

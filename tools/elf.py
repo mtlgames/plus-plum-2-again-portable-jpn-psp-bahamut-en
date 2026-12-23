@@ -32,11 +32,14 @@ class Elf:
                     self.relocs.append((info & 0xFF, info >> 8 & 0xFF, off, info >> 16 & 0xFF))
         self.targets = {}  # (segment, offset) of a word or LO16 -> (target segment, address)
         self.refs = defaultdict(list)  # (segment, address) -> [(type, segment, offset)]
+        self.hi = {}  # code offset of a LO16 -> offset of the lui it pairs with
         for typ, oseg, off, tseg in self.relocs:
             word = self.word(oseg, off)
             if typ == R_HI16:
-                hi = word & 0xFFFF  # every LO16 up to the next HI16 pairs with this one
+                hi, hi_at = word & 0xFFFF, off  # every LO16 up to the next HI16 pairs with this one
             elif typ == R_LO16:
+                if oseg == 0:
+                    self.hi[off] = hi_at
                 lo = (word & 0xFFFF) - (word & 0x8000) * 2
                 self._add(typ, oseg, off, tseg, (hi << 16) + lo & 0xFFFFFFFF)
             elif typ == R_32:

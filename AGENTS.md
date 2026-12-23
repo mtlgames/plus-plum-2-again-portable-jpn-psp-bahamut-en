@@ -7,6 +7,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Build:    `python -X utf8 tools/build.py`  -> build/plusplum2_en.iso (checks the dump against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 tools/run_skill.py emu.py build/plusplum2_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke` (`run_skill.py` runs any skill script from any shell)
+- Scenes:   `python -X utf8 tools/debug/warp.py regen 'story_aa*'` (any scene of `tools/debug/scenes.tsv` from a cold boot -> `work/states/`; no names = all; never ask the user for saves); `... warp.py view aa03 81728` shows any string in its own box -> `work/qa/view/`
 - Release:  `python -X utf8 tools/release.py --version X.Y` (from phase 9: patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 
