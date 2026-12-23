@@ -45,7 +45,7 @@ def page(n):
             d.rectangle((40, RULE[n], 439, RULE[n] + 1), fill=(255, 255, 255, 255))
         if n == 0:
             d.rectangle((149, 117, 331, 139), fill=im.getpixel((240, 116)))
-            line(im, "Plus Plum 2 again", (149, 117, 331, 140), 18, "3e5198", BOLD)
+            line(im, "Plus Plum 2 Again", (149, 117, 331, 140), 18, "3e5198", BOLD)
         for y, text in PAGES[n]:
             mark, text = (text[0], text[2:-2]) if text[0] in "-=" else ("", text)
             row(im, text, (40, 440), y)

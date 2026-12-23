@@ -29,8 +29,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
     runs every test, the text lint and the width gate in parallel, about 30 s. `tests/test_build.py` builds the disc and
     proves: only the meant files and program bytes change (`romdiff.py`), all 494 texts read back from it, and no string
     the program points at is Japanese. It can't see pictures (`tests/test_gfx.py` does that) or how a text looks in its box.
+    Its allowed ranges come from the build's own patch lists, so a wrong address added to those lists passes; only the
+    original-bytes check in `engine.patch_program` guards that. Before the release, write the menu ranges as constants.
+  - Push `main` at every phase end (D9). Phases 0-7 were first pushed after the phase 7 review; the harness may add commits on
+    the remote (cover art), so `git fetch` and rebase first, never force.
 - **Next (phase 8):** first boot the phase 7 build with `--smoke`: it has not been booted yet, other projects held all 8 emulator
-  slots ("waiting for a free emulator slot"; leave `EMU_SLOTS` alone). Since the last booted disc only texts changed. Then tour the scenes with `warp.py` on the English disc, contact sheets, `qa_gate.py` verdicts through
+  slots ("waiting for a free emulator slot"; leave `EMU_SLOTS` alone). Since the last booted disc only texts and the staff roll's title plate changed. Then tour the scenes with `warp.py` on the English disc, contact sheets, `qa_gate.py` verdicts through
   `vqa.py`, `inkbox.py`, stress saves, `textcover.py`. After any text change: `batches.py chapters`, review the changed
   chapters (`tools/review.py`), then `qa_gate.py init` and `verdict` again. Rules for text changes:
   - Write `,` `"` `'` `...` as normal ASCII; a line break is backslash and n; the build centres warnings, so no padding.
