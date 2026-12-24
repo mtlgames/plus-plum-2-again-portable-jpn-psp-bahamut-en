@@ -14,3 +14,4 @@
 - [x] `voice_aa090` - そこで開かれる大争奪戦: "a great contest for it is held there" - "who gets it" suggests permanent ownership, but the next line says the winner only has use of it for a month. - suggested EN: `And so, a great contest\nis being held over it!`
 - [x] `bb11:02` (Important) - the stretched やったぁ read as a karate shout; now "I diiiiid iiiiit~~~!!".
 - [x] `aa03:01`, `aa05:03`, `aa08:01`, `aa08:03`, `aa09:07`, `bb05:04`, `bb07:07`, `voice_dd090` - calques and flat voice found when the edited chapters were reviewed again; all changed.
+- [x] Phase 8 re-review of the edited chapters: `dd03:01`, `dd04:01` "It" had nothing to refer to, now "My wish"; `dd05:08`, `dd07:08`, `dd08:06` left as they are (wording taste, no error, chapter approved).
