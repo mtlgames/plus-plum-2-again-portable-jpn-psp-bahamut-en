@@ -16,4 +16,5 @@ D1-D9 are the owner's standing answers, given in the run prompt (D4: skill defau
 | D6 | 2026-12-24 | Specs and plans | need approval, pre-approved | Pre-approved: go through every checkpoint without asking. |
 | D7 | 2026-12-24 | Existing saves or savestates | - | None: build the debug tool. |
 | D8 | 2026-12-24 | Review agent | agent:model:effort | `claude:claude-opus-5-6:high` through `review_agent.py`. |
-| D9 | 2026-12-24 | Publishing | - | Commit and push to main at each phase end. Never `gh release create`, never change repo visibility; the run ends at a built, verified release zip. |
+| D9 | 2026-12-24 | Publishing | - | Commit and push to main at each phase end. Never `gh release create`, never change repo visibility; the run ends at a built, verified release zip. Lifted for v1.0 by D10. |
+| D10 | 2026-12-25 | Publish v1.0 | - | Yes, after the user's own play session found no problems: repo public, GitHub release v1.0, then clean up. Later releases need a new go-ahead. |

@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release: done, v1.0 zip built and verified, not published (phases 0-9 done). Last build: SHA-1 `7740171a...`
+- **Phase:** 9. Release: done, v1.0 published 2026-12-25 (phases 0-9 done). Last build: SHA-1 `7740171a...`
   (2026-12-24). All 230 sheets passed; after the full tour only changed talks, boxes and the title menu were shot again.
 - **Done:**
   - Phase 0: repo wired (build, check, smoke, hooks), emulator self-check passes on the original disc.
@@ -44,7 +44,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
     played.
     The big one: on a real PSP the English letters would have been drawn far apart. PPSSPP hides that until its memory stick
     holds the system fonts, so every tool here now starts with them (`warp.seed_fonts`): never test without.
-- **Next:** the user publishes (`gh release create`, only on their word), and tries a real PSP or PS Vita if they have one.
+  - Human QA, 2026-12-24: the user played v1.0 in the PPSSPP window, reported no problems and asked to publish. How far they
+    played was not recorded. `humanqa.py` has no PSP support: seed `tools/ppsspp/memstick` with `warp.seed_fonts`, open the
+    ISO in the GUI, and take reports in chat. Their save: `work/saves/humanqa/`.
+- **Next:** player reports (GitHub issues), and a real PSP or PS Vita if the user has one. `tools/clean.py` removed the build,
+  the emulators and most of `work/`: run `build.py` and `fetch_emu.py` before new work.
 - **QA loop** (after any change to the disc): `build.py`, smoke, `check.py`; `tour.py shoot` (scenes, `view` names and `captions`
   may run side by side, they use separate folders; battle scenes time out on a loaded machine, so shoot the `FAIL` names once
   more at the end); `tour.py sheets`; `tools/centred.py`; then with `run_skill.py`: `qa_gate.py init work/qa/manifest.tsv
@@ -63,10 +67,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   if a smoke run times out, run the original disc beside it before looking for a bug.
 - **Open bugs:** none.
 - **Waiting on the user:** (not blocking)
-  - Publish v1.0 when you want it out: nothing is published yet.
   - Real PSP or PS Vita: never tested. If you have one, boot the patched ISO and look at the first talk's text.
-  - Press a key in the `tools/ppsspp/` window once: the GUI keyboard check was not run, it needs a person. Headless input is
-    proven.
   - The Japanese of the 13 opening captions was transcribed by a speech model. If you know Japanese, listen once and compare
     with `script/captions.json`.
   - Staff roll: only Tatsuya Ohashi and Satoshi Kuramochi were found in Latin letters in a source (MobyGames; the first as
