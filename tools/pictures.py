@@ -61,8 +61,8 @@ def option_bg(im):
     paper_heading("Options", (154, 0, 322, 48), (170, 3, 312, 47))(im)
     for y in (80, 104):  # small and large at the ends of the volume bars
         for x, plus in ((202, False), (412, True)):
-            clear(im, (x + 4, y + 4, x + 14, y + 14), (253, 246, 226, 255))
-            d = ImageDraw.Draw(im)
+            d = ImageDraw.Draw(im)  # frame too: the kanji touch it, so clearing only the inside leaves bits of them
+            d.rectangle((x, y, x + 17, y + 17), fill=(253, 246, 226, 255), outline=(211, 84, 17, 255))
             d.rectangle((x + 4, y + 8, x + 13, y + 9), fill=(211, 84, 17, 255))
             if plus:
                 d.rectangle((x + 8, y + 4, x + 9, y + 13), fill=(211, 84, 17, 255))
