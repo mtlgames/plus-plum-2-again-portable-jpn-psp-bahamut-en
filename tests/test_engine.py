@@ -40,7 +40,7 @@ def test_patches_apply_once(disc):
     changed = [i for i in range(0, len(plain), 4) if plain[i:i + 4] != new[i:i + 4]]
     assert len(new) == len(plain)
     prog = elf.Elf(plain)
-    lines = {prog.file(0, a) for a in [0x8104, 0x811C, 0x8120, 0x8124, 0x812C, 0x8130, 0x8144,
+    lines = {prog.file(0, a) for a in [0x8104, 0x811C, 0x8120, 0x8124, 0x812C, 0x8130, 0x8144, 0x441DC, 0x441F4,
                                        *engine.SET_X, *engine.SET_SQUEEZE] if a != 0xD944}  # 112 already
     menus = {prog.file(0, a + 4 * i) for a, old, _ in engine.cells.code_changes(lambda a: prog.word(0, a)) for i in range(len(old.split()))}
     menus |= {(prog.file(seg, at) + i) // 4 * 4 for seg, at, values in engine.cells.tables() for i in range(len(values))}

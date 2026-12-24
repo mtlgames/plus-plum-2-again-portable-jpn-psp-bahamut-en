@@ -31,6 +31,9 @@ CODE = [
     # At the NUL SetText looks at the byte after it and goes on with a new line if that is not 0: a text that fills its
     # slot to the last byte would run on into the next one. Leave instead (the jump at 0x81D0 enters one word later).
     (0x8144, "8e27000c", ".word 0x1000000a"),  # b 0x8170
+    # x of the circle and the cross in a warning's yes/no row: "= No" is shorter than its Japanese (words: pictures.yes_no)
+    (0x441DC, "240500a0", "addiu $a1, $zero, 168"),
+    (0x441F4, "240500f6", "addiu $a1, $zero, 255"),
 ]
 
 # Warning boxes: each call site has its own x, picked for its Japanese line, and pulls long lines together by up to 2 px a

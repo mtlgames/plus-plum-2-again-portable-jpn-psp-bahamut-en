@@ -242,7 +242,7 @@ def net_select(im):
 
 @picture("warning01", "warning02")
 def yes_no(im):
-    for x0, x1, at, text in ((40, 82, 56, "Yes"), (124, 178, 146, "No")):  # at: No further right, or the row looks off centre
+    for x0, x1, at, text in ((40, 92, 64, "Yes"), (124, 178, 151, "No")):  # drawn at x = 144, beside icons engine.py moves
         im.paste(im.crop((x0, 70, x1, 82)), (x0, 84))
         line(im, "=", (at - 14, 84, at, 96), 13, "926034", BOLD, "l")
         line(im, text, (at, 84, x1, 96), 13, "926034", BOLD, "l")

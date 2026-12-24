@@ -67,6 +67,8 @@ A story line with four lines gets the 4-line twin of its bubble by itself.
   kana only; past 256 px the texture repeats. The build stores the line's real width / 17 as the count (`engine.CODE`).
 - **Warning boxes:** each call site has its own x and letter squeeze, made for its Japanese line. The build gives all of them
   one x and no squeeze, and `script.centre` pads each line to the middle, so the English in `script/` has no padding.
+  The yes/no row: circle at x `0x441DC`, cross at `0x441F4`, the words are pictures (`warning01`, `warning02`) drawn at 144.
+  "= No" is shorter than its Japanese, so the build moves both icons. `tools/centred.py` measures lines and row in the tour's shots.
 - Box sizes in pixels: `docs/boxes.tsv`, checked by `tools/lint.py`.
 
 ## Captions: voices without text

@@ -81,7 +81,8 @@ def blank_tile(sheet, boxes):
         for x in range(out.width):
             seen = Counter(t.getpixel((x, y)) for t in tiles)
             paper = Counter({c: n for c, n in seen.items() if c[2] < 90 or c[3] < 128})
-            out.putpixel((x, y), (paper or seen).most_common(1)[0][0])
+            # ink on every tile: the least inky, or a speck of the glyph stays in the plate's edge
+            out.putpixel((x, y), paper.most_common(1)[0][0] if paper else min(seen, key=lambda c: c[2]))
     return out
 
 

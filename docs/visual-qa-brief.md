@@ -37,6 +37,7 @@ Not bugs, `ok`:
 - the menu label "Tournament Mode" and the wireless "Small / Normal / Large" in smaller letters: they have few tiles;
 - the button setup's "Special Move / Color Change" in small letters on two lines: three tiles each;
 - the high-score table's "Rank" column: 1-5 and "Last" share their left edge (the original has a second character there);
+- the options screen's orange plate "Press START to return" missing in one column: it blinks (it shows in `options`);
 - a `%d` in a warning, and that line a little left of the middle: the game fills in a number of up to 4 digits;
 - the sign "SEATS" in Flora's ending behind the cup and the yellow cursor: just as hidden in the original;
 - a dark pixel at x = 286, y = 48 of a frame (upper bubble, first line): a hole in the original's bubble picture;

@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: next (phases 0-7 done). Last build: all text and all graphics in English (2026-12-24).
+- **Phase:** 9. Release: next (phases 0-8 done). Last build: toured and passed in full (2026-12-24, SHA-1 `1c81e5f6...`).
 - **Done:**
   - Phase 0: repo wired (build, check, smoke, hooks), emulator self-check passes on the original disc.
   - Phase 1: file format, text, renderer and all 452 images documented in `docs/re/` (start at its README). Small game: 413
@@ -33,15 +33,24 @@ Updated at the end of every session. Keep it to what the next session needs; his
     original-bytes check in `engine.patch_program` guards that. Before the release, write the menu ranges as constants.
   - Push `main` at every phase end (D9). Phases 0-7 were first pushed after the phase 7 review; the harness may add commits on
     the remote (cover art), so `git fetch` and rebase first, never force.
-- **Next (phase 8):** first boot the phase 7 build with `--smoke`: it has not been booted yet, other projects held all 8 emulator
-  slots ("waiting for a free emulator slot"; leave `EMU_SLOTS` alone). Since the last booted disc only texts and the staff roll's title plate changed. Then tour the scenes with `warp.py` on the English disc, contact sheets, `qa_gate.py` verdicts through
-  `vqa.py`, `inkbox.py`, stress saves, `textcover.py`. After any text change: `batches.py chapters`, review the changed
-  chapters (`tools/review.py`), then `qa_gate.py init` and `verdict` again. Rules for text changes:
+  - Phase 8: `tools/tour.py` shoots every scene, message and system string beside the original (230 sheets, stress saves with
+    the widest names and scores included); independent reviewers passed all of them on the last build. 490 of 494 texts were
+    seen on screen; the other 4 only show in the PSP's own menus and save dialog (`docs/text_unshown.tsv`). Found and fixed on
+    the way: a missing `~` glyph, broken - and + tiles, the off-centre yes/no row, the NOTICE banner and wording.
+- **Next (phase 9):** `tools/release.py` from the skill's `assets/release.py`; menu ranges as constants in `tests/test_build.py`
+  (see phase 7); agent playtests of every chapter with the reports in `docs/bugs.md`; README and `docs/screenshots/`.
+- **QA loop** (after any change to the disc): `build.py`, smoke, `check.py`; `tour.py shoot` (scenes, `view` names and `captions`
+  may run side by side, they use separate folders; battle scenes time out on a loaded machine, so shoot the `FAIL` names once
+  more at the end); `tour.py sheets`; `tools/centred.py`; then with `run_skill.py`: `qa_gate.py init work/qa/manifest.tsv
+  work/qa/tour --glob "*.png" --build build/plusplum2_en.iso`, `todo --out-dir work/qa/chunks`, `vqa.py`, `check`;
+  `textcover.py work/qa/cover build/strings.tsv --waive docs/text_unshown.tsv`. About 20 min; only changed sheets need review.
+  After a text change also: `batches.py chapters`, review the changed chapters (`tools/review.py`), then `qa_gate.py init` and
+  `verdict` on `work/qa/story`. Rules for text changes:
   - Write `,` `"` `'` `...` as normal ASCII; a line break is backslash and n; the build centres warnings, so no padding.
   - Story: 254 px a line (about 36 letters), 4 lines at most, the last line (3rd or 4th) 234 px. `python tools/lint.py` checks.
   - Warnings: 254 px, 2 lines (3-4 only where the Japanese has them). Captions: 2 lines, read in 2.0-6.6 s.
   - Moved program strings share 3,288 bytes plus their old slots; the build stops if that runs out.
-- **For phase 8:** the graphics were looked at by the agent that drew them, not yet by an independent reviewer. `warp.py view` on a story script can shoot a message still being typed when the game misses the first press
+- **Cut-off lines:** `warp.py view` on a story script can shoot a message still being typed when the game misses the first press
   (seen once, `aa06` message 6; the original disc misses presses too). Shoot again before calling such a line cut off.
 - **Smoke test on a busy machine:** takes 11 s on a quiet one, but timed out (exit 124) three times on patched discs while another
   project ran emulators; the original disc took 60 s then. All discs passed right after. Load is the likely cause, not proven:

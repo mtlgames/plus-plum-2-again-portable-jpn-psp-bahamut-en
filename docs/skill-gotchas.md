@@ -13,3 +13,5 @@ One line each: reference file it belongs in, then the fact.
 - `emulator-qa.md` (string viewer): a one-word message is whole before the viewer's "finish typing" press, so the press skips it: shoot before the press, and compare the number of shots with the number of messages.
 - `graphics.md` (Survey): check the survey against the scenes' file-load logs: a picture no scene loads is unused or a missing scene (here a second high-score screen with its own copy of the cell constants).
 - `translation.md` (review): `qa_gate.py verdict` files "None worth a change." under Minor as an open polish item; only a bare "None" is skipped.
+- `emulator-qa.md` (tour, PSP): 8 PPSSPP instances at once made battle scenes hit the 30 s WebSocket timeout (10 of 68), and all passed on a re-run with 2-3. Retry the failed names after the others finish; two runs must not share an output folder.
+- `emulator-qa.md` (`qa_gate.py init`): with sheets not named `*sheet*`, `init` needs `--glob "*.png"`; without it the manifest comes out empty and `todo` says 0 of 0.
