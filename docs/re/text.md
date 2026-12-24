@@ -53,6 +53,9 @@ A story line with four lines gets the 4-line twin of its bubble by itself.
 - sceFont glyphs from a PGF, drawn into a 4-bit texture per text object, **proportional** (each glyph's own advance).
   `096.PGF` (story, help, lobby) and `07.PGF` (warning boxes, `0x43DA0`). Their own ASCII letters are all 8.5 px wide with no
   real descenders, so the build puts proportional ones in (`tools/pgf.py`, `docs/fonts.md`), about 7 px a letter.
+  A glyph's y offset and advance must be indexes into the file's tables (flags 0x31), as in the original glyphs: the game's
+  own `libfont.prx` reads a wrong advance from the record itself. PPSSPP runs that library, as a PSP does, only when the
+  memory stick holds the system fonts (`PSP/NAND/flash0/font`); without them its stand-in reads both forms.
 - No word wrap: lines break only at `\n`. Text past the texture edge is cut.
 - Text object: +0x0C line height, +0x11C extra x advance, +0x11E extra line height, +0x120 / +0x122 texture width and
   height, +0x125 character count per line (10 lines).

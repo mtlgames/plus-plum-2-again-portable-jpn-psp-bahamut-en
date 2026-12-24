@@ -104,7 +104,10 @@ def insert(path, plain, entries):
     english = {e["id"]: e["en"] for e in entries if e["en"]}
     prog = elf.Elf(plain) if path == BOOT else None
     spare = [list(run) for run in engine.SPARE]
-    for entry, at, size, room, encoding in reversed(texts(path, plain)):  # backwards: offsets before a change stay true
+    todo = list(reversed(texts(path, plain)))  # backwards: offsets before a change stay true
+    if path == BOOT:  # nothing shifts there: longest first, while the spare room still has long runs
+        todo.sort(key=lambda t: -len(english.get(t[0]["id"], "")))
+    for entry, at, size, room, encoding in todo:
         en = english.pop(entry["id"], None)
         if en is None:
             continue

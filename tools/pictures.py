@@ -172,7 +172,7 @@ def moves(*texts):
 
 picture("charaselect01")(moves(
     "Drops a row of Weights\non the opponent's field", "Adds a row of Color Stones\nto the bottom of their field",
-    "Turns their most common\nColor Stone to its pair color", "Drops Color Stones on their\nfield in the shape of a cross"))
+    "Turns their most common\nColor Stone to its other color", "Drops Color Stones on their\nfield in the shape of a cross"))
 picture("charaselect02")(moves(
     "Turns their least common\nColor Stone into Weights", "Clears the most common\nColor Stone from your field",
     "Makes your target lighter", "Swaps your target with\nyour opponent's", "Drops your top row onto\nyour opponent's field",

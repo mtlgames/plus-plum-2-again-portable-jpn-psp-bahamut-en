@@ -154,8 +154,11 @@ class Table(Sheet):
     def layout(self):
         across = self.across or self.columns
         free = [(i % across, i // across) for i in range(across * self.dim)]
-        free.remove(self.empty)
+        if self.empty:
+            free.remove(self.empty)
         for text, _, n, _ in self.labels:
+            if len(free) < n:
+                raise ValueError(f"no cells left for {text}")
             yield text, free[:n]
             del free[:n]
 
@@ -170,10 +173,12 @@ class Table(Sheet):
 
 class Title(Table):
     """title_btn: START line in rows 8-9, the copyright line below it stays."""
-    dim, empty = 4, (6, 3)
+    dim = 4  # no empty cell: the labels fill all 28
     START = "Press the START button to begin"
-    labels = [("Tournament Mode", 5, 5, 0), ("Survival Battle", 7, 7, 0), ("Versus Mode", 5, 5, 0), ("Free Practice", 6, 6, 0),
-              ("Options", 5, 4, 0)]
+    # "Tournament Mode" elsewhere: in these five cells its letters came out visibly smaller than the other labels'
+    labels = [("Tournament", 5, 5, 0), ("Survival Battle", 7, 7, 0), ("Versus Mode", 5, 5, 0), ("Free Practice", 6, 6, 0),
+              ("Options", 5, 5, 0)]
+    looks = {"Options": dict(parts=(" O", "pt", "io", "ns", " "))}  # one letter in a cell leaves a hole after it
     # (label, dimmed, its u table, its v table); the first label's v table is a run of zeros
     WHERE = [(0, 0, 0xBC, None), (0, 1, 0xC4, 0xCC), (1, 0, 0xD4, 0xDC), (1, 1, 0xE4, 0xEC), (2, 0, 0xF4, 0xFC), (2, 1, 0x104, 0x10C),
              (2, 1, 0x114, 0x11C), (3, 0, 0x124, 0x12C), (3, 1, 0x134, 0x13C), (4, 0, 0x144, 0x14C), (4, 1, 0x154, 0x15C)]

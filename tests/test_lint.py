@@ -31,6 +31,13 @@ def test_width():
     assert found("story", "\\n".join([line] * 3 + ["end"])) == 0  # .. and of the fourth if there is one
 
 
+def test_narrow_paper():
+    quit_game = {"id": "84dfc", "box": "warning", "jp": "", "en": "You will return to the title screen."}
+    assert len(lint.problems([quit_game], LIMITS)) == 1  # it ran from edge to edge in the pause menu
+    assert lint.problems([{**quit_game, "id": "816bc"}], LIMITS) == []
+    assert lint.NARROW <= {e["id"] for e in lint.entries() if e["box"] == "warning"}
+
+
 def test_lines_and_letters():
     assert found("warning", "a\\nb\\nc") == 1
     assert found("warning", "a\\nb\\nc", jp="あ\\nい\\nう") == 0

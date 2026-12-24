@@ -20,6 +20,11 @@ import sfo  # noqa: E402
 pytestmark = pytest.mark.skipif(not build.ROM.is_file(), reason="no dump in rom/")
 WIDE = re.compile("[ぁ-んァ-ヶ一-龠々ａ-ｚＡ-Ｚ０-９ｱ-ﾝ]")  # kanji too: a menu word may have no kana
 
+# (segment, start, end) of the menu code and cell tables cells.py may write to. Written out, so a wrong address there fails.
+MENUS = [(0, 0xCAAC, 0xCC4C), (0, 0x14834, 0x14840), (0, 0x15578, 0x15658), (0, 0x15D64, 0x15D74), (0, 0x40E7C, 0x413F0),
+         (0, 0x4BB54, 0x4C350), (0, 0x82740, 0x8275A), (0, 0x84F4C, 0x84FB9), (0, 0x86738, 0x86740), (1, 0xBC, 0x161),
+         (1, 0x17A4, 0x1897)]
+
 
 @pytest.fixture(scope="module")
 def iso(tmp_path_factory):
@@ -86,14 +91,14 @@ def test_program_writes(old, program):
     def allow(seg, address, size):
         at = prog.file(seg, address)
         allowed.update(range(at, at + size))
-    for at, code, _ in engine.CODE + engine.cells.code_changes(lambda a: prog.word(0, a)):
+    for at, code, _ in engine.CODE:
         allow(0, at, 4 * len(code.split()))
     for at in [*engine.SET_X, *engine.SET_SQUEEZE]:
         allow(0, at, 2)
     for at in captions.CALLS:
         allow(0, at, 4)
-    for seg, at, values in engine.cells.tables():
-        allow(seg, at, len(values))
+    for seg, start, end in MENUS:
+        allow(seg, start, end - start)
     for start, end in [*engine.SPARE, engine.CAPTION_ROOM]:
         allow(0, start, end - start)
     for entry, _, _, room, _ in script.texts(build.BOOT, plain):

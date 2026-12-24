@@ -15,7 +15,7 @@
   "bubble": 0,
   "voice": "voice_hh004",
   "jp": "ぶーーっ！ハズレ！！\\nどこをどう見たら精霊なんぞに\\n見えるんやぁーーっ！",
-  "en": "Bzzzt! Wwong!!\\nHow do I wook wike a spiwit to you!?"
+  "en": "Bzzzt! Wong!!\\nHow do I wook wike a spiwit to you!?"
  },
  {
   "id": "bb04:03",
@@ -33,7 +33,7 @@
   "bubble": 0,
   "voice": "voice_hh005",
   "jp": "うん、そぉだねぇ～。\\nじゃあ当ててみるんでちゅな～",
-  "en": "Hmm, wet's see~.\\nWhy don't you twy an' guess~?"
+  "en": "Hmm, wet's see~\\nWhy don't you twy an' guess~?"
  },
  {
   "id": "bb04:05",
@@ -42,7 +42,7 @@
   "bubble": 0,
   "voice": "voice_bb022",
   "jp": "いいけど……ノーヒントはきつい\\nかなぁ～……なんて",
-  "en": "Sure, but...... it's kinda hard\\nwithout a hint~...... you know?"
+  "en": "Sure, but...... it's kinda hard\\nwithout a hint...... you know~?"
  },
  {
   "id": "bb04:06",
@@ -69,6 +69,6 @@
   "bubble": 0,
   "voice": "voice_hh007",
   "jp": "あれ～…ぴんぽ～～ん。\\nちぇいかいちぇいかいぃぃ～～。\\nちゅま～んないの～",
-  "en": "Huh~? Ding-dooong~!\\nCowwect, cowwect~.\\nYou're no fun~."
+  "en": "Huh~? Ding-dooong~!\\nCowwect, cowwect~\\nDat's no fun~"
  }
 ]

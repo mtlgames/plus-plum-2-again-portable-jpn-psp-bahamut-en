@@ -35,6 +35,8 @@ import psp
 
 SCENES = Path(__file__).with_name("scenes.tsv")
 ROM = ROOT / "build/plusplum2_en.iso"
+FONTS, NAND = ROOT / "work/flash0", "PSP/NAND/flash0"  # a memory stick with the system fonts, and where they are on it
+FONTS_LOCK = threading.Lock()
 COLS = ["scene", "start", "pokes", "route", "proof", "note"]
 
 CODE = 0x08804000  # load base; ELF code addresses count from here
@@ -77,12 +79,26 @@ def addr(s):
     return G + int(s[2:], 16) if s.startswith("G+") else int(s, 16)
 
 
+def seed_fonts(memstick):
+    """Give MEMSTICK the PSP's system fonts. With them the game runs its own libfont.prx, as on a PSP; without them the
+    emulator uses a stand-in that forgave a font no PSP could read. The first boot of any disc installs them."""
+    with FONTS_LOCK:
+        if not (FONTS / NAND / "font").is_dir():
+            run = psp.Run(psp.find_emu(None), str(ROM), str(FONTS / "_run"), memstick=str(FONTS))
+            try:
+                run.run_to(200)
+            finally:
+                run.close()
+    shutil.copytree(FONTS / NAND, memstick / NAND, dirs_exist_ok=True)
+
+
 class Game(psp.Run):
     """The game from power-on, with its file loads logged; `f` is the current frame."""
 
     def __init__(self, rom, work, sav=None):
         work = Path(work)
         shutil.rmtree(work / "memstick", ignore_errors=True)
+        seed_fonts(work / "memstick")
         if sav:
             psp.seed_saves(str(work / "memstick"), str(sav))
         self.f, self.shots, self.log_from = 0, [], 0
@@ -332,12 +348,14 @@ BOXES = [
     (0x86580, 0x866B0, "options", 0, (0x4E144, 0x4E434)),  # help line, scrolls
     (0x868A0, 0x87600, "howto_intro", 600, (0x4FA20,)),  # how-to-play bubble, types ~6 frames a character
 ]
+BOX_TYPE = 0xDF04  # addiu v0, 6 of the "create save data?" box: 6 = yes/no on the wide paper, 3 = the same on the narrow one
 INTRO_NEXT = 0x4FAF0  # branch the how-to-play intro takes to step 1 once its bubble has been up a while
 
 
 def view_string(sid, out):
     """Item that shows the system string the original has at SID; follows a build that moved it (its code must stay)."""
     import elf
+    import lint
     address, orig = int(sid, 16), elf.load()
     box = next((b for b in BOXES if b[0] <= address < b[1]), None)
     sites = [o for typ, seg, o in orig.refs[0, address] if typ == elf.R_LO16 and seg == 0]
@@ -352,6 +370,8 @@ def view_string(sid, out):
             lui = CODE + orig.hi[at]
             g.write(lui, struct.pack("<I", g.word(lui) & 0xFFFF0000 | (text + 0x8000) >> 16 & 0xFFFF))
             g.write(CODE + at, struct.pack("<I", g.word(CODE + at) & 0xFFFF0000 | text & 0xFFFF))
+        if sid in lint.NARROW:
+            g.write(CODE + BOX_TYPE, b"\3")
         if box[2] == "howto_intro":
             g.write(CODE + INTRO_NEXT, bytes(4))
         if row["start"] != "boot":

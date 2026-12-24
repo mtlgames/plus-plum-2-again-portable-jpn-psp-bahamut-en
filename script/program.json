@@ -27,7 +27,7 @@
   "id": "8161c",
   "box": "warning",
   "jp": "セーブデータが壊れています\\n　ロードを中止しますか？",
-  "en": "The save data is corrupted.\\nCancel loading?"
+  "en": "The save data is corrupted.\\nSkip loading?"
  },
  {
   "id": "81654",
@@ -39,7 +39,7 @@
   "id": "81670",
   "box": "warning",
   "jp": "　　セーブデータが見つかりませんでした\\n　　　　　ロードを中止しますか？",
-  "en": "No save data was found.\\nCancel loading?"
+  "en": "No save data was found.\\nSkip loading?"
  },
  {
   "id": "816bc",
@@ -51,31 +51,31 @@
   "id": "8170c",
   "box": "warning",
   "jp": "　ロードを中止しますか？",
-  "en": "Cancel loading?"
+  "en": "Continue without loading?"
  },
  {
   "id": "81728",
   "box": "warning",
   "jp": "メモリースティック¶が見つかりませんでした\\n　　　　　ロードを中止しますか？",
-  "en": "No Memory Stick¶ was found.\\nCancel loading?"
+  "en": "No Memory Stick¶ was found.\\nSkip loading?"
  },
  {
   "id": "81778",
   "box": "warning",
   "jp": "ロード中にメモリースティック¶が抜かれました\\n　　　　　 ロードを中止しますか？",
-  "en": "The Memory Stick¶ was removed\\nwhile loading. Cancel loading?"
+  "en": "The Memory Stick¶ was removed\\nwhile loading. Skip loading?"
  },
  {
   "id": "817cc",
   "box": "warning",
   "jp": "セーブデータのロードに失敗しました\\n　　　ロードを中止しますか？",
-  "en": "Failed to load the save data.\\nCancel loading?"
+  "en": "Failed to load the save data.\\nSkip loading?"
  },
  {
   "id": "81810",
   "box": "warning",
   "jp": "　ロードが中断されました\\n　ロードを中止しますか？",
-  "en": "Loading was interrupted.\\nCancel loading?"
+  "en": "Loading was interrupted.\\nSkip loading?"
  },
  {
   "id": "81870",
@@ -135,19 +135,19 @@
   "id": "84dfc",
   "box": "warning",
   "jp": "　　タイトル画面に戻ります\\n　　　 よろしいですか？",
-  "en": "You will return to the title screen.\\nIs that OK?"
+  "en": "You will return to\\nthe title screen. Is that OK?"
  },
  {
   "id": "84e34",
   "box": "warning",
   "jp": "キャラクター選択画面に戻ります\\n　　　 よろしいですか？",
-  "en": "You will return to the character\\nselect screen. Is that OK?"
+  "en": "You will return to\\ncharacter select. Is that OK?"
  },
  {
   "id": "84e70",
   "box": "warning",
   "jp": "マッチング画面に戻ります\\n　　よろしいですか？",
-  "en": "You will return to the matching screen.\\nIs that OK?"
+  "en": "You will return to\\nthe lobby. Is that OK?"
  },
  {
   "id": "84ea4",
@@ -165,7 +165,7 @@
   "id": "84f20",
   "box": "warning",
   "jp": "対戦相手との通信が切断されました",
-  "en": "The connection to your opponent was lost."
+  "en": "The connection to your\\nopponent was lost."
  },
  {
   "id": "851a4",
@@ -189,7 +189,7 @@
   "id": "85218",
   "box": "warning",
   "jp": "相手からの応答を待っています\\n　　　　　　キャンセル  ",
-  "en": "Waiting for your opponent to respond.\\nCancel"
+  "en": "Waiting for a response.\\nCancel"
  },
  {
   "id": "85250",
@@ -201,7 +201,7 @@
   "id": "8526c",
   "box": "warning",
   "jp": "対戦を申し込まれました 対戦を開始しますか ",
-  "en": "You have been challenged to a match.\\nStart the match?"
+  "en": "You have been challenged.\\nStart the match?"
  },
  {
   "id": "85298",
@@ -213,7 +213,7 @@
   "id": "852e4",
   "box": "warning",
   "jp": "対戦相手との通信が切断されました ",
-  "en": "The connection to your opponent was lost."
+  "en": "The connection to your\\nopponent was lost."
  },
  {
   "id": "85308",
@@ -249,7 +249,7 @@
   "id": "865fc",
   "box": "options",
   "jp": "大会モードのストーリーをスキップします ",
-  "en": "Choose whether to skip the story in Tournament Mode."
+  "en": "Choose whether to show the story in Tournament Mode."
  },
  {
   "id": "86624",

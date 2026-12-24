@@ -54,14 +54,15 @@ def width(text, style=STORY):
     return sum(letters(style)[c].advance if c in letters(style) else style.kana for c in text)
 
 
-def record(letter, advance_y):
-    """One glyph as the PGF stores it."""
+def record(letter, top_at, advance_at):
+    """One glyph as the PGF stores it. The last two metrics are places in the file's tables, as in every original glyph: the
+    game's own libfont.prx, which a PSP runs, reads a wrong advance from the record itself (PPSSPP's stand-in doesn't)."""
     fields = [(letter.width, 7), (letter.height, 7), (letter.left, 7), (letter.top & 127, 7),
-              (1, 6),  # flags: pixels row by row, metrics here instead of in the file's tables
+              (0x31, 6),  # flags: pixels row by row, size and x offset here, y offset and advance in the tables
               (1, 2), (1, 2), (1, 3), (0, 9)]  # shadow: as in every original letter, the game draws none
-    for x, y in ((letter.width, letter.height), (letter.left, 0), (letter.top, letter.top)):
+    for x, y in ((letter.width, letter.height), (letter.left, 0)):
         fields += [(x * 64 & 0xFFFFFFFF, 32), (y * 64 & 0xFFFFFFFF, 32)]
-    fields += [(letter.advance * 64, 32), (advance_y, 32)]
+    fields += [(top_at, 8), (advance_at, 8)]
     for i in range(0, len(letter.pixels), 8):  # up to 8 pixels as they are, 16 - count before them
         run = letter.pixels[i:i + 8]
         fields += [(16 - len(run), 4)] + [(p, 4) for p in run]
@@ -84,7 +85,8 @@ class Pgf:
         shadows, shadow_bits = struct.unpack_from("<2i", data, 0x16C)
         tables = data[0x102:0x106]  # sizes, x and y offsets, advances: how many (x, y) pairs
         table = lambda n, bits: (n * bits + 31) // 32 * 4
-        self.advance_y, = struct.unpack_from("<i", data, size + 8 * sum(tables[:3]) + 4)  # of a half-width character
+        self.tops_end, self.advances_end = size + 8 * sum(tables[:3]), size + 8 * sum(tables)
+        self.advance_y, = struct.unpack_from("<i", data, self.tops_end + 4)  # of a half-width character
         self.map_at = size + 8 * sum(tables) + table(shadows, shadow_bits)
         self.maps, self.map_bits, self.pointers, self.pointer_bits = maps, map_bits, pointers, pointer_bits
         self.pointer_at = self.map_at + table(maps, map_bits)
@@ -103,9 +105,22 @@ class Pgf:
         return self.data[at:at + (int.from_bytes(self.data[at:at + 2], "little") & 0x3FFF)]
 
     def with_letters(self, style):
-        """The font file with our letters: their records go to the end, and the characters' pointers follow."""
+        """The font file with our letters: their metrics go to the end of the tables, their records to the end of the file."""
+        tops = sorted({letter.top for letter in letters(style).values()})
+        advances = sorted({letter.advance for letter in letters(style).values()})
+        pairs = lambda rows: b"".join(struct.pack("<2i", *row) for row in rows)
+        data = bytearray(self.data)
+        first_top, first_advance = data[0x104], data[0x105]
+        data[0x104] += len(tops)  # a byte: more than 255 stops the build here
+        data[0x105] += len(advances)
+        data[self.advances_end:self.advances_end] = pairs((64 * a, self.advance_y) for a in advances)
+        data[self.tops_end:self.tops_end] = pairs((64 * t, 64 * t) for t in tops)
+        return Pgf(bytes(data)).with_records(style, {
+            char: record(letter, first_top + tops.index(letter.top), first_advance + advances.index(letter.advance))
+            for char, letter in letters(style).items()})
+
+    def with_records(self, style, records):
         out = bytearray(self.data)
-        records = {char: record(letter, self.advance_y) for char, letter in letters(style).items()}
         note = int.from_bytes(self.stored("♪"), "little")  # stands in English lines: up with the letters
         top = (note >> 35 & 127) + style.up  # after the size (14 bits), width, height and left edge (7 each)
         records["♪"] = (note & ~(127 << 35) | top << 35).to_bytes(len(self.stored("♪")), "little")

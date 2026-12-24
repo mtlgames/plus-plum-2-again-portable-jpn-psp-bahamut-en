@@ -2,7 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release: next (phases 0-8 done). Last build: toured and passed in full (2026-12-24, SHA-1 `1c81e5f6...`).
+- **Phase:** 9. Release: done, v1.0 zip built and verified, not published (phases 0-9 done). Last build: SHA-1 `7740171a...`
+  (2026-12-24). All 230 sheets passed; after the full tour only changed talks, boxes and the title menu were shot again.
 - **Done:**
   - Phase 0: repo wired (build, check, smoke, hooks), emulator self-check passes on the original disc.
   - Phase 1: file format, text, renderer and all 452 images documented in `docs/re/` (start at its README). Small game: 413
@@ -30,15 +31,20 @@ Updated at the end of every session. Keep it to what the next session needs; his
     proves: only the meant files and program bytes change (`romdiff.py`), all 494 texts read back from it, and no string
     the program points at is Japanese. It can't see pictures (`tests/test_gfx.py` does that) or how a text looks in its box.
     Its allowed ranges come from the build's own patch lists, so a wrong address added to those lists passes; only the
-    original-bytes check in `engine.patch_program` guards that. Before the release, write the menu ranges as constants.
+    original-bytes check in `engine.patch_program` guards that. The menu ranges are constants (`MENUS`), so those are guarded.
   - Push `main` at every phase end (D9). Phases 0-7 were first pushed after the phase 7 review; the harness may add commits on
     the remote (cover art), so `git fetch` and rebase first, never force.
   - Phase 8: `tools/tour.py` shoots every scene, message and system string beside the original (230 sheets, stress saves with
     the widest names and scores included); independent reviewers passed all of them on the last build. 490 of 494 texts were
     seen on screen; the other 4 only show in the PSP's own menus and save dialog (`docs/text_unshown.tsv`). Found and fixed on
     the way: a missing `~` glyph, broken - and + tiles, the off-centre yes/no row, the NOTICE banner and wording.
-- **Next (phase 9):** `tools/release.py` from the skill's `assets/release.py`; menu ranges as constants in `tests/test_build.py`
-  (see phase 7); agent playtests of every chapter with the reports in `docs/bugs.md`; README and `docs/screenshots/`.
+  - Phase 9: `tools/release.py --version 1.0` builds and checks `release/PlusPlum2AgainPortable_EN_v1.0.zip` (patch + README).
+    Agents played all four stories to the credits on the release candidate (fights ended with `win`); every finding is fixed or
+    ruled in `docs/bugs.md`. Text and the title menu's "Options" changed after that; those screens were reviewed again, not
+    played.
+    The big one: on a real PSP the English letters would have been drawn far apart. PPSSPP hides that until its memory stick
+    holds the system fonts, so every tool here now starts with them (`warp.seed_fonts`): never test without.
+- **Next:** the user publishes (`gh release create`, only on their word), and tries a real PSP or PS Vita if they have one.
 - **QA loop** (after any change to the disc): `build.py`, smoke, `check.py`; `tour.py shoot` (scenes, `view` names and `captions`
   may run side by side, they use separate folders; battle scenes time out on a loaded machine, so shoot the `FAIL` names once
   more at the end); `tour.py sheets`; `tools/centred.py`; then with `run_skill.py`: `qa_gate.py init work/qa/manifest.tsv
@@ -57,6 +63,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   if a smoke run times out, run the original disc beside it before looking for a bug.
 - **Open bugs:** none.
 - **Waiting on the user:** (not blocking)
+  - Publish v1.0 when you want it out: nothing is published yet.
+  - Real PSP or PS Vita: never tested. If you have one, boot the patched ISO and look at the first talk's text.
   - Press a key in the `tools/ppsspp/` window once: the GUI keyboard check was not run, it needs a person. Headless input is
     proven.
   - The Japanese of the 13 opening captions was transcribed by a speech model. If you know Japanese, listen once and compare

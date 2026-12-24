@@ -1,5 +1,6 @@
 """The changes to the game's code, its character table and its fonts, and program strings that move."""
 import re
+import struct
 import sys
 from pathlib import Path
 
@@ -93,7 +94,12 @@ def test_long_program_strings_move(disc):
 def test_fonts(disc, path):
     old, new, style = pgf.Pgf(disc[path]), pgf.Pgf(engine.patch_font(path, disc[path])), engine.FONTS[path]
     for char, letter in pgf.letters(style).items():
-        assert new.stored(char) == pgf.record(letter, old.advance_y) != old.stored(char), char
+        # libfont.prx takes y offset and advance from the tables only: no original glyph keeps them in its record
+        assert all(int.from_bytes(f.stored(char)[:8], "little") >> 42 & 0x30 == 0x30 for f in (old, new)), char
+        top_at, advance_at = new.stored(char)[24:26]
+        tops = new.tops_end - 8 * new.data[0x104]
+        assert struct.unpack_from("<2i", new.data, tops + 8 * top_at) == (64 * letter.top,) * 2, char
+        assert struct.unpack_from("<2i", new.data, new.tops_end + 8 * advance_at) == (64 * letter.advance, old.advance_y), char
         if letter.height:  # inside its line: 17 px (12 in a warning) from the top, the baseline 0 is the row below
             assert letter.top <= style.kana and letter.top - letter.height + 1 >= 1 - (style is pgf.WARNING), char
     assert not any(new.data[-256:])  # a last record that ends with the file is not drawn: ~ was missing from 48 lines

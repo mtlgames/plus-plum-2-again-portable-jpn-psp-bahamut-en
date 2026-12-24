@@ -18,7 +18,11 @@ TEXT = ROOT / "work/text.tsv"
 STYLE = {"story": pgf.STORY, "howto": pgf.STORY, "lobby": pgf.STORY, "options": pgf.STORY, "warning": pgf.WARNING,
          "caption": pgf.WARNING}
 LINES = {"story": 4, "howto": 3, "lobby": 1, "options": 1, "warning": 2, "caption": 2, "save": 1}
-CURSOR = 234  # the "next" cursor sits on the end of a story bubble's last line (3rd, or 4th if there is one)
+# Warnings the game shows on its narrow paper, 192 px wide (box types below 6 in G+f24, read from each call site; how:
+# docs/re/text.md), and the most that leaves a margin. The two whose type is not known are kept as short.
+NARROW = set("8161c 81654 8170c 817cc 81810 818c0 819b8 819e8 81a78 81aac 84dfc 84e34 84e70 84efc 84f20 852e4 8564c 85218 8526c".split())
+NARROW_MAX = 184
+CURSOR = 234 # the "next" cursor sits on the end of a story bubble's last line (3rd, or 4th if there is one)
 LETTERS = re.compile(r"(?:[ -\[\]-~¶…♪×]|\\n)*")  # a backslash only as line break; the symbols are the game's own
 
 
@@ -45,7 +49,7 @@ def problems(texts, limits):
         for n, line in enumerate(lines, 1):
             if box not in STYLE:  # boxes.py counts these
                 continue
-            limit = CURSOR if box == "story" and n == max(3, len(lines)) else limits[box]
+            limit = NARROW_MAX if e["id"] in NARROW else CURSOR if box == "story" and n == max(3, len(lines)) else limits[box]
             width = pgf.width(line.replace("%d", "9999"), STYLE[box])
             if width > limit:
                 out.append(f"{e['id']}: line {n} is {width} px, {limit} fit: {line}")

@@ -34,7 +34,9 @@ Not bugs, `ok`:
   has nothing to do with it, and a yes/no choice may show under a sentence that asks nothing;
 - menu words lie on a row of square tiles that bob, spin or fly in one by one, as in the original: no letter may cross a tile
   edge, so letter gaps are a little uneven and a word may sit up to 3 px off centre in its plate; a tile caught in mid-spin;
-- the menu label "Tournament Mode" and the wireless "Small / Normal / Large" in smaller letters: they have few tiles;
+- the title menu's first label is "Tournament" ("Mode" does not fit its five tiles), and "Options" sits a little left in its
+  plate, for the same reason;
+- the wireless "Small / Normal / Large" in smaller letters: they have few tiles;
 - the button setup's "Special Move / Color Change" in small letters on two lines: three tiles each;
 - the high-score table's "Rank" column: 1-5 and "Last" share their left edge (the original has a second character there);
 - the options screen's orange plate "Press START to return" missing in one column: it blinks (it shows in `options`);
